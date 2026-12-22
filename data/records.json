@@ -735,5 +735,203 @@
     "fei": "3014129013",
     "location": "Thane, Maharashtra",
     "notes": "Individual Form 483 directly published by FDA; date is Form 483 issue date."
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "Chapter 1 - Pharmaceutical Quality System",
+    "date": "",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/e458c423-f564-4171-b344-030a461c567f_en?filename=vol4-chap1_2013-01_en.pdf",
+    "source": "European Commission Volume 4",
+    "country": ""
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "Chapter 2 - Personnel",
+    "date": "",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/11f4f8e6-a6e9-4897-afe3-f21e1dc56cb8_en?filename=2014-03_chapter_2.pdf",
+    "source": "European Commission Volume 4",
+    "country": ""
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "Chapter 3 - Premise and Equipment",
+    "date": "",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/18d76565-137b-41d2-a602-794527f708c1_en?filename=chapter_3.pdf",
+    "source": "European Commission Volume 4",
+    "country": ""
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "Chapter 4 - Documentation",
+    "date": "",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/104b3eb8-81a7-4858-9419-cb06562adb66_en?filename=chapter4_01-2011_en.pdf",
+    "source": "European Commission Volume 4",
+    "country": ""
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "Chapter 5 - Production",
+    "date": "",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/4a1fdb4f-6f6f-49c4-b264-8056e5bbe078_en?filename=chapter_5.pdf",
+    "source": "European Commission Volume 4",
+    "country": ""
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "Chapter 6 - Quality Control",
+    "date": "",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/c74c8720-27bf-4252-808f-d65a206a90bb_en?filename=2014-11_vol4_chapter_6.pdf",
+    "source": "European Commission Volume 4",
+    "country": ""
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "Chapter 7 - Outsourced activities",
+    "date": "",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/58b5106a-cf6f-4352-9dca-1caf5d27d97e_en?filename=vol4-chap7_2012-06_en.pdf",
+    "source": "European Commission Volume 4",
+    "country": ""
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "Chapter 8 - Complaints and Product Recall",
+    "date": "",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/b1eb2292-cb0d-4e3f-aea9-e3fe79faf6e3_en?filename=2014-08_gmp_chap8.pdf",
+    "source": "European Commission Volume 4",
+    "country": ""
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "Chapter 9 - Self Inspection",
+    "date": "",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/07195808-d02e-4d7a-b8f4-f84a83278b62_en?filename=cap9_en.pdf",
+    "source": "European Commission Volume 4",
+    "country": ""
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "Basic requirements for active substances used as starting materials",
+    "date": "",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/bd537ccf-9271-4230-bca1-2d8cb655fd83_en?filename=2014-08_gmp_part1.pdf",
+    "source": "European Commission Volume 4",
+    "country": ""
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "Site Master File",
+    "date": "",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/95af86f8-c82d-4ad0-85cb-27c7f56531b4_en?filename=2011_site_master_file_en.pdf",
+    "source": "European Commission Volume 4",
+    "country": ""
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "Q9 Quality Risk Management",
+    "date": "",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/d77ad692-97ae-4a5f-acfa-e853193ef6aa_en?filename=mp_ich_q9guideline-ra_en.pdf",
+    "source": "European Commission Volume 4",
+    "country": ""
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "Template for the \"written confirmation\" for active substances exported to the European Union for medicinal products for human use",
+    "date": "",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/ab1d8ff2-fdc9-49ab-a3aa-73f80471f92b_en?filename=2013_01_28_template.pdf",
+    "source": "European Commission Volume 4",
+    "country": ""
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "Guideline on the responsibilities of the sponsor with regard to handling and shipping of investigational medicinal products for human use in accordance with Good Clinical Practice and Good Manufacturing Practice",
+    "date": "",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/6e8ae778-73d0-4a1e-a374-a06e791152a7_en?filename=guideline_handling-shipping_investigational-mp_en.pdf",
+    "source": "European Commission Volume 4",
+    "country": ""
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "Manufacture of Biological active substances and Medicinal Products for Human Use",
+    "date": "",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/380fdf24-8a1e-4f65-809b-e08d990d5f9e_en?filename=2018_annex2_en.pdf",
+    "source": "European Commission Volume 4",
+    "country": ""
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "Detailed Commission guideline of 8 December 2017 on the good manufacturing practice for investigational medicinal products pursuant to the second paragraph of the Article 63(1) of Regulation (EU) No 536/2014",
+    "date": "",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/a0b206a0-5788-406b-9e20-e0525b16e712_en?filename=guideline_adopted_1_en_act_part1_v3.pdf",
+    "source": "European Commission Volume 4",
+    "country": ""
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "Guidelines on Good Manufacturing Practice specific to Advanced Therapy Medicinal Products",
+    "date": "",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/ad33d9dd-03f0-4bef-af53-21308ce2187d_en?filename=2017_11_22_guidelines_gmp_for_atmps.pdf",
+    "source": "European Commission Volume 4",
+    "country": ""
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "ToC for Commission Implementing Regulation (EU) 2025/2154 laying down good manufacturing practice for active substances used as starting materials in veterinary medicinal products",
+    "date": "",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/2b77b613-456b-43e7-a63c-123720cf75a5_en?filename=mp_gmp_active-substances_vetmedproducts_correspondence_en.pdf",
+    "source": "European Commission Volume 4",
+    "country": ""
   }
 ]
