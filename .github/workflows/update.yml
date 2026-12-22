@@ -1,33 +1,49 @@
-name: Regulatory data refresh
-
+name: FDA 483 RSS dashboard refresh
 on:
   schedule:
-  - cron: '20 */6 * * *'
+    - cron: '20 */6 * * *'
   workflow_dispatch:
-
 permissions:
   contents: write
-
+  pages: write
+  id-token: write
 jobs:
   refresh:
     runs-on: ubuntu-latest
-
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-
-      - run: pip install -r requirements.txt
-
-      - run: python refresh.py
-
-      - run: python build.py
-
-      - name: Save updated dashboard
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Check published FDA 483 RSS
+        id: check
+        continue-on-error: true
+        run: python refresh.py
+      - name: Rebuild dashboard
+        if: steps.check.outcome == 'success'
+        run: python build.py
+      - name: Save any changes and check status
+        if: always()
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add data/records.json data/refresh_status.json index.html
-          git diff --cached --quiet || (git commit -m "Update regulatory data" && git push)
+          git diff --cached --quiet || (git commit -m 'Refresh official FDA 483 RSS monitor' && git push)
+      - name: Prepare updated website
+        if: steps.check.outcome == 'success'
+        run: |
+          mkdir -p public
+          cp index.html public/index.html
+      - uses: actions/configure-pages@v5
+        if: steps.check.outcome == 'success'
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.check.outcome == 'success'
+        with:
+          path: public
+      - uses: actions/deploy-pages@v4
+        if: steps.check.outcome == 'success'
+      - name: Fail visibly when FDA blocks RSS
+        if: steps.check.outcome != 'success'
+        run: exit 1
