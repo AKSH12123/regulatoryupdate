@@ -43,11 +43,16 @@ jobs:
           git add data/records.json data/refresh_status.json index.html
           git diff --cached --quiet || (git commit -m 'Refresh FDA 483 monitor' && git push)
 
+      
       - name: Prepare updated website
         if: always() && steps.build.outcome == 'success'
         run: |
           mkdir -p public
           cp index.html public/index.html
+          echo "Verifying website file..."
+          test -s public/index.html
+          ls -lah public/
+
 
       - uses: actions/configure-pages@v5
         if: always() && steps.build.outcome == 'success'
