@@ -1,96 +1,12 @@
 {
-  "checked_utc": "2026-12-22T06:51:23.111634+00:00",
-  "sources": {
-    "FDA warning letters": {
-      "ok": false,
-      "message": "404 Client Error: Not Found for url: https://www.fda.gov/apology_objects/abuse-detection-apology.html"
-    },
-    "FDA guidance": {
-      "ok": false,
-      "message": "404 Client Error: Not Found for url: https://www.fda.gov/apology_objects/abuse-detection-apology.html"
-    },
-    "EU GMP volume 4": {
-      "ok": true,
-      "new": 18
-    },
-    "FDA inspection records": {
-      "ok": false,
-      "message": "404 Client Error: Not Found for url: https://www.fda.gov/apology_objects/abuse-detection-apology.html"
-    }
-  },
-  "added": [
-    {
-      "type": "Guideline",
-      "title": "Chapter 1 - Pharmaceutical Quality System"
-    },
-    {
-      "type": "Guideline",
-      "title": "Chapter 2 - Personnel"
-    },
-    {
-      "type": "Guideline",
-      "title": "Chapter 3 - Premise and Equipment"
-    },
-    {
-      "type": "Guideline",
-      "title": "Chapter 4 - Documentation"
-    },
-    {
-      "type": "Guideline",
-      "title": "Chapter 5 - Production"
-    },
-    {
-      "type": "Guideline",
-      "title": "Chapter 6 - Quality Control"
-    },
-    {
-      "type": "Guideline",
-      "title": "Chapter 7 - Outsourced activities"
-    },
-    {
-      "type": "Guideline",
-      "title": "Chapter 8 - Complaints and Product Recall"
-    },
-    {
-      "type": "Guideline",
-      "title": "Chapter 9 - Self Inspection"
-    },
-    {
-      "type": "Guideline",
-      "title": "Basic requirements for active substances used as starting materials"
-    },
-    {
-      "type": "Guideline",
-      "title": "Site Master File"
-    },
-    {
-      "type": "Guideline",
-      "title": "Q9 Quality Risk Management"
-    },
-    {
-      "type": "Guideline",
-      "title": "Template for the \"written confirmation\" for active substances exported to the European Union for medicinal products for human use"
-    },
-    {
-      "type": "Guideline",
-      "title": "Guideline on the responsibilities of the sponsor with regard to handling and shipping of investigational medicinal products for human use in accordance with Good Clinical Practice and Good Manufacturing Practice"
-    },
-    {
-      "type": "Guideline",
-      "title": "Manufacture of Biological active substances and Medicinal Products for Human Use"
-    },
-    {
-      "type": "Guideline",
-      "title": "Detailed Commission guideline of 8 December 2017 on the good manufacturing practice for investigational medicinal products pursuant to the second paragraph of the Article 63(1) of Regulation (EU) No 536/2014"
-    },
-    {
-      "type": "Guideline",
-      "title": "Guidelines on Good Manufacturing Practice specific to Advanced Therapy Medicinal Products"
-    },
-    {
-      "type": "Guideline",
-      "title": "ToC for Commission Implementing Regulation (EU) 2025/2154 laying down good manufacturing practice for active substances used as starting materials in veterinary medicinal products"
-    }
-  ],
-  "warning": "Form 483 data cannot be comprehensive from public pages; no complete real-time public Form 483 feed."
+  "checked_utc": "2026-12-22T14:35:38.948702+00:00",
+  "source": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/ora-foia-electronic-reading-room/rss.xml",
+  "status": "failed",
+  "items_in_feed": 0,
+  "qualified_items": 0,
+  "new_records": 0,
+  "added": [],
+  "review_needed": [],
+  "note": "Published FDA PDFs only; RSS can omit items and this does not cover all issued 483s.",
+  "error": "FDA refused automated access: https://www.fda.gov/apology_objects/abuse-detection-apology.html"
 }
