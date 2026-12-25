@@ -144,6 +144,20 @@
   {
     "type": "Form 483",
     "regulator": "USFDA",
+    "company": "Auroactive Pharma Private Limited",
+    "title": "Auroactive Pharma Private Limited - Srikakulam | FDA Form 483",
+    "date": "2026-06-26",
+    "status": "Published PDF",
+    "url": "https://www.fda.gov/media/196340/download",
+    "source": "FDA-hosted Form 483 PDF (manual addition; verify document before regulatory reliance)",
+    "country": "India",
+    "fei": "3030708811",
+    "location": "Sancham Village, Ranasthalam Mandal, Srikakulam, Andhra Pradesh",
+    "notes": "Inspection 22–26 June 2026; 2 observations as reported in the 25 December 2026 monitoring report. First-publication date not established. Manual record; verify PDF contents."
+  },
+  {
+    "type": "Form 483",
+    "regulator": "USFDA",
     "company": "Dr. Reddy's Laboratories Ltd - Bachupally",
     "title": "Dr. Reddy's Laboratories Ltd - Bachupally | FDA Form 483",
     "date": "2026-06-25",
@@ -168,6 +182,20 @@
     "fei": "3030304532",
     "location": "Rajasthan",
     "notes": ""
+  },
+  {
+    "type": "Form 483",
+    "regulator": "USFDA",
+    "company": "Eugia Steriles Private Limited",
+    "title": "Eugia Steriles Private Limited - Anakapalli | FDA Form 483",
+    "date": "2026-06-19",
+    "status": "Published PDF",
+    "url": "https://www.fda.gov/media/195362/download",
+    "source": "FDA-hosted Form 483 PDF (manual addition; verify document before regulatory reliance)",
+    "country": "India",
+    "fei": "3027357163",
+    "location": "Parawada Industrial Park, Phase III, Anakapalli, Andhra Pradesh",
+    "notes": "Inspection 10–19 June 2026; 5 observations as reported in the 25 December 2026 monitoring report. First-publication date not established. Manual record; verify PDF contents."
   },
   {
     "type": "Guideline",
