@@ -2,8 +2,6 @@
 name: FDA 483 RSS dashboard refresh
 
 on:
-  push:
-    branches: [main]
   schedule:
     - cron: '20 */6 * * *'
   workflow_dispatch:
