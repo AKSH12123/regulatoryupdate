@@ -1,4 +1,3 @@
-
 name: FDA 483 RSS dashboard refresh
 
 on:
@@ -7,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
   pages: write
   id-token: write
 
@@ -32,38 +31,22 @@ jobs:
 
       - name: Rebuild dashboard using available records
         id: build
-        if: always() && steps.check.outcome != 'skipped'
         run: python build.py
 
-      - name: Save any changes and check status
-        if: always()
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/records.json data/refresh_status.json index.html
-          git diff --cached --quiet || (git commit -m 'Refresh FDA 483 monitor' && git push)
-
-      
       - name: Prepare updated website
-        if: always() && steps.build.outcome == 'success'
         run: |
           mkdir -p public
           cp index.html public/index.html
-          echo "Verifying website file..."
           test -s public/index.html
           ls -lah public/
 
-
       - uses: actions/configure-pages@v5
-        if: always() && steps.build.outcome == 'success'
 
       - uses: actions/upload-pages-artifact@v3
-        if: always() && steps.build.outcome == 'success'
         with:
           path: public
 
       - uses: actions/deploy-pages@v4
-        if: always() && steps.build.outcome == 'success'
 
       - name: Report FDA RSS status
         if: always()
@@ -71,5 +54,5 @@ jobs:
           if [ "${{ steps.check.outcome }}" = "success" ]; then
             echo "FDA RSS check completed."
           else
-            echo "::warning::FDA RSS unavailable. Existing records retained; manual verification required."
+            echo "::warning::FDA RSS unavailable. Existing committed records were retained; manual verification required."
           fi
