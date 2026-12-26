@@ -1291,5 +1291,82 @@
     "fei": "3030509366",
     "location": "Sankalp Industrial Estate, Bavala, Ahmedabad, Gujarat, India",
     "notes": "FDA Warning Letter dated 13 July 2026 following inspection 9–13 February 2026. Addresses CGMP deviations for APIs; FDA states Import Alert 66-40 applied on 9 June 2026. Primary FDA source."
+  },
+  {
+    "type": "Guideline",
+    "regulator": "CDSCO",
+    "title": "Guidance Document on Dossier-Based Licensing of Drugs for Uniform Product Licensing",
+    "date": "2026-02-25",
+    "status": "Guidance / implementation direction",
+    "url": "https://www.cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadPublic_NoticesFiles/Guidance%20document%20on%20dossier%20based%20licensing%20of%20Drugs%20for%20uniform%20product%20licensing%20in%20the%20country.pdf",
+    "source": "CDSCO primary document",
+    "country": "India",
+    "notes": "CDSCO communication to State/UT Licensing Authorities reiterating adoption of the dossier-based licensing checklist for uniform product licensing and use in ONDLS. Quality/regulatory impact: ensure dossier completeness and consistency between administrative and technical product information."
+  },
+  {
+    "type": "Guideline",
+    "regulator": "Ministry of Health and Family Welfare",
+    "title": "Draft Amendment to Schedule M - Grade A Microbial Monitoring Limits",
+    "date": "2026-10-28",
+    "status": "Draft amendment / consultation",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2332443&lang=1&reg=3",
+    "source": "MoHFW / PIB official press release; G.S.R. 953(E)",
+    "country": "India",
+    "notes": "Proposed Schedule M changes to align Grade A microbial monitoring with WHO TRS 1044 Annex 2; any microbial growth in Grade A proposed as an investigation trigger. Draft only; confirm Gazette text and consultation deadline before implementation."
+  },
+  {
+    "type": "Guideline",
+    "regulator": "Ministry of Health and Family Welfare",
+    "title": "Draft Incorporation of Good Storage and Distribution Practices into Drugs Rules, 1945",
+    "date": "2026-11-19",
+    "status": "Draft amendment / consultation",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2338316&lang=2&reg=48",
+    "source": "MoHFW / PIB official press release; Gazette draft linked",
+    "country": "India",
+    "notes": "Proposal to incorporate GSDP into Drugs Rules, covering procurement, storage, distribution, transport, documentation and traceability. Draft status; monitor final Gazette notification and effective date."
+  },
+  {
+    "type": "Guideline",
+    "regulator": "Ministry of Health and Family Welfare",
+    "title": "Draft Drugs Rules Amendment - NSQ-Based Immediate Suspension of Manufacturing Licence",
+    "date": "2026-10-28",
+    "status": "Draft amendment / consultation",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349673&lang=1&reg=3",
+    "source": "MoHFW / PIB official communication",
+    "country": "India",
+    "notes": "Draft proposes immediate suspension where a Government Analyst reports NSQ against specified parameters including assay, dissolution, impurities and sterility; reinstatement linked to effective RCA/CAPA verification. Draft only; final Gazette publication required for applicability."
+  },
+  {
+    "type": "Guideline",
+    "regulator": "Ministry of Health and Family Welfare",
+    "title": "Draft Drugs (Amendment) Rules, 2026 - Schedule M flexibility for specified product categories",
+    "date": "2026-11-06",
+    "status": "Draft amendment / consultation",
+    "url": "https://egazette.gov.in/WriteReadData/2026/278031.pdf",
+    "source": "Official Gazette of India, G.S.R. 985(E)",
+    "country": "India",
+    "notes": "Draft proposes a note under Schedule M Part XIII allowing Licensing Authority / Central Licence Approving Authority discretion to modify premises/equipment requirements for medicinal gases, empty gelatin capsules and disinfectant fluids, with reasons recorded. Comments window stated as 30 days from public availability; draft, not effective law."
+  },
+  {
+    "type": "Guideline",
+    "regulator": "USFDA",
+    "title": "Container Closure Systems for Human Drugs and Biological Products",
+    "date": "2026-08-14",
+    "status": "Draft Guidance",
+    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/container-closure-systems-human-drugs-and-biological-products",
+    "source": "FDA official guidance listing",
+    "country": "United States",
+    "notes": "Draft CMC guidance relevant to container-closure system selection, suitability and supporting data for human drugs and biologics. Not for implementation; assess impact on packaging development, extractables/leachables and stability strategies."
+  },
+  {
+    "type": "Guideline",
+    "regulator": "USFDA",
+    "title": "Establishing Impurity Specifications for Antibiotics",
+    "date": "2026-04-20",
+    "status": "Draft Guidance",
+    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/establishing-impurity-specifications-antibiotics",
+    "source": "FDA official guidance listing",
+    "country": "United States",
+    "notes": "Draft CMC guidance relevant to impurity identification, qualification and specification setting for antibiotic drug substances/products. Not for implementation; assess analytical control strategy and specification justification."
   }
 ]
