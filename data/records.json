@@ -1073,5 +1073,19 @@
     "fei": "",
     "location": "",
     "notes": "Reported consultation deadline: 11 February 2027. Confirm the specific Annex 14 consultation page and deadline before regulatory reliance."
+  },
+  {
+    "type": "Warning Letter",
+    "regulator": "USFDA",
+    "company": "Alkem Laboratories Limited",
+    "title": "Alkem Laboratories Limited - 736113 - 11/18/2026",
+    "date": "2026-11-18",
+    "status": "Issued",
+    "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/alkem-laboratories-limited-736113-11182026",
+    "source": "FDA official Warning Letter (MARCS-CMS 736113; reference 320-27-25)",
+    "country": "India",
+    "fei": "3006370524",
+    "location": "Village Dabhel, Daman, India",
+    "notes": "FDA warning letter dated 18 November 2026 following inspection 20 April–1 May 2026. Cites deficiencies involving investigations of dissolution/OOS/OOT and complaints, process controls/validation, equipment cleaning and maintenance, and quality-system oversight. FDA letter is primary evidence."
   }
 ]
