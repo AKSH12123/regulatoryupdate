@@ -1368,5 +1368,19 @@
     "source": "FDA official guidance listing",
     "country": "United States",
     "notes": "Draft CMC guidance relevant to impurity identification, qualification and specification setting for antibiotic drug substances/products. Not for implementation; assess analytical control strategy and specification justification."
+  },
+  {
+    "type": "Form 483",
+    "regulator": "USFDA",
+    "company": "Aizant Drug Research Solutions Private Ltd. - Hyderabad",
+    "title": "Aizant Drug Research Solutions Private Ltd. - Hyderabad | FDA Form 483",
+    "date": "2026-07-31",
+    "status": "Published PDF",
+    "url": "https://www.fda.gov/media/196592/download",
+    "source": "FDA primary Form 483 PDF",
+    "country": "India",
+    "fei": "3008243902",
+    "location": "Survey No. 172-173, Apparel Park Road, Medchal-Malkhajgiri District, Hyderabad, Telangana, India",
+    "notes": "FDA PDF identifies inspection dates 23–31 July 2026 and finished human drug product manufacturer. Three numbered observations: deficient cleaning/maintenance schedules and damaged product-contact equipment; incomplete incoming component identity testing; facility surfaces/ceiling condition not maintained in good repair above exposed in-process product. FDA document is inspectional observations, not a final Agency determination. Third-party tracker reports FDA Reading Room release on 1 December 2026; exact first-posting date should be independently confirmed."
   }
 ]
