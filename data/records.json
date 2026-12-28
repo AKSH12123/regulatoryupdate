@@ -108,6 +108,21 @@
     "pdf_url": "https://egazette.gov.in/WriteReadData/2026/278031.pdf"
   },
   {
+    "type": "Guideline",
+    "regulator": "Health Canada",
+    "company": "",
+    "title": "Guidance on Nitrosamine Impurities in Medications (November 2026 update)",
+    "date": "2026-11-05",
+    "status": "Final",
+    "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/information-health-product/drugs/nitrosamine-impurities.html",
+    "pdf_url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/compliance-enforcement/information-health-product/drugs/nitrosamine-impurities/medications-guidance/nitrosamine-impurities-medications-guidance-nov-2026.pdf",
+    "source": "Health Canada official nitrosamine guidance PDF",
+    "country": "Canada",
+    "fei": "",
+    "location": "",
+    "notes": "Updated Health Canada guidance covering N-nitrosamine risk assessments, confirmatory testing, ICH Q3A/Q3B expectations, AI limits, and CAPA timelines for pharmaceuticals, biologics, and radiopharmaceuticals."
+  },
+  {
     "type": "Warning Letter",
     "regulator": "USFDA",
     "company": "USV Private Limited",
@@ -171,6 +186,21 @@
     "country": "India",
     "notes": "FDA MARCS-CMS 738079; reference 320-27-12. Primary FDA source; see linked letter for inspection scope, FEI, site address and cited deficiencies.",
     "pdf_url": ""
+  },
+  {
+    "type": "Guideline",
+    "regulator": "TGA",
+    "company": "",
+    "title": "PIC/S Guide to Good Manufacturing Practice for Medicinal Products — Annexes (updated Oct 2026)",
+    "date": "2026-10-01",
+    "status": "Effective (verify exact date in PDF)",
+    "url": "https://www.tga.gov.au/sites/default/files/2026-10/pics-gmp-guide-annexes.pdf",
+    "pdf_url": "https://www.tga.gov.au/sites/default/files/2026-10/pics-gmp-guide-annexes.pdf",
+    "source": "TGA official GMP PDF",
+    "country": "Australia",
+    "fei": "",
+    "location": "",
+    "notes": "Official TGA-hosted PIC/S Guide to GMP Annexes PDF (uploaded October 2026); includes Annex 1 sterile medicinal products. Date represents upload month; confirm exact effective date inside PDF."
   },
   {
     "type": "Guideline",
@@ -658,6 +688,21 @@
   },
   {
     "type": "Guideline",
+    "regulator": "TGA",
+    "company": "",
+    "title": "Established Acceptable Intake for Nitrosamines in Medicines",
+    "date": "2026-01-29",
+    "status": "Final",
+    "url": "https://www.tga.gov.au/sites/default/files/2025-11/established-acceptable-intake-for-nitrosamines-medicines.pdf",
+    "pdf_url": "https://www.tga.gov.au/sites/default/files/2025-11/established-acceptable-intake-for-nitrosamines-medicines.pdf",
+    "source": "TGA official nitrosamine impurity limits PDF",
+    "country": "Australia",
+    "fei": "",
+    "location": "",
+    "notes": "Official TGA list of established acceptable intake (AI) limits for nitrosamine impurities in medicines (last updated 29 January 2026)."
+  },
+  {
+    "type": "Guideline",
     "regulator": "USFDA",
     "company": "",
     "title": "Medical Gases: Current Good Manufacturing Practice",
@@ -756,6 +801,21 @@
     "pdf_url": ""
   },
   {
+    "type": "Guideline",
+    "regulator": "TGA",
+    "company": "",
+    "title": "Transition to New GMP Requirements for Medicinal Products (PIC/S Guide to GMP PE 009-17 / Annex 1)",
+    "date": "2025-09-01",
+    "status": "Effective",
+    "url": "https://www.tga.gov.au/resources/guidance/good-manufacturing-practice-gmp-requirements-medicinal-products-pics-guide-gmp-pe009-17",
+    "pdf_url": "https://www.tga.gov.au/sites/default/files/2025-08/transition-new-gmp-requirements-medicinal-products.pdf",
+    "source": "TGA official GMP transition guidance PDF",
+    "country": "Australia",
+    "fei": "",
+    "location": "",
+    "notes": "Applies from 1 September 2025 (with phased Annex 1 sterile manufacturing milestones through 1 March 2026) for medicines and APIs supplied in Australia."
+  },
+  {
     "type": "Warning Letter",
     "regulator": "USFDA",
     "company": "Amneal Pharmaceuticals LLC (India facility)",
@@ -828,6 +888,21 @@
     "pdf_url": ""
   },
   {
+    "type": "Guideline",
+    "regulator": "Health Canada",
+    "company": "",
+    "title": "How to Demonstrate Foreign Building Compliance with Drug GMP (GUI-0080)",
+    "date": "2025-07-02",
+    "status": "Effective",
+    "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/good-manufacturing-practices/guidance-documents/guidance-evidence-demonstrate-drug-compliance-foreign-sites-0080.html",
+    "pdf_url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/compliance-enforcement/good-manufacturing-practices/guidance-documents/guidance-evidence-demonstrate-drug-compliance-foreign-sites-0080/guidance-evidence-demonstrate-drug-compliance-foreign-sites-0080.pdf",
+    "source": "Health Canada official GMP guidance PDF",
+    "country": "Canada",
+    "fei": "",
+    "location": "",
+    "notes": "Key guidance for Indian and other foreign pharmaceutical manufacturing sites demonstrating GMP compliance for Canadian Drug Establishment Licences."
+  },
+  {
     "type": "Form 483",
     "regulator": "USFDA",
     "company": "Sun Pharmaceutical Industries Ltd - Halol",
@@ -886,6 +961,21 @@
     "location": "Matoda, Gujarat",
     "notes": "Individual Form 483 directly published by FDA; date is Form 483 issue date.",
     "pdf_url": "https://www.fda.gov/media/196371/download"
+  },
+  {
+    "type": "Guideline",
+    "regulator": "TGA",
+    "company": "",
+    "title": "Complying with Quality Standards for Tablets, Capsules and Pills (TGO 101)",
+    "date": "2025-05-01",
+    "status": "Effective",
+    "url": "https://www.tga.gov.au/resources/guidance/complying-quality-standards-tablets-capsules-and-pills",
+    "pdf_url": "https://www.tga.gov.au/sites/default/files/2025-05/complying-with-quality-standards-for-tablets-capsules-and-pills.pdf",
+    "source": "TGA official TGO 101 quality guidance PDF",
+    "country": "Australia",
+    "fei": "",
+    "location": "",
+    "notes": "Quality, control strategy, validation and stability expectations to comply with Therapeutic Goods Order No. 101. Date represents PDF upload month."
   },
   {
     "type": "Warning Letter",
@@ -1066,6 +1156,21 @@
     "pdf_url": ""
   },
   {
+    "type": "Guideline",
+    "regulator": "TGA",
+    "company": "",
+    "title": "Complying with Release for Supply of Medicines (RFS) Rules — GMP",
+    "date": "2024-06-27",
+    "status": "Effective",
+    "url": "https://www.tga.gov.au/resources/guidance/complying-release-supply-medicines-rfs-rules-good-manufacturing-practice-gmp",
+    "pdf_url": "",
+    "source": "TGA official GMP guidance page",
+    "country": "Australia",
+    "fei": "",
+    "location": "",
+    "notes": "Requirements for authorised persons, batch traceability, PQS and overseas manufacturer release for supply. TGA publishes this guidance as an HTML page."
+  },
+  {
     "type": "Form 483",
     "regulator": "USFDA",
     "company": "Cipla Limited - Goa",
@@ -1201,6 +1306,21 @@
     "pdf_url": "https://www.fda.gov/media/196665/download"
   },
   {
+    "type": "Guideline",
+    "regulator": "Health Canada",
+    "company": "",
+    "title": "Good Manufacturing Practices Guidelines for Active Pharmaceutical Ingredients (GUI-0104)",
+    "date": "2022-02-10",
+    "status": "Effective",
+    "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/information-health-product/drugs/guidelines-active-pharmaceutical-ingredients-0104/document.html",
+    "pdf_url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/compliance-enforcement/information-health-product/drugs/guidelines-active-pharmaceutical-ingredients-0104/pub1-eng.pdf",
+    "source": "Health Canada official API GMP PDF",
+    "country": "Canada",
+    "fei": "",
+    "location": "",
+    "notes": "Baseline GMP reference aligned with ICH Q7 for active pharmaceutical ingredient (API) manufacturing, testing, packaging, and storage."
+  },
+  {
     "type": "Form 483",
     "regulator": "USFDA",
     "company": "Lupin Limited",
@@ -1214,6 +1334,66 @@
     "location": "",
     "notes": "Inspection date and one-finding summary are from third-party indexing supplied in the 26 December 2026 monitoring report; PDF text and observation count not independently verified. Reported issue: investigation of unexplained discrepancies did not extend to other potentially associated drug products.",
     "pdf_url": "https://www.fda.gov/media/196664/download"
+  },
+  {
+    "type": "Guideline",
+    "regulator": "Health Canada",
+    "company": "",
+    "title": "Cleaning Validation Guide (GUI-0028)",
+    "date": "2021-06-29",
+    "status": "Effective",
+    "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/compliance-enforcement/good-manufacturing-practices/validation/cleaning-validation-guidelines-guide-0028/document/pub1-eng.pdf",
+    "pdf_url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/compliance-enforcement/good-manufacturing-practices/validation/cleaning-validation-guidelines-guide-0028/document/pub1-eng.pdf",
+    "source": "Health Canada official GMP guidance PDF",
+    "country": "Canada",
+    "fei": "",
+    "location": "",
+    "notes": "Baseline Health Canada guidance on equipment cleaning validation for drug manufacturing."
+  },
+  {
+    "type": "Guideline",
+    "regulator": "Health Canada",
+    "company": "",
+    "title": "Guidelines for Environmental Control of Drugs During Storage and Transportation (GUI-0069)",
+    "date": "2020-08-24",
+    "status": "Effective",
+    "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/good-manufacturing-practices/guidance-documents/guidelines-temperature-control-drug-products-storage-transportation-0069.html",
+    "pdf_url": "https://www.canada.ca/content/dam/hc-sc/migration/hc-sc/dhp-mps/alt_formats/pdf/compli-conform/gmp-bpf/docs/GUI-0069_V3_EN_Aug%2010.pdf",
+    "source": "Health Canada official GDP/storage PDF",
+    "country": "Canada",
+    "fei": "",
+    "location": "",
+    "notes": "Temperature and environmental control expectations during drug storage, warehousing, and transportation."
+  },
+  {
+    "type": "Guideline",
+    "regulator": "Health Canada",
+    "company": "",
+    "title": "Good Manufacturing Practices Guide for Drug Products (GUI-0001)",
+    "date": "2020-07-01",
+    "status": "Effective",
+    "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/good-manufacturing-practices/guidance-documents/gmp-guidelines-0001/document.html",
+    "pdf_url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/compliance-enforcement/good-manufacturing-practices/guidance-documents/gmp-guidelines-0001/gui-0001-eng.pdf",
+    "source": "Health Canada official GMP guide PDF",
+    "country": "Canada",
+    "fei": "",
+    "location": "",
+    "notes": "Core Health Canada GMP interpretation guide for Part C, Division 2 of the Food and Drug Regulations (finished drug products)."
+  },
+  {
+    "type": "Guideline",
+    "regulator": "Health Canada",
+    "company": "",
+    "title": "Guidance on Drug Establishment Licences (GUI-0002)",
+    "date": "2020-04-01",
+    "status": "Effective",
+    "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/establishment-licences/directives-guidance-documents-policies/guidance-drug-establishment-licences-drug-establishment-licensing-fees-0002/document.html",
+    "pdf_url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/compliance-enforcement/establishment-licences/directives-guidance-documents-policies/guidance-drug-establishment-licences-drug-establishment-licensing-fees-0002/gui-0002-v8-eng.pdf",
+    "source": "Health Canada official DEL guidance PDF",
+    "country": "Canada",
+    "fei": "",
+    "location": "",
+    "notes": "Baseline Drug Establishment Licence (DEL) requirements, GMP compliance evidence, and foreign site listing procedures."
   },
   {
     "type": "Form 483",
