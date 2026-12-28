@@ -1,452 +1,77 @@
 {
-  "checked_utc": "2026-12-28T09:41:47.477826+00:00",
+  "checked_utc": "2026-12-28T17:32:09.244668+00:00",
   "status": "partial",
   "scope": "India Form 483, India Warning Letters, Quality-only Guidelines (India, USFDA, TGA, Health Canada, EU GMP)",
   "ok_sources": 7,
+  "partial_sources": 0,
   "blocked_sources": 1,
   "failed_sources": 2,
-  "total_records": 172,
-  "new_records": 55,
+  "total_records": 157,
+  "new_records": 8,
   "added": [
     {
       "type": "Guideline",
       "regulator": "USFDA",
-      "title": "Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements; Draft Guidance for Industry; Availability",
-      "date": "2026-12-16",
-      "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25598/stability-considerations-for-drug-substances-drug-products-and-associated-labeling-statements-draft",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25598.pdf"
+      "title": "Recommendations on Scale-Up and Postapproval Changes Guidances for Industry; Request for Comments; Reopening of the Comment Period",
+      "date": "2026-06-11",
+      "url": "https://www.federalregister.gov/documents/2026/06/11/2026-11690/recommendations-on-scale-up-and-postapproval-changes-guidances-for-industry-request-for-comments",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-06-11/pdf/2026-11690.pdf"
     },
     {
       "type": "Guideline",
       "regulator": "USFDA",
-      "title": "Sunlamp Products; Amendment to Performance Standard",
-      "date": "2026-12-08",
-      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24834/sunlamp-products-amendment-to-performance-standard",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/pdf/2026-24834.pdf"
+      "title": "Developing Specifications for In-Home Disposal Systems for Opioid Analgesics Dispensed in an Outpatient Setting; Establishment of a Public Docket; Request for Comments",
+      "date": "2026-03-06",
+      "url": "https://www.federalregister.gov/documents/2026/03/06/2026-04479/developing-specifications-for-in-home-disposal-systems-for-opioid-analgesics-dispensed-in-an",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-06/pdf/2026-04479.pdf"
     },
     {
       "type": "Guideline",
-      "regulator": "USFDA",
-      "title": "Agency Information Collection Activities; Proposed Collection; Current Good Manufacturing Practice and Related Regulations for Blood and Blood Components; Requirements for Donation Testing, Donor Notifications, and “Lookback”",
-      "date": "2026-11-30",
-      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24169/agency-information-collection-activities-proposed-collection-current-good-manufacturing-practice-and",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24169.pdf"
+      "regulator": "Health Canada",
+      "title": "Health Canada has changed how it screens drug establishment licence applications",
+      "date": "2026-10-15",
+      "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/establishment-licences/drug-establishment-licensing-bulletin/new-website-health-product-shortages.html",
+      "pdf_url": ""
     },
     {
       "type": "Guideline",
-      "regulator": "USFDA",
-      "title": "Over-the-Counter Monograph Order Requests: Format and Content; Guidance for Industry; Availability",
-      "date": "2026-11-25",
-      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-24015/over-the-counter-monograph-order-requests-format-and-content-guidance-for-industry-availability",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-24015.pdf"
+      "regulator": "Health Canada",
+      "title": "Guide to distributing drugs intended for the Canadian market for consumption or use outside Canada (GUI-0145)",
+      "date": "2026-10-07",
+      "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/applications-submissions/guidance-documents/guide-distributing-drugs-intended-canadian-market-consumption-use-outside-canada-0145.html",
+      "pdf_url": ""
     },
     {
       "type": "Guideline",
-      "regulator": "USFDA",
-      "title": "Compounding Animal Drugs From Bulk Drug Substances: Compounding Under CGMP in Federally-Registered Facilities; Draft Guidance for Industry; Extension of Comment Period",
-      "date": "2026-11-25",
-      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23995/compounding-animal-drugs-from-bulk-drug-substances-compounding-under-cgmp-in-federally-registered",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-23995.pdf"
+      "regulator": "Health Canada",
+      "title": "Guide on the exceptional importation and sale of drugs in response to shortages and discontinuations (GUI-0148)",
+      "date": "2026-10-07",
+      "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/applications-submissions/guidance-documents/guide-exceptional-importation-sale-drugs-response-shortages-discontinuations-0148.html",
+      "pdf_url": ""
     },
     {
       "type": "Guideline",
-      "regulator": "USFDA",
-      "title": "Potency Assurance for Cellular and Gene Therapy Products; Guidance for Industry; Availability",
-      "date": "2026-11-03",
-      "url": "https://www.federalregister.gov/documents/2026/11/03/2026-22427/potency-assurance-for-cellular-and-gene-therapy-products-guidance-for-industry-availability",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-03/pdf/2026-22427.pdf"
+      "regulator": "Health Canada",
+      "title": "Natural health products good manufacturing practices pre-inspection package",
+      "date": "2026-04-24",
+      "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/good-manufacturing-practices/guidance-documents/natural-health-products-good-manufacturing-practices-pre-inspection-package.html",
+      "pdf_url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/compliance-enforcement/information-health-product/drugs/recall-policy-0016/recall-policy-0016POL-0016-2019-08-06-eng.pdf"
     },
     {
       "type": "Guideline",
-      "regulator": "USFDA",
-      "title": "Hazard Analysis and Risk-Based Preventive Controls for Human Food; Draft Guidance for Industry; Availability",
-      "date": "2026-10-23",
-      "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21669/hazard-analysis-and-risk-based-preventive-controls-for-human-food-draft-guidance-for-industry",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-23/pdf/2026-21669.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "USFDA",
-      "title": "Postapproval Manufacturing Changes to Biosimilar and Interchangeable Biosimilar Products: Questions and Answers; Guidance for Industry; Availability",
-      "date": "2026-10-13",
-      "url": "https://www.federalregister.gov/documents/2026/10/13/2026-20817/postapproval-manufacturing-changes-to-biosimilar-and-interchangeable-biosimilar-products-questions",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-13/pdf/2026-20817.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "USFDA",
-      "title": "Chemistry, Manufacturing, and Controls Development and Readiness Pilot Program; Program Announcement",
-      "date": "2026-09-21",
-      "url": "https://www.federalregister.gov/documents/2026/09/21/2026-19277/chemistry-manufacturing-and-controls-development-and-readiness-pilot-program-program-announcement",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-09-21/pdf/2026-19277.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "USFDA",
-      "title": "Recommendations for the Development of Blood Collection, Processing, and Storage Systems for the Manufacture of Blood Components Using the Buffy Coat Method; Guidance for Industry; Availability",
-      "date": "2026-09-17",
-      "url": "https://www.federalregister.gov/documents/2026/09/17/2026-19080/recommendations-for-the-development-of-blood-collection-processing-and-storage-systems-for-the",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-09-17/pdf/2026-19080.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "USFDA",
-      "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Biological Products: Reporting of Biological Product Deviations and Human Cells, Tissues, and Cellular and Tissue-Based Produc",
-      "date": "2026-09-16",
-      "url": "https://www.federalregister.gov/documents/2026/09/16/2026-18946/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-09-16/pdf/2026-18946.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "USFDA",
-      "title": "Compounding Animal Drugs From Bulk Drug Substances: Compounding Under CGMP in Federally-Registered Facilities; Draft Guidance for Industry; Availability; Agency Information Collection Activities; Proposed Collection; Comment Request",
-      "date": "2026-08-28",
-      "url": "https://www.federalregister.gov/documents/2026/08/28/2026-17580/compounding-animal-drugs-from-bulk-drug-substances-compounding-under-cgmp-in-federally-registered",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-08-28/pdf/2026-17580.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "USFDA",
-      "title": "Potency Assessment of Active Immunotherapy Products; Draft Guidance for Industry; Availability",
-      "date": "2026-08-20",
-      "url": "https://www.federalregister.gov/documents/2026/08/20/2026-16960/potency-assessment-of-active-immunotherapy-products-draft-guidance-for-industry-availability",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-08-20/pdf/2026-16960.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "USFDA",
-      "title": "Frequently Asked Questions-Developing Potential Cellular and Gene Therapy Products; Final Guidance for Industry; Availability",
-      "date": "2026-08-20",
-      "url": "https://www.federalregister.gov/documents/2026/08/20/2026-16959/frequently-asked-questions-developing-potential-cellular-and-gene-therapy-products-final-guidance",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-08-20/pdf/2026-16959.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "USFDA",
-      "title": "Container Closure Systems for Human Drugs and Biological Products; Draft Guidance for Industry; Availability",
-      "date": "2026-08-14",
-      "url": "https://www.federalregister.gov/documents/2026/08/14/2026-16638/container-closure-systems-for-human-drugs-and-biological-products-draft-guidance-for-industry",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-08-14/pdf/2026-16638.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "USFDA",
-      "title": "Evaluating the Safety of Antimicrobial New Animal Drugs With Regard to their Microbiological Effects on Bacteria of Human Health Concern; Guidance for Industry; Availability",
-      "date": "2026-08-06",
-      "url": "https://www.federalregister.gov/documents/2026/08/06/2026-15951/evaluating-the-safety-of-antimicrobial-new-animal-drugs-with-regard-to-their-microbiological-effects",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-08-06/pdf/2026-15951.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "USFDA",
-      "title": "Biosimilar and Interchangeable Biosimilar Products: Considerations for Container Closure Systems and Device Constituent Parts; Draft Guidance for Industry; Availability",
-      "date": "2026-08-03",
-      "url": "https://www.federalregister.gov/documents/2026/08/03/2026-15630/biosimilar-and-interchangeable-biosimilar-products-considerations-for-container-closure-systems-and",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-08-03/pdf/2026-15630.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "USFDA",
-      "title": "FDA's Strategy Document on Facilitating Chemistry, Manufacturing, and Controls Readiness for Products With Accelerated Clinical Development",
-      "date": "2026-07-23",
-      "url": "https://www.federalregister.gov/documents/2026/07/23/2026-14898/fdas-strategy-document-on-facilitating-chemistry-manufacturing-and-controls-readiness-for-products",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-07-23/pdf/2026-14898.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "USFDA",
-      "title": "Formal Meetings Between FDA and Sponsors or Requestors of Over-the-Counter Monograph Drugs",
-      "date": "2026-07-14",
-      "url": "https://www.federalregister.gov/documents/2026/07/14/2026-14120/formal-meetings-between-fda-and-sponsors-or-requestors-of-over-the-counter-monograph-drugs",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-07-14/pdf/2026-14120.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "USFDA",
-      "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Current Good Manufacturing Practice (CGMP): Manufacturing, Processing, Packing, and Holding of Drugs; GMP for Finished Pharmac",
-      "date": "2026-05-21",
-      "url": "https://www.federalregister.gov/documents/2026/05/21/2026-10188/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-05-21/pdf/2026-10188.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "USFDA",
-      "title": "Establishing Impurity Specifications for Antibiotics; Draft Guidance for Industry; Availability",
-      "date": "2026-04-20",
-      "url": "https://www.federalregister.gov/documents/2026/04/20/2026-07629/establishing-impurity-specifications-for-antibiotics-draft-guidance-for-industry-availability",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-04-20/pdf/2026-07629.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "USFDA",
-      "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Current Good Manufacturing Practice in Manufacturing, Packaging, Labeling, or Holding Operations for Dietary Supplements",
-      "date": "2026-06-18",
-      "url": "https://www.federalregister.gov/documents/2026/06/18/2026-12238/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-06-18/pdf/2026-12238.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "USFDA",
-      "title": "Responding to FDA Form 483 Observations at the Conclusion of a Drug CGMP Inspection: Draft Guidance for Industry; Availability",
-      "date": "2026-03-09",
-      "url": "https://www.federalregister.gov/documents/2026/03/09/2026-04578/responding-to-fda-form-483-observations-at-the-conclusion-of-a-drug-cgmp-inspection-draft-guidance",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-09/pdf/2026-04578.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "USFDA",
-      "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Biological Products: Reporting of Biological Product Deviations and Human Cells, Tissues, and Cellular and Tissue-Based Product Deviations in Manufacturing.",
-      "date": "2026-02-25",
-      "url": "https://www.federalregister.gov/documents/2026/02/25/2026-03773/agency-information-collection-activities-proposed-collection-comment-request-biological-products",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-02-25/pdf/2026-03773.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "USFDA",
-      "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Current Good Manufacturing Practice Regulations for Medicated Feeds",
-      "date": "2026-02-25",
-      "url": "https://www.federalregister.gov/documents/2026/02/25/2026-03772/agency-information-collection-activities-proposed-collection-comment-request-current-good",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-02-25/pdf/2026-03772.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "USFDA",
-      "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Current Good Manufacturing Practice in Manufacturing, Packaging, Labeling, or Holding Operations for Dietary Supplements",
-      "date": "2026-02-24",
-      "url": "https://www.federalregister.gov/documents/2026/02/24/2026-03589/agency-information-collection-activities-proposed-collection-comment-request-current-good",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-02-24/pdf/2026-03589.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "USFDA",
-      "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Current Good Manufacturing Practice (CGMP): Manufacturing, Processing, Packing, and Holding of Drugs; GMP for Finished Pharmaceuticals (Including Active Pharmac",
-      "date": "2026-02-20",
-      "url": "https://www.federalregister.gov/documents/2026/02/20/2026-03326/agency-information-collection-activities-proposed-collection-comment-request-current-good",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-02-20/pdf/2026-03326.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "USFDA",
-      "title": "Voluntary Quality Management Maturity Prototype Assessment Protocol Evaluation Program",
-      "date": "2026-02-11",
-      "url": "https://www.federalregister.gov/documents/2026/02/11/2026-02768/voluntary-quality-management-maturity-prototype-assessment-protocol-evaluation-program",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-02-11/pdf/2026-02768.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "USFDA",
-      "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Current Good Manufacturing Practices for Positron Emission Tomography Drugs",
-      "date": "2025-12-29",
-      "url": "https://www.federalregister.gov/documents/2025/12/29/2025-23859/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2025-12-29/pdf/2025-23859.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "USFDA",
-      "title": "Recommendations on Scale-Up and Postapproval Changes Guidances for Industry; Request for Comments",
-      "date": "2026-03-03",
-      "url": "https://www.federalregister.gov/documents/2026/03/03/2026-04196/recommendations-on-scale-up-and-postapproval-changes-guidances-for-industry-request-for-comments",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-03/pdf/2026-04196.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "USFDA",
-      "title": "M4Q(R2) The Common Technical Document for the Registration of Pharmaceuticals for Human Use: Quality; International Council for Harmonisation; Draft Guidance for Industry; Availability",
-      "date": "2026-01-21",
-      "url": "https://www.federalregister.gov/documents/2026/01/21/2026-01073/m4qr2-the-common-technical-document-for-the-registration-of-pharmaceuticals-for-human-use-quality",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-01-21/pdf/2026-01073.pdf"
+      "regulator": "Health Canada",
+      "title": "Explanatory notes for drug establishments on the preparation of a site master file (GUI-0005)",
+      "date": "2026-04-10",
+      "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/establishment-licences/directives-guidance-documents-policies/annex-1-explanatory-notes-industry-preparation-site-master.html",
+      "pdf_url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/compliance-enforcement/establishment-licences/directives-guidance-documents-policies/annex-1-explanatory-notes-industry-preparation-site-master/annex-1-explanatory-notes-industry-preparation-site-master.pdf"
     },
     {
       "type": "Guideline",
       "regulator": "EU GMP",
-      "title": "ICH Q1 Guideline on stability testing of drug substances and drug products - Step 5",
-      "date": "2026-12-11",
-      "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-q1-guideline-stability-testing-drug-substances-drug-products-step-5_en.pdf",
-      "pdf_url": "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-q1-guideline-stability-testing-drug-substances-drug-products-step-5_en.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "EU GMP",
-      "title": "Concept paper on revision of the guidelines on good manufacturing Practice for medicinal products – Annex 14 Manufacture of medicinal products derived from human blood or plasma",
-      "date": "2026-12-11",
-      "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/concept-paper-revision-guidelines-good-manufacturing-practice-medicinal-products-annex-14-manufacture-medicinal-products-derived-human-blood-or-plasma_en.pdf",
-      "pdf_url": "https://www.ema.europa.eu/en/documents/scientific-guideline/concept-paper-revision-guidelines-good-manufacturing-practice-medicinal-products-annex-14-manufacture-medicinal-products-derived-human-blood-or-plasma_en.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "EU GMP",
-      "title": "ICH Q3C(R10) Guideline on revised monographs for compounds specific PDEs of Dichloromethane, N,NDimethylformamide and Ethylene Glycol - Step 2b",
-      "date": "2026-12-11",
-      "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-q3cr10-guideline-revised-monographs-compounds-specific-pdes-dichloromethane-nndimethylformamide-ethylene-glycol-step-2b_en.pdf",
-      "pdf_url": "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-q3cr10-guideline-revised-monographs-compounds-specific-pdes-dichloromethane-nndimethylformamide-ethylene-glycol-step-2b_en.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "EU GMP",
-      "title": "Guidance on good manufacturing practice and good distribution practice: Questions and answers",
-      "date": "2026-12-17",
-      "url": "https://www.ema.europa.eu/en/human-regulatory-overview/research-development/compliance-research-development/good-manufacturing-practice/guidance-good-manufacturing-practice-good-distribution-practice-questions-answers",
-      "pdf_url": "https://www.ema.europa.eu/en/documents/other/questions-and-answers-gmp-requirements-applicable-early-manufacturing-steps-comminuted-plants-and-herbal-extracts-used-active-substances_en.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "EU GMP",
-      "title": "Data quality framework for medicines regulation",
-      "date": "2026-12-10",
-      "url": "https://www.ema.europa.eu/en/about-us/how-we-work/data-regulation-big-data-other-sources/data-quality-framework-medicines-regulation",
-      "pdf_url": "https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/draft-data-quality-framework-dqf-eu-medicines-regulation-application-collection-management-submission-adverse-drug-reaction-reports_en.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "EU GMP",
-      "title": "Data Quality Framework for structured medicinal product data (PMS)",
-      "date": "2026-12-10",
-      "url": "https://www.ema.europa.eu/system/files/documents/other/pms-data-quality-framework-en.pdf",
-      "pdf_url": "https://www.ema.europa.eu/system/files/documents/other/pms-data-quality-framework-en.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "EU GMP",
-      "title": "Introduction",
-      "date": "2026-12-28",
-      "url": "https://health.ec.europa.eu/document/download/4c7b03e0-4e60-49d0-ba10-cb3108893ddf_en?filename=2011_intro_en.pdf",
-      "pdf_url": "https://health.ec.europa.eu/document/download/4c7b03e0-4e60-49d0-ba10-cb3108893ddf_en?filename=2011_intro_en.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "EU GMP",
-      "title": "MRA Batch Certificate",
-      "date": "2026-12-28",
-      "url": "https://health.ec.europa.eu/document/download/19052fee-a596-47a1-b564-052128360d82_en?filename=mra_batch-certificate_05-2011.pdf",
-      "pdf_url": "https://health.ec.europa.eu/document/download/19052fee-a596-47a1-b564-052128360d82_en?filename=mra_batch-certificate_05-2011.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "EU GMP",
-      "title": "Reflection paper on Good Manufacturing Practice and Marketing Authorisation Holders",
-      "date": "2026-12-28",
-      "url": "https://health.ec.europa.eu/document/download/c3bac13b-689e-4d01-8321-dbf088bb692a_en?filename=gmp_mah_rp_en.pdf",
-      "pdf_url": "https://health.ec.europa.eu/document/download/c3bac13b-689e-4d01-8321-dbf088bb692a_en?filename=gmp_mah_rp_en.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "EU GMP",
-      "title": "Manufacture of Sterile Medicinal Products",
-      "date": "2026-12-28",
-      "url": "https://health.ec.europa.eu/document/download/e05af55b-38e9-42bf-8495-194bbf0b9262_en?filename=20220825_gmp-an1_en_0.pdf",
-      "pdf_url": "https://health.ec.europa.eu/document/download/e05af55b-38e9-42bf-8495-194bbf0b9262_en?filename=20220825_gmp-an1_en_0.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "EU GMP",
-      "title": "Manufacture of Radiopharmaceuticals",
-      "date": "2026-12-28",
-      "url": "https://health.ec.europa.eu/document/download/bf281e1f-4897-469a-ba60-18d867b14a94_en?filename=2008_09_annex3_en.pdf",
-      "pdf_url": "https://health.ec.europa.eu/document/download/bf281e1f-4897-469a-ba60-18d867b14a94_en?filename=2008_09_annex3_en.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "EU GMP",
-      "title": "Manufacture of Medicinal Gases",
-      "date": "2026-12-28",
-      "url": "https://health.ec.europa.eu/document/download/b9dfcd18-73d2-45f8-a3a7-e4558fdc2d58_en?filename=2009_07_annex6.pdf",
-      "pdf_url": "https://health.ec.europa.eu/document/download/b9dfcd18-73d2-45f8-a3a7-e4558fdc2d58_en?filename=2009_07_annex6.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "EU GMP",
-      "title": "Manufacture of Herbal Medicinal Products",
-      "date": "2026-12-28",
-      "url": "https://health.ec.europa.eu/document/download/fd318dd6-2404-4e67-82b0-2324825e4d90_en?filename=vol4_an7_2008_09_en.pdf",
-      "pdf_url": "https://health.ec.europa.eu/document/download/fd318dd6-2404-4e67-82b0-2324825e4d90_en?filename=vol4_an7_2008_09_en.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "EU GMP",
-      "title": "Sampling of Starting and Packaging Materials",
-      "date": "2026-12-28",
-      "url": "https://health.ec.europa.eu/document/download/22d03c04-8512-4336-89dd-556771fca388_en?filename=anx08_en.pdf",
-      "pdf_url": "https://health.ec.europa.eu/document/download/22d03c04-8512-4336-89dd-556771fca388_en?filename=anx08_en.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "EU GMP",
-      "title": "Manufacture of Liquids, Creams and Ointments",
-      "date": "2026-12-28",
-      "url": "https://health.ec.europa.eu/document/download/3db7d485-61e2-4f61-a16a-82a6dbf0e914_en?filename=anx09_en.pdf",
-      "pdf_url": "https://health.ec.europa.eu/document/download/3db7d485-61e2-4f61-a16a-82a6dbf0e914_en?filename=anx09_en.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "EU GMP",
-      "title": "Manufacture of Pressurised Metered Dose Aerosol Preparations for Inhalation",
-      "date": "2026-12-28",
-      "url": "https://health.ec.europa.eu/document/download/2a19f8d5-cc25-44ea-9296-d38e3a6c278c_en?filename=anx10_en.pdf",
-      "pdf_url": "https://health.ec.europa.eu/document/download/2a19f8d5-cc25-44ea-9296-d38e3a6c278c_en?filename=anx10_en.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "EU GMP",
-      "title": "Computerised Systems",
-      "date": "2026-12-28",
-      "url": "https://health.ec.europa.eu/document/download/8d305550-dd22-4dad-8463-2ddb4a1345f1_en?filename=annex11_01-2011_en.pdf",
-      "pdf_url": "https://health.ec.europa.eu/document/download/8d305550-dd22-4dad-8463-2ddb4a1345f1_en?filename=annex11_01-2011_en.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "EU GMP",
-      "title": "Use of Ionising Radiation in the Manufacture of Medicinal Products",
-      "date": "2026-12-28",
-      "url": "https://health.ec.europa.eu/document/download/363e435b-23cf-4cb3-9c74-322addb81340_en?filename=anx12_en.pdf",
-      "pdf_url": "https://health.ec.europa.eu/document/download/363e435b-23cf-4cb3-9c74-322addb81340_en?filename=anx12_en.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "EU GMP",
-      "title": "Manufacture of Products derived from Human Blood or Human Plasma",
-      "date": "2026-12-28",
-      "url": "https://health.ec.europa.eu/document/download/a28a88b2-d510-40c6-a40d-c1989819e13e_en?filename=annex14_rev30-03_2011_en.pdf",
-      "pdf_url": "https://health.ec.europa.eu/document/download/a28a88b2-d510-40c6-a40d-c1989819e13e_en?filename=annex14_rev30-03_2011_en.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "EU GMP",
-      "title": "Qualification and validation",
-      "date": "2026-12-28",
-      "url": "https://health.ec.europa.eu/document/download/7c6c5b3c-4902-46ea-b7ab-7608682fb68d_en?filename=2015-10_annex15.pdf",
-      "pdf_url": "https://health.ec.europa.eu/document/download/7c6c5b3c-4902-46ea-b7ab-7608682fb68d_en?filename=2015-10_annex15.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "EU GMP",
-      "title": "Certification by a Qualified Person and Batch Release",
-      "date": "2026-12-28",
-      "url": "https://health.ec.europa.eu/document/download/20c41532-33d5-4635-ae80-8735d3d09fe0_en?filename=v4_an16_201510_en.pdf",
-      "pdf_url": "https://health.ec.europa.eu/document/download/20c41532-33d5-4635-ae80-8735d3d09fe0_en?filename=v4_an16_201510_en.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "EU GMP",
-      "title": "Real Time Release Testing and Parametric release",
-      "date": "2026-12-28",
-      "url": "https://health.ec.europa.eu/document/download/78d31fc9-760f-4fe9-9ccd-95595ef48a71_en?filename=2018_annex17_en.pdf",
-      "pdf_url": "https://health.ec.europa.eu/document/download/78d31fc9-760f-4fe9-9ccd-95595ef48a71_en?filename=2018_annex17_en.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "EU GMP",
-      "title": "Reference and Retention Samples",
-      "date": "2026-12-28",
-      "url": "https://health.ec.europa.eu/document/download/b9b0cf46-07a6-4243-b801-446ccfcd2d72_en?filename=2005_12_14_annex19_en.pdf",
-      "pdf_url": "https://health.ec.europa.eu/document/download/b9b0cf46-07a6-4243-b801-446ccfcd2d72_en?filename=2005_12_14_annex19_en.pdf"
-    },
-    {
-      "type": "Guideline",
-      "regulator": "EU GMP",
-      "title": "Glossary",
-      "date": "2026-12-28",
-      "url": "https://health.ec.europa.eu/document/download/e99884fd-2b52-470b-9453-10346ddb6cbd_en?filename=glos4en200408_en.pdf",
-      "pdf_url": "https://health.ec.europa.eu/document/download/e99884fd-2b52-470b-9453-10346ddb6cbd_en?filename=glos4en200408_en.pdf"
+      "title": "EU GMP Annex 19 - Reference and Retention Samples",
+      "date": "",
+      "url": "https://health.ec.europa.eu/document/download/831d392e-bcc4-4552-8011-2b724b8655de_en?filename=c2026-4135_en_act_en.pdf",
+      "pdf_url": "https://health.ec.europa.eu/document/download/831d392e-bcc4-4552-8011-2b724b8655de_en?filename=c2026-4135_en_act_en.pdf"
     }
   ],
   "sources": {
@@ -467,257 +92,25 @@
       "endpoint": "https://www.federalregister.gov/api/v1/documents.json",
       "ok": true,
       "status": "ok",
-      "items_in_feed": 435,
-      "qualified_items": 32,
-      "new_records": 31,
+      "items_in_feed": 505,
+      "qualified_items": 17,
+      "new_records": 2,
       "added": [
         {
           "type": "Guideline",
           "regulator": "USFDA",
-          "title": "Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements; Draft Guidance for Industry; Availability",
-          "date": "2026-12-16",
-          "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25598/stability-considerations-for-drug-substances-drug-products-and-associated-labeling-statements-draft",
-          "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25598.pdf"
+          "title": "Recommendations on Scale-Up and Postapproval Changes Guidances for Industry; Request for Comments; Reopening of the Comment Period",
+          "date": "2026-06-11",
+          "url": "https://www.federalregister.gov/documents/2026/06/11/2026-11690/recommendations-on-scale-up-and-postapproval-changes-guidances-for-industry-request-for-comments",
+          "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-06-11/pdf/2026-11690.pdf"
         },
         {
           "type": "Guideline",
           "regulator": "USFDA",
-          "title": "Sunlamp Products; Amendment to Performance Standard",
-          "date": "2026-12-08",
-          "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24834/sunlamp-products-amendment-to-performance-standard",
-          "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/pdf/2026-24834.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "USFDA",
-          "title": "Agency Information Collection Activities; Proposed Collection; Current Good Manufacturing Practice and Related Regulations for Blood and Blood Components; Requirements for Donation Testing, Donor Notifications, and “Lookback”",
-          "date": "2026-11-30",
-          "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24169/agency-information-collection-activities-proposed-collection-current-good-manufacturing-practice-and",
-          "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24169.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "USFDA",
-          "title": "Over-the-Counter Monograph Order Requests: Format and Content; Guidance for Industry; Availability",
-          "date": "2026-11-25",
-          "url": "https://www.federalregister.gov/documents/2026/11/25/2026-24015/over-the-counter-monograph-order-requests-format-and-content-guidance-for-industry-availability",
-          "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-24015.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "USFDA",
-          "title": "Compounding Animal Drugs From Bulk Drug Substances: Compounding Under CGMP in Federally-Registered Facilities; Draft Guidance for Industry; Extension of Comment Period",
-          "date": "2026-11-25",
-          "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23995/compounding-animal-drugs-from-bulk-drug-substances-compounding-under-cgmp-in-federally-registered",
-          "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-23995.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "USFDA",
-          "title": "Potency Assurance for Cellular and Gene Therapy Products; Guidance for Industry; Availability",
-          "date": "2026-11-03",
-          "url": "https://www.federalregister.gov/documents/2026/11/03/2026-22427/potency-assurance-for-cellular-and-gene-therapy-products-guidance-for-industry-availability",
-          "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-03/pdf/2026-22427.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "USFDA",
-          "title": "Hazard Analysis and Risk-Based Preventive Controls for Human Food; Draft Guidance for Industry; Availability",
-          "date": "2026-10-23",
-          "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21669/hazard-analysis-and-risk-based-preventive-controls-for-human-food-draft-guidance-for-industry",
-          "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-23/pdf/2026-21669.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "USFDA",
-          "title": "Postapproval Manufacturing Changes to Biosimilar and Interchangeable Biosimilar Products: Questions and Answers; Guidance for Industry; Availability",
-          "date": "2026-10-13",
-          "url": "https://www.federalregister.gov/documents/2026/10/13/2026-20817/postapproval-manufacturing-changes-to-biosimilar-and-interchangeable-biosimilar-products-questions",
-          "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-13/pdf/2026-20817.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "USFDA",
-          "title": "Chemistry, Manufacturing, and Controls Development and Readiness Pilot Program; Program Announcement",
-          "date": "2026-09-21",
-          "url": "https://www.federalregister.gov/documents/2026/09/21/2026-19277/chemistry-manufacturing-and-controls-development-and-readiness-pilot-program-program-announcement",
-          "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-09-21/pdf/2026-19277.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "USFDA",
-          "title": "Recommendations for the Development of Blood Collection, Processing, and Storage Systems for the Manufacture of Blood Components Using the Buffy Coat Method; Guidance for Industry; Availability",
-          "date": "2026-09-17",
-          "url": "https://www.federalregister.gov/documents/2026/09/17/2026-19080/recommendations-for-the-development-of-blood-collection-processing-and-storage-systems-for-the",
-          "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-09-17/pdf/2026-19080.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "USFDA",
-          "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Biological Products: Reporting of Biological Product Deviations and Human Cells, Tissues, and Cellular and Tissue-Based Produc",
-          "date": "2026-09-16",
-          "url": "https://www.federalregister.gov/documents/2026/09/16/2026-18946/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
-          "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-09-16/pdf/2026-18946.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "USFDA",
-          "title": "Compounding Animal Drugs From Bulk Drug Substances: Compounding Under CGMP in Federally-Registered Facilities; Draft Guidance for Industry; Availability; Agency Information Collection Activities; Proposed Collection; Comment Request",
-          "date": "2026-08-28",
-          "url": "https://www.federalregister.gov/documents/2026/08/28/2026-17580/compounding-animal-drugs-from-bulk-drug-substances-compounding-under-cgmp-in-federally-registered",
-          "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-08-28/pdf/2026-17580.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "USFDA",
-          "title": "Potency Assessment of Active Immunotherapy Products; Draft Guidance for Industry; Availability",
-          "date": "2026-08-20",
-          "url": "https://www.federalregister.gov/documents/2026/08/20/2026-16960/potency-assessment-of-active-immunotherapy-products-draft-guidance-for-industry-availability",
-          "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-08-20/pdf/2026-16960.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "USFDA",
-          "title": "Frequently Asked Questions-Developing Potential Cellular and Gene Therapy Products; Final Guidance for Industry; Availability",
-          "date": "2026-08-20",
-          "url": "https://www.federalregister.gov/documents/2026/08/20/2026-16959/frequently-asked-questions-developing-potential-cellular-and-gene-therapy-products-final-guidance",
-          "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-08-20/pdf/2026-16959.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "USFDA",
-          "title": "Container Closure Systems for Human Drugs and Biological Products; Draft Guidance for Industry; Availability",
-          "date": "2026-08-14",
-          "url": "https://www.federalregister.gov/documents/2026/08/14/2026-16638/container-closure-systems-for-human-drugs-and-biological-products-draft-guidance-for-industry",
-          "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-08-14/pdf/2026-16638.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "USFDA",
-          "title": "Evaluating the Safety of Antimicrobial New Animal Drugs With Regard to their Microbiological Effects on Bacteria of Human Health Concern; Guidance for Industry; Availability",
-          "date": "2026-08-06",
-          "url": "https://www.federalregister.gov/documents/2026/08/06/2026-15951/evaluating-the-safety-of-antimicrobial-new-animal-drugs-with-regard-to-their-microbiological-effects",
-          "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-08-06/pdf/2026-15951.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "USFDA",
-          "title": "Biosimilar and Interchangeable Biosimilar Products: Considerations for Container Closure Systems and Device Constituent Parts; Draft Guidance for Industry; Availability",
-          "date": "2026-08-03",
-          "url": "https://www.federalregister.gov/documents/2026/08/03/2026-15630/biosimilar-and-interchangeable-biosimilar-products-considerations-for-container-closure-systems-and",
-          "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-08-03/pdf/2026-15630.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "USFDA",
-          "title": "FDA's Strategy Document on Facilitating Chemistry, Manufacturing, and Controls Readiness for Products With Accelerated Clinical Development",
-          "date": "2026-07-23",
-          "url": "https://www.federalregister.gov/documents/2026/07/23/2026-14898/fdas-strategy-document-on-facilitating-chemistry-manufacturing-and-controls-readiness-for-products",
-          "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-07-23/pdf/2026-14898.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "USFDA",
-          "title": "Formal Meetings Between FDA and Sponsors or Requestors of Over-the-Counter Monograph Drugs",
-          "date": "2026-07-14",
-          "url": "https://www.federalregister.gov/documents/2026/07/14/2026-14120/formal-meetings-between-fda-and-sponsors-or-requestors-of-over-the-counter-monograph-drugs",
-          "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-07-14/pdf/2026-14120.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "USFDA",
-          "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Current Good Manufacturing Practice (CGMP): Manufacturing, Processing, Packing, and Holding of Drugs; GMP for Finished Pharmac",
-          "date": "2026-05-21",
-          "url": "https://www.federalregister.gov/documents/2026/05/21/2026-10188/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
-          "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-05-21/pdf/2026-10188.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "USFDA",
-          "title": "Establishing Impurity Specifications for Antibiotics; Draft Guidance for Industry; Availability",
-          "date": "2026-04-20",
-          "url": "https://www.federalregister.gov/documents/2026/04/20/2026-07629/establishing-impurity-specifications-for-antibiotics-draft-guidance-for-industry-availability",
-          "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-04-20/pdf/2026-07629.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "USFDA",
-          "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Current Good Manufacturing Practice in Manufacturing, Packaging, Labeling, or Holding Operations for Dietary Supplements",
-          "date": "2026-06-18",
-          "url": "https://www.federalregister.gov/documents/2026/06/18/2026-12238/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
-          "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-06-18/pdf/2026-12238.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "USFDA",
-          "title": "Responding to FDA Form 483 Observations at the Conclusion of a Drug CGMP Inspection: Draft Guidance for Industry; Availability",
-          "date": "2026-03-09",
-          "url": "https://www.federalregister.gov/documents/2026/03/09/2026-04578/responding-to-fda-form-483-observations-at-the-conclusion-of-a-drug-cgmp-inspection-draft-guidance",
-          "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-09/pdf/2026-04578.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "USFDA",
-          "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Biological Products: Reporting of Biological Product Deviations and Human Cells, Tissues, and Cellular and Tissue-Based Product Deviations in Manufacturing.",
-          "date": "2026-02-25",
-          "url": "https://www.federalregister.gov/documents/2026/02/25/2026-03773/agency-information-collection-activities-proposed-collection-comment-request-biological-products",
-          "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-02-25/pdf/2026-03773.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "USFDA",
-          "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Current Good Manufacturing Practice Regulations for Medicated Feeds",
-          "date": "2026-02-25",
-          "url": "https://www.federalregister.gov/documents/2026/02/25/2026-03772/agency-information-collection-activities-proposed-collection-comment-request-current-good",
-          "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-02-25/pdf/2026-03772.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "USFDA",
-          "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Current Good Manufacturing Practice in Manufacturing, Packaging, Labeling, or Holding Operations for Dietary Supplements",
-          "date": "2026-02-24",
-          "url": "https://www.federalregister.gov/documents/2026/02/24/2026-03589/agency-information-collection-activities-proposed-collection-comment-request-current-good",
-          "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-02-24/pdf/2026-03589.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "USFDA",
-          "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Current Good Manufacturing Practice (CGMP): Manufacturing, Processing, Packing, and Holding of Drugs; GMP for Finished Pharmaceuticals (Including Active Pharmac",
-          "date": "2026-02-20",
-          "url": "https://www.federalregister.gov/documents/2026/02/20/2026-03326/agency-information-collection-activities-proposed-collection-comment-request-current-good",
-          "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-02-20/pdf/2026-03326.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "USFDA",
-          "title": "Voluntary Quality Management Maturity Prototype Assessment Protocol Evaluation Program",
-          "date": "2026-02-11",
-          "url": "https://www.federalregister.gov/documents/2026/02/11/2026-02768/voluntary-quality-management-maturity-prototype-assessment-protocol-evaluation-program",
-          "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-02-11/pdf/2026-02768.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "USFDA",
-          "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Current Good Manufacturing Practices for Positron Emission Tomography Drugs",
-          "date": "2025-12-29",
-          "url": "https://www.federalregister.gov/documents/2025/12/29/2025-23859/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
-          "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2025-12-29/pdf/2025-23859.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "USFDA",
-          "title": "Recommendations on Scale-Up and Postapproval Changes Guidances for Industry; Request for Comments",
-          "date": "2026-03-03",
-          "url": "https://www.federalregister.gov/documents/2026/03/03/2026-04196/recommendations-on-scale-up-and-postapproval-changes-guidances-for-industry-request-for-comments",
-          "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-03/pdf/2026-04196.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "USFDA",
-          "title": "M4Q(R2) The Common Technical Document for the Registration of Pharmaceuticals for Human Use: Quality; International Council for Harmonisation; Draft Guidance for Industry; Availability",
-          "date": "2026-01-21",
-          "url": "https://www.federalregister.gov/documents/2026/01/21/2026-01073/m4qr2-the-common-technical-document-for-the-registration-of-pharmaceuticals-for-human-use-quality",
-          "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-01-21/pdf/2026-01073.pdf"
+          "title": "Developing Specifications for In-Home Disposal Systems for Opioid Analgesics Dispensed in an Outpatient Setting; Establishment of a Public Docket; Request for Comments",
+          "date": "2026-03-06",
+          "url": "https://www.federalregister.gov/documents/2026/03/06/2026-04479/developing-specifications-for-in-home-disposal-systems-for-opioid-analgesics-dispensed-in-an",
+          "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-06/pdf/2026-04479.pdf"
         }
       ],
       "review_needed": [],
@@ -769,7 +162,7 @@
       "new_records": 0,
       "added": [],
       "review_needed": [],
-      "error": "guidance: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=22); international-scientific-guidelines: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=22); consultations: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read t",
+      "error": "guidance: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=22); international-scientific-guidelines: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=22); consultations: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=22); legislation: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read",
       "feeds": {
         "guidance": {
           "ok": false,
@@ -803,9 +196,50 @@
       "ok": true,
       "status": "ok",
       "items_in_feed": 65,
-      "qualified_items": 0,
-      "new_records": 0,
-      "added": [],
+      "qualified_items": 5,
+      "new_records": 5,
+      "added": [
+        {
+          "type": "Guideline",
+          "regulator": "Health Canada",
+          "title": "Health Canada has changed how it screens drug establishment licence applications",
+          "date": "2026-10-15",
+          "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/establishment-licences/drug-establishment-licensing-bulletin/new-website-health-product-shortages.html",
+          "pdf_url": ""
+        },
+        {
+          "type": "Guideline",
+          "regulator": "Health Canada",
+          "title": "Guide to distributing drugs intended for the Canadian market for consumption or use outside Canada (GUI-0145)",
+          "date": "2026-10-07",
+          "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/applications-submissions/guidance-documents/guide-distributing-drugs-intended-canadian-market-consumption-use-outside-canada-0145.html",
+          "pdf_url": ""
+        },
+        {
+          "type": "Guideline",
+          "regulator": "Health Canada",
+          "title": "Guide on the exceptional importation and sale of drugs in response to shortages and discontinuations (GUI-0148)",
+          "date": "2026-10-07",
+          "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/applications-submissions/guidance-documents/guide-exceptional-importation-sale-drugs-response-shortages-discontinuations-0148.html",
+          "pdf_url": ""
+        },
+        {
+          "type": "Guideline",
+          "regulator": "Health Canada",
+          "title": "Natural health products good manufacturing practices pre-inspection package",
+          "date": "2026-04-24",
+          "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/good-manufacturing-practices/guidance-documents/natural-health-products-good-manufacturing-practices-pre-inspection-package.html",
+          "pdf_url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/compliance-enforcement/information-health-product/drugs/recall-policy-0016/recall-policy-0016POL-0016-2019-08-06-eng.pdf"
+        },
+        {
+          "type": "Guideline",
+          "regulator": "Health Canada",
+          "title": "Explanatory notes for drug establishments on the preparation of a site master file (GUI-0005)",
+          "date": "2026-04-10",
+          "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/establishment-licences/directives-guidance-documents-policies/annex-1-explanatory-notes-industry-preparation-site-master.html",
+          "pdf_url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/compliance-enforcement/establishment-licences/directives-guidance-documents-policies/annex-1-explanatory-notes-industry-preparation-site-master/annex-1-explanatory-notes-industry-preparation-site-master.pdf"
+        }
+      ],
       "review_needed": [],
       "error": "",
       "feeds": {
@@ -837,58 +271,9 @@
       "ok": true,
       "status": "ok",
       "items_in_feed": 657,
-      "qualified_items": 13,
-      "new_records": 6,
-      "added": [
-        {
-          "type": "Guideline",
-          "regulator": "EU GMP",
-          "title": "ICH Q1 Guideline on stability testing of drug substances and drug products - Step 5",
-          "date": "2026-12-11",
-          "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-q1-guideline-stability-testing-drug-substances-drug-products-step-5_en.pdf",
-          "pdf_url": "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-q1-guideline-stability-testing-drug-substances-drug-products-step-5_en.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "EU GMP",
-          "title": "Concept paper on revision of the guidelines on good manufacturing Practice for medicinal products – Annex 14 Manufacture of medicinal products derived from human blood or plasma",
-          "date": "2026-12-11",
-          "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/concept-paper-revision-guidelines-good-manufacturing-practice-medicinal-products-annex-14-manufacture-medicinal-products-derived-human-blood-or-plasma_en.pdf",
-          "pdf_url": "https://www.ema.europa.eu/en/documents/scientific-guideline/concept-paper-revision-guidelines-good-manufacturing-practice-medicinal-products-annex-14-manufacture-medicinal-products-derived-human-blood-or-plasma_en.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "EU GMP",
-          "title": "ICH Q3C(R10) Guideline on revised monographs for compounds specific PDEs of Dichloromethane, N,NDimethylformamide and Ethylene Glycol - Step 2b",
-          "date": "2026-12-11",
-          "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-q3cr10-guideline-revised-monographs-compounds-specific-pdes-dichloromethane-nndimethylformamide-ethylene-glycol-step-2b_en.pdf",
-          "pdf_url": "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-q3cr10-guideline-revised-monographs-compounds-specific-pdes-dichloromethane-nndimethylformamide-ethylene-glycol-step-2b_en.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "EU GMP",
-          "title": "Guidance on good manufacturing practice and good distribution practice: Questions and answers",
-          "date": "2026-12-17",
-          "url": "https://www.ema.europa.eu/en/human-regulatory-overview/research-development/compliance-research-development/good-manufacturing-practice/guidance-good-manufacturing-practice-good-distribution-practice-questions-answers",
-          "pdf_url": "https://www.ema.europa.eu/en/documents/other/questions-and-answers-gmp-requirements-applicable-early-manufacturing-steps-comminuted-plants-and-herbal-extracts-used-active-substances_en.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "EU GMP",
-          "title": "Data quality framework for medicines regulation",
-          "date": "2026-12-10",
-          "url": "https://www.ema.europa.eu/en/about-us/how-we-work/data-regulation-big-data-other-sources/data-quality-framework-medicines-regulation",
-          "pdf_url": "https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/draft-data-quality-framework-dqf-eu-medicines-regulation-application-collection-management-submission-adverse-drug-reaction-reports_en.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "EU GMP",
-          "title": "Data Quality Framework for structured medicinal product data (PMS)",
-          "date": "2026-12-10",
-          "url": "https://www.ema.europa.eu/system/files/documents/other/pms-data-quality-framework-en.pdf",
-          "pdf_url": "https://www.ema.europa.eu/system/files/documents/other/pms-data-quality-framework-en.pdf"
-        }
-      ],
+      "qualified_items": 11,
+      "new_records": 0,
+      "added": [],
       "review_needed": [],
       "error": "",
       "feeds": {
@@ -934,153 +319,17 @@
       "endpoint": "https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en",
       "ok": true,
       "status": "ok",
-      "items_in_feed": 72,
+      "items_in_feed": 38,
       "qualified_items": 35,
-      "new_records": 18,
+      "new_records": 1,
       "added": [
         {
           "type": "Guideline",
           "regulator": "EU GMP",
-          "title": "Introduction",
-          "date": "2026-12-28",
-          "url": "https://health.ec.europa.eu/document/download/4c7b03e0-4e60-49d0-ba10-cb3108893ddf_en?filename=2011_intro_en.pdf",
-          "pdf_url": "https://health.ec.europa.eu/document/download/4c7b03e0-4e60-49d0-ba10-cb3108893ddf_en?filename=2011_intro_en.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "EU GMP",
-          "title": "MRA Batch Certificate",
-          "date": "2026-12-28",
-          "url": "https://health.ec.europa.eu/document/download/19052fee-a596-47a1-b564-052128360d82_en?filename=mra_batch-certificate_05-2011.pdf",
-          "pdf_url": "https://health.ec.europa.eu/document/download/19052fee-a596-47a1-b564-052128360d82_en?filename=mra_batch-certificate_05-2011.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "EU GMP",
-          "title": "Reflection paper on Good Manufacturing Practice and Marketing Authorisation Holders",
-          "date": "2026-12-28",
-          "url": "https://health.ec.europa.eu/document/download/c3bac13b-689e-4d01-8321-dbf088bb692a_en?filename=gmp_mah_rp_en.pdf",
-          "pdf_url": "https://health.ec.europa.eu/document/download/c3bac13b-689e-4d01-8321-dbf088bb692a_en?filename=gmp_mah_rp_en.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "EU GMP",
-          "title": "Manufacture of Sterile Medicinal Products",
-          "date": "2026-12-28",
-          "url": "https://health.ec.europa.eu/document/download/e05af55b-38e9-42bf-8495-194bbf0b9262_en?filename=20220825_gmp-an1_en_0.pdf",
-          "pdf_url": "https://health.ec.europa.eu/document/download/e05af55b-38e9-42bf-8495-194bbf0b9262_en?filename=20220825_gmp-an1_en_0.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "EU GMP",
-          "title": "Manufacture of Radiopharmaceuticals",
-          "date": "2026-12-28",
-          "url": "https://health.ec.europa.eu/document/download/bf281e1f-4897-469a-ba60-18d867b14a94_en?filename=2008_09_annex3_en.pdf",
-          "pdf_url": "https://health.ec.europa.eu/document/download/bf281e1f-4897-469a-ba60-18d867b14a94_en?filename=2008_09_annex3_en.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "EU GMP",
-          "title": "Manufacture of Medicinal Gases",
-          "date": "2026-12-28",
-          "url": "https://health.ec.europa.eu/document/download/b9dfcd18-73d2-45f8-a3a7-e4558fdc2d58_en?filename=2009_07_annex6.pdf",
-          "pdf_url": "https://health.ec.europa.eu/document/download/b9dfcd18-73d2-45f8-a3a7-e4558fdc2d58_en?filename=2009_07_annex6.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "EU GMP",
-          "title": "Manufacture of Herbal Medicinal Products",
-          "date": "2026-12-28",
-          "url": "https://health.ec.europa.eu/document/download/fd318dd6-2404-4e67-82b0-2324825e4d90_en?filename=vol4_an7_2008_09_en.pdf",
-          "pdf_url": "https://health.ec.europa.eu/document/download/fd318dd6-2404-4e67-82b0-2324825e4d90_en?filename=vol4_an7_2008_09_en.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "EU GMP",
-          "title": "Sampling of Starting and Packaging Materials",
-          "date": "2026-12-28",
-          "url": "https://health.ec.europa.eu/document/download/22d03c04-8512-4336-89dd-556771fca388_en?filename=anx08_en.pdf",
-          "pdf_url": "https://health.ec.europa.eu/document/download/22d03c04-8512-4336-89dd-556771fca388_en?filename=anx08_en.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "EU GMP",
-          "title": "Manufacture of Liquids, Creams and Ointments",
-          "date": "2026-12-28",
-          "url": "https://health.ec.europa.eu/document/download/3db7d485-61e2-4f61-a16a-82a6dbf0e914_en?filename=anx09_en.pdf",
-          "pdf_url": "https://health.ec.europa.eu/document/download/3db7d485-61e2-4f61-a16a-82a6dbf0e914_en?filename=anx09_en.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "EU GMP",
-          "title": "Manufacture of Pressurised Metered Dose Aerosol Preparations for Inhalation",
-          "date": "2026-12-28",
-          "url": "https://health.ec.europa.eu/document/download/2a19f8d5-cc25-44ea-9296-d38e3a6c278c_en?filename=anx10_en.pdf",
-          "pdf_url": "https://health.ec.europa.eu/document/download/2a19f8d5-cc25-44ea-9296-d38e3a6c278c_en?filename=anx10_en.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "EU GMP",
-          "title": "Computerised Systems",
-          "date": "2026-12-28",
-          "url": "https://health.ec.europa.eu/document/download/8d305550-dd22-4dad-8463-2ddb4a1345f1_en?filename=annex11_01-2011_en.pdf",
-          "pdf_url": "https://health.ec.europa.eu/document/download/8d305550-dd22-4dad-8463-2ddb4a1345f1_en?filename=annex11_01-2011_en.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "EU GMP",
-          "title": "Use of Ionising Radiation in the Manufacture of Medicinal Products",
-          "date": "2026-12-28",
-          "url": "https://health.ec.europa.eu/document/download/363e435b-23cf-4cb3-9c74-322addb81340_en?filename=anx12_en.pdf",
-          "pdf_url": "https://health.ec.europa.eu/document/download/363e435b-23cf-4cb3-9c74-322addb81340_en?filename=anx12_en.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "EU GMP",
-          "title": "Manufacture of Products derived from Human Blood or Human Plasma",
-          "date": "2026-12-28",
-          "url": "https://health.ec.europa.eu/document/download/a28a88b2-d510-40c6-a40d-c1989819e13e_en?filename=annex14_rev30-03_2011_en.pdf",
-          "pdf_url": "https://health.ec.europa.eu/document/download/a28a88b2-d510-40c6-a40d-c1989819e13e_en?filename=annex14_rev30-03_2011_en.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "EU GMP",
-          "title": "Qualification and validation",
-          "date": "2026-12-28",
-          "url": "https://health.ec.europa.eu/document/download/7c6c5b3c-4902-46ea-b7ab-7608682fb68d_en?filename=2015-10_annex15.pdf",
-          "pdf_url": "https://health.ec.europa.eu/document/download/7c6c5b3c-4902-46ea-b7ab-7608682fb68d_en?filename=2015-10_annex15.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "EU GMP",
-          "title": "Certification by a Qualified Person and Batch Release",
-          "date": "2026-12-28",
-          "url": "https://health.ec.europa.eu/document/download/20c41532-33d5-4635-ae80-8735d3d09fe0_en?filename=v4_an16_201510_en.pdf",
-          "pdf_url": "https://health.ec.europa.eu/document/download/20c41532-33d5-4635-ae80-8735d3d09fe0_en?filename=v4_an16_201510_en.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "EU GMP",
-          "title": "Real Time Release Testing and Parametric release",
-          "date": "2026-12-28",
-          "url": "https://health.ec.europa.eu/document/download/78d31fc9-760f-4fe9-9ccd-95595ef48a71_en?filename=2018_annex17_en.pdf",
-          "pdf_url": "https://health.ec.europa.eu/document/download/78d31fc9-760f-4fe9-9ccd-95595ef48a71_en?filename=2018_annex17_en.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "EU GMP",
-          "title": "Reference and Retention Samples",
-          "date": "2026-12-28",
-          "url": "https://health.ec.europa.eu/document/download/b9b0cf46-07a6-4243-b801-446ccfcd2d72_en?filename=2005_12_14_annex19_en.pdf",
-          "pdf_url": "https://health.ec.europa.eu/document/download/b9b0cf46-07a6-4243-b801-446ccfcd2d72_en?filename=2005_12_14_annex19_en.pdf"
-        },
-        {
-          "type": "Guideline",
-          "regulator": "EU GMP",
-          "title": "Glossary",
-          "date": "2026-12-28",
-          "url": "https://health.ec.europa.eu/document/download/e99884fd-2b52-470b-9453-10346ddb6cbd_en?filename=glos4en200408_en.pdf",
-          "pdf_url": "https://health.ec.europa.eu/document/download/e99884fd-2b52-470b-9453-10346ddb6cbd_en?filename=glos4en200408_en.pdf"
+          "title": "EU GMP Annex 19 - Reference and Retention Samples",
+          "date": "",
+          "url": "https://health.ec.europa.eu/document/download/831d392e-bcc4-4552-8011-2b724b8655de_en?filename=c2026-4135_en_act_en.pdf",
+          "pdf_url": "https://health.ec.europa.eu/document/download/831d392e-bcc4-4552-8011-2b724b8655de_en?filename=c2026-4135_en_act_en.pdf"
         }
       ],
       "review_needed": [],
@@ -1116,17 +365,17 @@
       "new_records": 0,
       "added": [],
       "review_needed": [],
-      "error": "gazette: HTTPSConnectionPool(host='cdsco.gov.in', port=443): Max retries exceeded with url: /opencms/opencms/; public-notices: HTTPSConnectionPool(host='cdsco.gov.in', port=443): Max retries exceeded with url: /opencms/o (Note: cdsco.gov.in often drops non-Indian runner IPs.)",
+      "error": "gazette: HTTPSConnectionPool(host='cdsco.gov.in', port=443): Max retries exceeded with url: /opencms/opencms/; public-notices: HTTPSConnectionPool(host='cdsco.gov.in', port=443): Max retries exceeded with url: /opencms/opencms/; circulars: HTTPSConnectionPool(host='cdsco.gov.in', port=443): Max retries exceeded with url: /opencms/opencms/ (Note: cdsco.gov.in often drops non-Indian runner IPs.)",
       "pages": {
         "gazette": {
           "ok": false,
           "status": "error",
-          "error": "HTTPSConnectionPool(host='cdsco.gov.in', port=443): Max retries exceeded with url: /opencms/opencms/en/Notifications/Gazette-Notifications/ (Caused by NameResolutionError(\"HTTPSCon"
+          "error": "HTTPSConnectionPool(host='cdsco.gov.in', port=443): Max retries exceeded with url: /opencms/opencms/en/Notifications/Gazette-Notifications/ (Caused by NewConnectionError(\"HTTPSConn"
         },
         "public-notices": {
           "ok": false,
           "status": "error",
-          "error": "HTTPSConnectionPool(host='cdsco.gov.in', port=443): Max retries exceeded with url: /opencms/opencms/en/Notifications/Public-Notices/ (Caused by NameResolutionError(\"HTTPSConnection"
+          "error": "HTTPSConnectionPool(host='cdsco.gov.in', port=443): Max retries exceeded with url: /opencms/opencms/en/Notifications/Public-Notices/ (Caused by NewConnectionError(\"HTTPSConnection("
         },
         "circulars": {
           "ok": false,
