@@ -1,14 +1,18 @@
-name: FDA 483 RSS dashboard refresh
+name: Pharma quality regulatory auto-update
 
 on:
   schedule:
-    - cron: '20 */6 * * *'
+    - cron: '17 * * * *'
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
+
+concurrency:
+  group: regulatory-refresh
+  cancel-in-progress: false
 
 jobs:
   refresh:
@@ -16,6 +20,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
@@ -24,21 +30,70 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Check published FDA 483 RSS
+      - name: Run multi-regulator quality & enforcement monitor
         id: check
         continue-on-error: true
+        env:
+          FDA_DDAPI_USER: ${{ secrets.FDA_DDAPI_USER }}
+          FDA_DDAPI_KEY: ${{ secrets.FDA_DDAPI_KEY }}
         run: python refresh.py
 
-      - name: Rebuild dashboard using available records
-        id: build
+      - name: Rebuild dashboard HTML
         run: python build.py
 
-      - name: Prepare updated website
+      - name: Write workflow summary
+        if: always()
         run: |
-          mkdir -p public
+          python3 - <<'PY'
+          import json, os, pathlib
+          status_path = pathlib.Path('data/refresh_status.json')
+          summary_path = os.environ.get('GITHUB_STEP_SUMMARY')
+          if status_path.exists() and summary_path:
+              s = json.loads(status_path.read_text(encoding='utf-8'))
+              lines = [
+                  '## Regulatory Refresh Summary',
+                  f'- **Overall status:** `{s.get("status")}`',
+                  f'- **Total records:** {s.get("total_records", "n/a")}',
+                  f'- **New records added:** {s.get("new_records", 0)}',
+                  '',
+                  '| Source | Status | Scanned | Qualified | New |',
+                  '| --- | --- | ---: | ---: | ---: |',
+              ]
+              for src in (s.get('sources') or {}).values():
+                  lines.append(
+                      f'| {src.get("name")} | `{src.get("status")}` | '
+                      f'{src.get("items_in_feed", 0)} | {src.get("qualified_items", 0)} | '
+                      f'{src.get("new_records", 0)} |'
+                  )
+              if s.get('added'):
+                  lines.extend(['', '### Newly added records'])
+                  for item in s['added']:
+                      link = item.get('pdf_url') or item.get('url')
+                      lines.append(f'- [{item["type"]}] **{item["regulator"]}** ({item["date"]}): [{item["title"]}]({link})')
+              with open(summary_path, 'a', encoding='utf-8') as f:
+                  f.write('\n'.join(lines) + '\n')
+          PY
+
+      - name: Commit updated records and dashboard
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/records.json data/refresh_status.json index.html
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: auto-update regulatory quality records and dashboard"
+            git pull --rebase origin main
+            git push origin main
+          else
+            echo "No changes to commit."
+          fi
+
+      - name: Prepare Pages artifact
+        run: |
+          mkdir -p public/data
           cp index.html public/index.html
+          cp data/records.json public/data/records.json
+          cp data/refresh_status.json public/data/refresh_status.json
           test -s public/index.html
-          ls -lah public/
 
       - uses: actions/configure-pages@v5
 
@@ -47,12 +102,3 @@ jobs:
           path: public
 
       - uses: actions/deploy-pages@v4
-
-      - name: Report FDA RSS status
-        if: always()
-        run: |
-          if [ "${{ steps.check.outcome }}" = "success" ]; then
-            echo "FDA RSS check completed."
-          else
-            echo "::warning::FDA RSS unavailable. Existing committed records were retained; manual verification required."
-          fi

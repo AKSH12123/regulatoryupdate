@@ -1,34 +1,45 @@
-# Pharma regulatory intelligence dashboard | India / USA / EU
+# Pharma Quality Regulatory Intelligence Dashboard
 
-This is a **deployable starter dashboard**, not a complete historical census. Includes 22 India-linked FDA drug warning letters, 18 publicly available Indian pharma Form FDA 483 documents, and 15 FDA/EU guidance references verified against official source pages as of 17 December 2026. This is a substantial expanded collection, but still not a complete census of public records or regulatory actions. Counts refer to loaded records, **not all regulatory actions**.
+Automated tracker for:
+- **USFDA Form 483s** for Indian pharmaceutical facilities (direct PDF links)
+- **USFDA Warning Letters** for Indian pharmaceutical facilities
+- **Quality-only guidelines** (GMP/CGMP, CMC, QMS, stability, validation, impurities/nitrosamines, data integrity, sterile/aseptic, GDP/GSDP, Schedule M, EudraLex Volume 4, ICH Q-series) from:
+  - **India** — CDSCO, MoHFW / PIB Press Releases RSS, e-Gazette PDFs
+  - **USFDA** — Federal Register Open Data API (guaranteed official PDF links) + FDA Drugs RSS
+  - **TGA (Australia)** — Official Guidance, International Scientific Guidelines, Consultations & Legislation RSS feeds
+  - **Health Canada** — Official Drug Products, Prescription Drugs, Compliance & Enforcement, and Electronic Submissions RSS feeds
+  - **EU GMP** — EMA official RSS feeds (regulatory/procedural, scientific, consultations, inspections, what's new), EC Public Health RSS feeds, and EudraLex Volume 4 PDF scan
 
-## Open locally
-Open `index.html` in a modern browser. It is self-contained and works offline, with search, filters, CSV export and source links.
+Non-quality items (clinical/GCP, pharmacovigilance-only, bioequivalence-only, advertising, user fees, food, tobacco, medical-device-only notices, meetings/webinars, drug approvals, shortages, recalls, and funding announcements) are excluded automatically.
 
-## Enable daily automatic refresh
-1. Create a **public GitHub repository** and upload the **contents of this folder** to its default branch.
-2. Under **Settings > Actions > General**, allow GitHub Actions write access to repository contents, or set workflow permissions to read/write as appropriate for your organization.
-3. Under **Actions**, run **Regulatory data refresh > Run workflow** once; ensure it succeeds.
-4. Under **Settings > Pages**, choose **Deploy from a branch**, select the default branch and root `/`. Your live site is then updated from `index.html` on subsequent successful scheduled commits.
-5. Inspect `data/refresh_status.json` and the Actions logs following each run. Date/status fields marked unclear need manual review. GitHub scheduled workflows are not guaranteed instant and may sometimes be delayed or disabled due to repo inactivity.
+## How auto-update works
+[`.github/workflows/update.yml`](.github/workflows/update.yml) runs **every hour** (at `:17` UTC) and supports manual **Run workflow** triggers:
+1. Runs `python refresh.py` to check all configured official feeds/APIs and resolve direct PDF links (`pdf_url`) whenever published.
+2. Persists newly discovered records into `data/records.json` and per-source health diagnostics into `data/refresh_status.json`.
+3. Rebuilds the self-contained dashboard `index.html` via `python build.py`.
+4. Commits updated files back to `main` (only when changed) and deploys to GitHub Pages (exposing `index.html`, `data/records.json`, and `data/refresh_status.json`).
 
-Requirements for local refresh: `pip install -r requirements.txt && python refresh.py && python build.py`.
+## Local usage
+```bash
+pip install -r requirements.txt
+python refresh.py
+python build.py
+```
+Open `index.html` in any browser. It works offline with search, filters, `Direct PDF only` filtering, clickable KPI cards, CSV export, and per-source monitoring status.
 
-## Important scope and controls
-- There is **no guaranteed comprehensive near-real-time public source of all actual individual Indian Form FDA 483s**. FDA's annual observation spreadsheets are aggregated, incomplete, and are *not* company-level 483 documents. This project makes no claim of full coverage. Add additional authenticated, document-backed 483 metadata to `data/records.json` in the same JSON schema, then `python build.py`.
-- The collector tries FDA warning-letter listings, a recently added FDA guidance list, EU GMP Volume 4, and the FDA reading room. It is a **best-effort discovery mechanism**, and web layouts, pagination, anti-bot filtering, or missed publications can create gaps. It does **not** automatically detect all new 483s or all FDA/EU draft guideline consultations. Validate each entry with the official regulator and reconcile sources periodically.
-- Some guidance rows have missing dates or statuses specifically to avoid mislabeling. EU catalogue rows are not automatically classified as new publications. **A consultation closing date is not an effective date**.
-- Deduplication is by URL. If multiple URLs document the same action, manually reconcile. For company-level completeness, use verified FEI IDs, official FOIA responses, and documented site identity matching.
-- Scope defaults to records published/issued since 2024 where dates were available; rows within the EU reference catalogue can be older and are intentionally marked as reference listings.
-- This is a public source-reference tool, not a validated GxP application. For GxP operations, implement review/approval, audit trail, access controls, source verification, retention and change control.
+## Optional: unblocked USFDA Warning Letter API sync
+`www.fda.gov` periodically refuses automated cloud requests with an anti-bot apology page (`abuse-detection-apology.html`). This monitor **never bypasses** anti-bot checks — it reports blocked sources honestly in `data/refresh_status.json`.
 
-## Sources
-- https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters
-- https://www.fda.gov/about-fda/oii-foia-electronic-reading-room/data-sets
-- https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-references/inspection-observations
-- https://www.fda.gov/regulatory-information/search-fda-guidance-documents
-- https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en
-- https://health.ec.europa.eu/consultations
+To enable official, unblocked USFDA Warning Letter monitoring for Indian pharma facilities:
+1. Register for free API credentials at the [FDA Data Dashboard API](https://datadashboard.fda.gov/oii/api/index.htm).
+2. Add two GitHub Repository Secrets under **Settings → Secrets and variables → Actions**:
+   - `FDA_DDAPI_USER` — your registered email address
+   - `FDA_DDAPI_KEY` — your FDA-issued API key
 
-## Expanded source validation (December 2026)
-The 18 Form 483 rows link directly to FDA media PDFs, including Cipla Goa, Glenmark Pithampur, Sun Pharma Halol, Aurobindo Bachupally, Ritsa Pharma, Dr. Reddy's Bachupally, Wanbury, and Shilpa Medicare. Their `date` field is the form issue date, not online publication. 22 India-site drug warning letters are linked to FDA issuing pages. Several guidance dates represent the source page's `Content current as of` date; **these may differ from the original guidance issue date**. The EU reference and retention sample guidance uses its applicability date. Do not compare unlike date semantics without review.
+## Source limitations & compliance notes
+- **No guaranteed complete 483 feed**: FDA publishes only a subset of issued Form 483s in the OII FOIA Electronic Reading Room.
+- **USFDA Guidance PDFs**: The Federal Register Open Data API supplies official GovInfo PDF links directly without anti-bot blocks.
+- **CDSCO reachability**: `cdsco.gov.in` frequently times out from non-Indian GitHub Actions runner IPs; India MoHFW/PIB RSS is polled alongside it, and any CDSCO timeouts are recorded cleanly without failing the rest of the run.
+- **TGA holiday window**: TGA occasionally disconnects systems during year-end closures; temporary errors are isolated per source.
+- **PDF availability**: `pdf_url` is populated only when a verified official HTTPS PDF link is found. Warning Letters are typically published as official FDA HTML pages (labeled **Official letter ↗** when no standalone PDF exists).
+- Not a validated GxP application. Always verify source PDFs directly with the issuing regulator before regulatory reliance.
