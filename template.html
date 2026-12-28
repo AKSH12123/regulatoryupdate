@@ -1,9 +1,561 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><title>Pharma Regulatory Intelligence | India</title><style>
-:root{font-family:Inter,Segoe UI,Arial,sans-serif;color:#14243c;background:#eef3f8}*{box-sizing:border-box}body{margin:0}.wrap{max-width:1280px;margin:auto;padding:28px 24px}header{background:linear-gradient(110deg,#092846,#125b78);color:white}header .wrap{padding-top:36px;padding-bottom:32px}h1{font-size:clamp(25px,3.5vw,42px);margin:8px 0}h2{font-size:18px;margin:0 0 15px}.eyebrow{color:#94e9e3;text-transform:uppercase;letter-spacing:1.7px;font-size:12px;font-weight:800}p{line-height:1.5}.intro{max-width:820px;color:#e0edf4}.pill{display:inline-block;padding:7px 12px;border-radius:20px;background:#205777;color:#e9f9fa;font-size:12px;margin-top:7px}.cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:15px;margin:-18px 0 22px;position:relative}.card,.panel{background:white;border-radius:16px;border:1px solid #dbe5ed;box-shadow:0 7px 24px #183c5b0b}.card{padding:22px}.card .label{font-size:13px;color:#586d81;font-weight:650}.card .number{font-size:36px;color:#0c4564;font-weight:800;margin:7px 0}.card small{color:#6e7f90}.notice{padding:16px 18px;background:#fff8e4;color:#775000;border-left:4px solid #e5a500;border-radius:10px;margin-bottom:23px;line-height:1.55}.panel{padding:23px;margin-bottom:22px}.toolbar{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px}.tabs{display:flex;flex-wrap:wrap;gap:9px}.tab{border:1px solid #bbd0df;background:#f5f9fd;color:#24506b;border-radius:9px;padding:10px 15px;font-weight:700;cursor:pointer}.tab[aria-pressed=true]{background:#105d7e;color:white;border-color:#105d7e}.filters{display:grid;grid-template-columns:minmax(160px,2fr) repeat(3,minmax(130px,1fr)) auto;gap:10px;margin:15px 0}input,select,button{font:inherit}input,select{border:1px solid #b7cbd9;background:#fff;color:#173c50;border-radius:9px;padding:11px;width:100%;min-width:0}input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #40bfc9;outline-offset:2px}.action{border:0;background:#0a7182;color:white;border-radius:9px;padding:11px 14px;cursor:pointer;font-weight:750} .count{font-size:13px;color:#586d7c;margin:12px 0}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:750px;text-align:left}th{background:#f0f5f9;color:#4a6478;font-size:12px;letter-spacing:.4px;text-transform:uppercase}td,th{padding:13px 12px;border-bottom:1px solid #ebf0f4;vertical-align:top}td{font-size:13px}td:first-child{min-width:120px}.marker{border-radius:5px;padding:5px 8px;background:#e4f4fe;color:#17617f;display:inline-block;font-weight:750;font-size:12px}.draft{background:#fff3d6;color:#956000}.effective{background:#dcf7e7;color:#197344}.link{font-weight:700;color:#076d94;text-decoration:none}.link:hover{text-decoration:underline}.muted{color:#738697;font-size:12px}.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}.refs{padding-left:18px;line-height:2}.refs a{color:#146c8d}.footer{color:#65798a;font-size:12px;margin-bottom:30px}.empty{padding:36px 15px;text-align:center;color:#62788a}#lastcheck{font-size:13px;color:#537288}@media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.filters{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}}@media(max-width:520px){.wrap{padding:18px 14px}.cards{gap:9px}.card{padding:15px}.card .number{font-size:30px}.filters{grid-template-columns:1fr}.panel{padding:15px}}
-</style></head><body><header><div class="wrap"><div class="eyebrow">Regulatory monitoring center</div><h1>Pharma Regulatory Intelligence</h1><p class="intro">Indian pharmaceutical sites: USFDA Form 483 and warning letters since 2024. Indian CDSCO and MoHFW pharmaceutical guidance, alongside USFDA and EU GMP updates, draft and effective status, with direct regulator source links.</p><span class="pill">Source-backed starter dashboard</span> <span class="pill">Scheduled refresh package included</span></div></header>
-<main class="wrap"><section class="cards" aria-label="Record counts"><div class="card"><div class="label">Form FDA 483 records</div><div class="number" id="n483">0</div><small>Validated indexed records only</small></div><div class="card"><div class="label">India warning letters</div><div class="number" id="nwarn">0</div><small>Published examples and discovered items</small></div><div class="card"><div class="label">USFDA guidance</div><div class="number" id="nfda">0</div><small>Draft, final and review-needed</small></div><div class="card"><div class="label">EU GMP guidance</div><div class="number" id="neu">0</div><small>Volume 4 and consultation references</small></div><div class="card"><div class="label">Indian pharma guidelines</div><div class="number" id="nindia">0</div><small>CDSCO and MoHFW / Gazette</small></div></section>
-<div class="notice"><strong>Coverage alert:</strong> This dashboard is <strong>not a comprehensive list</strong> of all Indian Form 483s or warning letters since 2024. Public FDA Form 483 publication is incomplete, and some new publications may be missed. Record counts reflect verified loaded links, <strong>not a census of all inspections or observations</strong>. Regulatory use requires independent verification.</div>
-<section class="panel"><div style="display:flex;justify-content:space-between;gap:15px;align-items:center;flex-wrap:wrap"><h2>Regulatory records explorer</h2><div id="lastcheck" aria-live="polite"></div></div><div class="tabs" role="group" aria-label="Record category"><button class="tab" data-tab="all" aria-pressed="true">All records</button><button class="tab" data-tab="Form 483" aria-pressed="false">Form 483</button><button class="tab" data-tab="Warning Letter" aria-pressed="false">Warning letters</button><button class="tab" data-tab="Guideline" aria-pressed="false">All guidelines</button><button class="tab" data-tab="IndianGuideline" aria-pressed="false">Indian pharma guidelines</button></div>
-<div class="filters"><input id="search" type="search" aria-label="Search company or title" placeholder="Search company, FEI, location, topic..."><select id="regulator" aria-label="Regulator"><option value="">All regulators</option><option>USFDA</option><option>EU GMP</option><option>CDSCO</option><option>Ministry of Health and Family Welfare</option></select><select id="status" aria-label="Status"><option value="">All statuses</option><option value="draft">Draft</option><option value="final">Final / Effective</option><option value="issued">Issued</option><option value="review">Needs review</option></select><select id="year" aria-label="Year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option><option value="older">Older / undated</option></select><button class="action" id="csv">Export CSV</button></div><div class="count" id="count" aria-live="polite"></div><div class="scroll"><table><thead><tr><th>Date</th><th>Category</th><th>Company / Guideline</th><th>Regulator</th><th>Status</th><th>Official record</th></tr></thead><tbody id="results"></tbody></table></div><div id="empty" class="empty" hidden>No records match these filters.</div></section>
-<div class="two"><section class="panel"><h2>Official watchlists</h2><ul class="refs"><li><a target="_blank" rel="noopener noreferrer" href="https://cdsco.gov.in/">CDSCO - official portal</a></li><li><a target="_blank" rel="noopener noreferrer" href="https://mohfw.gov.in/">Ministry of Health and Family Welfare</a></li><li><a target="_blank" rel="noopener noreferrer" href="https://egazette.gov.in/">e-Gazette of India</a></li><li><a target="_blank" rel="noopener noreferrer" href="https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters">FDA warning letters</a></li><li><a target="_blank" rel="noopener noreferrer" href="https://www.fda.gov/about-fda/oii-foia-electronic-reading-room/data-sets">FDA inspection records and datasets</a></li><li><a target="_blank" rel="noopener noreferrer" href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents">FDA draft/final guidance search</a></li><li><a target="_blank" rel="noopener noreferrer" href="https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en">European Commission GMP Volume 4</a></li><li><a target="_blank" rel="noopener noreferrer" href="https://health.ec.europa.eu/consultations">European Commission consultations</a></li></ul></section><section class="panel"><h2>Update monitoring and audit note</h2><p id="health">Refresh script has not yet been executed in a connected environment.</p><p class="muted">Data tab contents are embedded in the downloadable HTML. An automated repository job can rebuild the page each day after setup. Publication or crawl may be delayed; last checked is not the date of the most recent regulator publication.</p><p class="muted">FDA 483 and warning letter are different regulatory records. A warning letter referring to a Form 483 does not establish that the underlying Form 483 is publicly available. Guidance draft/final status must not be confused with legal effective dates.</p></section></div><div class="footer">Independent regulatory research starter tool. Not affiliated with FDA or the European Commission. Source URLs retained for traceability. Verified source sample last assembled: 17 December 2026.</div></main>
-<script>const DATA=__DATA__;const META=__STATUS__;const $=id=>document.getElementById(id);let tab='all';const E=(tag,text,cls)=>{const x=document.createElement(tag);x.textContent=text||'';if(cls)x.className=cls;return x};function visible(){let q=$('search').value.toLowerCase().trim(),r=$('regulator').value,s=$('status').value,y=$('year').value;return DATA.filter(x=>(tab==='all'||(tab==='IndianGuideline'?(x.type==='Guideline'&&['CDSCO','Ministry of Health and Family Welfare'].includes(x.regulator)):x.type===tab))&&(!r||x.regulator===r)&&(!q||[x.title,x.company,x.status,x.type,x.source,x.fei||'',x.location||'',x.notes||''].join(' ').toLowerCase().includes(q))&&(!y||(y==='older'?!x.date||x.date.slice(0,4)<'2024':x.date.slice(0,4)===y))&&(!s||(s==='draft'?x.status.toLowerCase().includes('draft'):s==='final'?/final|effective/i.test(x.status):s==='issued'?/issued|published/i.test(x.status):/review|verify|listed/i.test(x.status))));}function render(){let a=visible();$('results').replaceChildren();a.forEach(x=>{let tr=E('tr');tr.append(E('td',x.date||'Not dated'));tr.append(E('td',x.type));let title=E('td',x.company||x.title);if(x.company){title.append(E('div',x.title,'muted'))}if(x.fei||x.location){title.append(E('div',[x.fei?'FEI: '+x.fei:'',x.location].filter(Boolean).join(' | '),'muted'))}if(x.notes){title.append(E('div',x.notes,'muted'))}tr.append(title);tr.append(E('td',x.regulator));let st=E('td');st.append(E('span',x.status,'marker '+(/draft/i.test(x.status)?'draft':/final|effective/i.test(x.status)?'effective':'')));tr.append(st);let src=E('td');let a=E('a','Open source ↗','link');a.href=x.url;a.target='_blank';a.rel='noopener noreferrer';src.append(a);src.append(E('div',x.source,'muted'));tr.append(src);$('results').append(tr)});$('count').textContent=`Showing ${a.length} of ${DATA.length} loaded records`; $('empty').hidden=a.length!==0;}function csvValue(x){return '"'+String(x??'').replaceAll('"','""')+'"'}$('csv').addEventListener('click',()=>{let keys=['date','type','regulator','company','title','status','fei','location','notes','source','url'];let text=[keys.join(','),...visible().map(x=>keys.map(k=>csvValue(x[k])).join(','))].join('\r\n');let blob=new Blob(['\ufeff'+text],{type:'text/csv;charset=utf-8'});let href=URL.createObjectURL(blob);let a=document.createElement('a');a.href=href;a.download='regulatory_records.csv';a.click();setTimeout(()=>URL.revokeObjectURL(href),2000)});document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{tab=b.dataset.tab;document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-pressed',String(t===b)));render()}));['search','regulator','status','year'].forEach(k=>$(k).addEventListener(k==='search'?'input':'change',render));$('n483').textContent=DATA.filter(x=>x.type==='Form 483').length;$('nwarn').textContent=DATA.filter(x=>x.type==='Warning Letter').length;$('nfda').textContent=DATA.filter(x=>x.type==='Guideline'&&x.regulator==='USFDA').length;$('neu').textContent=DATA.filter(x=>x.type==='Guideline'&&x.regulator==='EU GMP').length;$('nindia').textContent=DATA.filter(x=>x.type==='Guideline'&&['CDSCO','Ministry of Health and Family Welfare'].includes(x.regulator)).length;if(META.checked_utc){$('lastcheck').textContent='Last source check: '+new Date(META.checked_utc).toLocaleString();let parts=Object.entries(META.sources||{}).map(([k,v])=>`${k}: ${v.ok?'checked':'FAILED'}`);$('health').textContent=parts.join(' • ')||'No status available';}render();</script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Pharma Quality Regulatory Intelligence | India, USFDA, TGA, Health Canada, EU GMP</title>
+  <style>
+    :root {
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      color: #14243c;
+      background: #eef3f8;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    .wrap { max-width: 1320px; margin: auto; padding: 26px 24px; }
+    header { background: linear-gradient(112deg, #07223d, #0f5672 65%, #127082); color: #fff; }
+    header .wrap { padding-top: 34px; padding-bottom: 36px; }
+    h1 { font-size: clamp(24px, 3.4vw, 40px); margin: 8px 0; letter-spacing: -.02em; }
+    h2 { font-size: 18px; margin: 0; color: #0c3552; }
+    .eyebrow { color: #94e9e3; text-transform: uppercase; letter-spacing: 1.7px; font-size: 12px; font-weight: 800; }
+    p { line-height: 1.5; }
+    .intro { max-width: 900px; color: #e2eff5; margin: 10px 0 14px; }
+    .pills { display: flex; flex-wrap: wrap; gap: 8px; }
+    .pill { display: inline-block; padding: 6px 12px; border-radius: 999px; background: #1e5777; color: #ebfafb; font-size: 12px; font-weight: 600; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      gap: 12px;
+      margin: -22px 0 20px;
+      position: relative;
+    }
+    .card, .panel {
+      background: #fff;
+      border-radius: 15px;
+      border: 1px solid #d9e4ed;
+      box-shadow: 0 7px 22px #1436520d;
+    }
+    .card {
+      padding: 16px 14px;
+      text-align: left;
+      cursor: pointer;
+      transition: transform .12s ease, border-color .12s ease, box-shadow .12s ease;
+    }
+    .card:hover { transform: translateY(-2px); border-color: #6ab4c8; box-shadow: 0 10px 26px #14365218; }
+    .card .label { font-size: 12px; color: #51687c; font-weight: 700; min-height: 32px; }
+    .card .number { font-size: 32px; color: #0a4262; font-weight: 800; margin: 4px 0; line-height: 1.1; }
+    .card small { color: #6c7f92; font-size: 11px; display: block; }
+    .notice {
+      padding: 14px 18px;
+      background: #fff8e4;
+      color: #6f4b00;
+      border-left: 4px solid #e5a500;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      line-height: 1.5;
+      font-size: 13px;
+    }
+    .panel { padding: 22px; margin-bottom: 20px; }
+    .panel-head { display: flex; justify-content: space-between; gap: 14px; align-items: center; flex-wrap: wrap; margin-bottom: 14px; }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tab {
+      border: 1px solid #bbd0df;
+      background: #f5f9fd;
+      color: #214e69;
+      border-radius: 8px;
+      padding: 8px 13px;
+      font-weight: 700;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    .tab[aria-pressed="true"] { background: #105d7e; color: #fff; border-color: #105d7e; }
+    .filters {
+      display: grid;
+      grid-template-columns: minmax(190px, 2fr) repeat(4, minmax(120px, 1fr)) auto;
+      gap: 9px;
+      margin: 14px 0;
+    }
+    input, select, button { font: inherit; }
+    input, select {
+      border: 1px solid #b7cbd9;
+      background: #fff;
+      color: #173c50;
+      border-radius: 8px;
+      padding: 9px 10px;
+      width: 100%;
+      min-width: 0;
+      font-size: 13px;
+    }
+    input:focus-visible, select:focus-visible, button:focus-visible, a:focus-visible {
+      outline: 3px solid #40bfc9;
+      outline-offset: 2px;
+    }
+    .action {
+      border: 0;
+      background: #0a7182;
+      color: #fff;
+      border-radius: 8px;
+      padding: 9px 14px;
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 13px;
+      white-space: nowrap;
+    }
+    .action:hover { background: #085b69; }
+    .count { font-size: 13px; color: #566b7b; margin: 10px 0; }
+    .scroll { overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; min-width: 780px; text-align: left; }
+    th {
+      background: #f0f5f9;
+      color: #466175;
+      font-size: 11px;
+      letter-spacing: .5px;
+      text-transform: uppercase;
+      font-weight: 800;
+    }
+    td, th { padding: 12px 11px; border-bottom: 1px solid #ebf0f4; vertical-align: top; }
+    td { font-size: 13px; }
+    td:first-child { min-width: 108px; white-space: nowrap; color: #2b455b; font-variant-numeric: tabular-nums; }
+    .marker {
+      border-radius: 6px;
+      padding: 4px 8px;
+      background: #e4f4fe;
+      color: #155c7a;
+      display: inline-block;
+      font-weight: 700;
+      font-size: 11.5px;
+      line-height: 1.3;
+    }
+    .draft { background: #fff3d6; color: #8c5a00; }
+    .effective { background: #dcf7e7; color: #166a3e; }
+    .warn { background: #fdeaea; color: #9c2525; }
+    .pdf-btn {
+      display: inline-block;
+      background: #0a7182;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 12px;
+      padding: 5px 10px;
+      border-radius: 6px;
+      margin-bottom: 4px;
+      white-space: nowrap;
+    }
+    .pdf-btn:hover { background: #075866; }
+    .link { font-weight: 700; color: #076d94; text-decoration: none; font-size: 12.5px; display: inline-block; }
+    .link:hover { text-decoration: underline; }
+    .muted { color: #6c8093; font-size: 12px; margin-top: 3px; line-height: 1.4; }
+    .two { display: grid; grid-template-columns: 1fr 1.25fr; gap: 20px; }
+    .refs { padding-left: 18px; line-height: 1.95; font-size: 13.5px; }
+    .refs a { color: #12688a; }
+    .status-table { min-width: 420px; font-size: 12px; }
+    .status-table td, .status-table th { padding: 7px 8px; }
+    .badge-ok { background: #dcf7e7; color: #15663b; padding: 2px 7px; border-radius: 5px; font-weight: 700; font-size: 11px; }
+    .badge-blocked { background: #fff0d1; color: #8d5800; padding: 2px 7px; border-radius: 5px; font-weight: 700; font-size: 11px; }
+    .badge-skip { background: #edf2f6; color: #536778; padding: 2px 7px; border-radius: 5px; font-weight: 700; font-size: 11px; }
+    .badge-err { background: #fdeaea; color: #9c2525; padding: 2px 7px; border-radius: 5px; font-weight: 700; font-size: 11px; }
+    .footer { color: #607587; font-size: 12px; margin-bottom: 28px; }
+    .empty { padding: 34px 15px; text-align: center; color: #62788a; }
+    #lastcheck { font-size: 12.5px; color: #4d6b80; font-weight: 600; }
+    @media (max-width: 1100px) { .cards { grid-template-columns: repeat(4, minmax(0, 1fr)); } .filters { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 820px) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } .filters { grid-template-columns: 1fr 1fr; } .two { grid-template-columns: 1fr; } }
+    @media (max-width: 520px) { .wrap { padding: 16px 12px; } .filters { grid-template-columns: 1fr; } .panel { padding: 15px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="eyebrow">Automated quality regulatory monitor</div>
+      <h1>Pharma Quality Regulatory Intelligence</h1>
+      <p class="intro">
+        Tracks <strong>India pharmaceutical Form FDA 483s</strong>, <strong>India Warning Letters</strong>, and
+        <strong>quality-only guidelines</strong> (GMP/CGMP, CMC, QMS, stability, validation, impurities, data integrity, GDP/GSDP)
+        from <strong>India (CDSCO / MoHFW)</strong>, <strong>USFDA</strong>, <strong>TGA</strong>, <strong>Health Canada</strong>,
+        and <strong>EU GMP</strong> — linking directly to official PDFs whenever published.
+      </p>
+      <div class="pills">
+        <span class="pill">Quality-only guidelines filter</span>
+        <span class="pill">Direct PDF links</span>
+        <span class="pill">Hourly GitHub Actions refresh</span>
+        <span class="pill" id="pdfcount-pill">PDFs linked</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="cards" aria-label="Record counts">
+      <button type="button" class="card" data-jump-tab="Form 483" data-jump-reg="">
+        <div class="label">Form FDA 483 (India)</div>
+        <div class="number" id="n483">0</div>
+        <small>Published PDFs &amp; disclosures</small>
+      </button>
+      <button type="button" class="card" data-jump-tab="Warning Letter" data-jump-reg="">
+        <div class="label">Warning Letters (India)</div>
+        <div class="number" id="nwarn">0</div>
+        <small>Official FDA actions</small>
+      </button>
+      <button type="button" class="card" data-jump-tab="Guideline" data-jump-reg="USFDA">
+        <div class="label">USFDA Quality Guidelines</div>
+        <div class="number" id="nfda">0</div>
+        <small>Federal Register &amp; FDA</small>
+      </button>
+      <button type="button" class="card" data-jump-tab="Guideline" data-jump-reg="EU GMP">
+        <div class="label">EU GMP Quality Guidelines</div>
+        <div class="number" id="neu">0</div>
+        <small>EudraLex Vol 4 &amp; EMA</small>
+      </button>
+      <button type="button" class="card" data-jump-tab="Guideline" data-jump-reg="India">
+        <div class="label">India Quality Guidelines</div>
+        <div class="number" id="nindia">0</div>
+        <small>CDSCO, MoHFW &amp; Gazette</small>
+      </button>
+      <button type="button" class="card" data-jump-tab="Guideline" data-jump-reg="TGA">
+        <div class="label">TGA Quality Guidelines</div>
+        <div class="number" id="ntga">0</div>
+        <small>Australia guidance &amp; TGOs</small>
+      </button>
+      <button type="button" class="card" data-jump-tab="Guideline" data-jump-reg="Health Canada">
+        <div class="label">Health Canada Guidelines</div>
+        <div class="number" id="nhc">0</div>
+        <small>GMP, DEL &amp; CMC guidance</small>
+      </button>
+    </section>
+
+    <div class="notice">
+      <strong>Scope &amp; coverage notice:</strong> Only <strong>quality-related guidelines</strong> are ingested (clinical/GCP, pharmacovigilance-only, bioequivalence-only, advertising, user fees, food, tobacco, and medical-device-only items are excluded). Public FDA Form 483 releases are incomplete and some regulator endpoints block automated cloud IPs (see source health below). Always verify official PDFs before regulatory reliance.
+    </div>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Regulatory records explorer</h2>
+        <div id="lastcheck" aria-live="polite"></div>
+      </div>
+
+      <div class="tabs" role="group" aria-label="Record category">
+        <button class="tab" data-tab="all" aria-pressed="true">All records</button>
+        <button class="tab" data-tab="Form 483" aria-pressed="false">Form 483 (India)</button>
+        <button class="tab" data-tab="Warning Letter" aria-pressed="false">Warning Letters (India)</button>
+        <button class="tab" data-tab="Guideline" aria-pressed="false">Quality Guidelines</button>
+        <button class="tab" data-tab="IndiaGuideline" aria-pressed="false">India Guidelines</button>
+      </div>
+
+      <div class="filters">
+        <input id="search" type="search" aria-label="Search company, FEI, topic" placeholder="Search company, FEI, location, guideline topic...">
+        <select id="regulator" aria-label="Regulator">
+          <option value="">All regulators</option>
+          <option value="USFDA">USFDA</option>
+          <option value="EU GMP">EU GMP / EMA</option>
+          <option value="India">India (CDSCO / MoHFW)</option>
+          <option value="TGA">TGA (Australia)</option>
+          <option value="Health Canada">Health Canada</option>
+        </select>
+        <select id="status" aria-label="Status">
+          <option value="">All statuses</option>
+          <option value="draft">Draft / Consultation</option>
+          <option value="final">Final / Effective</option>
+          <option value="issued">Issued / Published</option>
+          <option value="review">Needs review</option>
+        </select>
+        <select id="year" aria-label="Year">
+          <option value="">All years</option>
+        </select>
+        <select id="pdffilter" aria-label="PDF availability">
+          <option value="">All link types</option>
+          <option value="pdf">Direct PDF only</option>
+        </select>
+        <button class="action" id="csv">Export CSV</button>
+      </div>
+
+      <div class="count" id="count" aria-live="polite"></div>
+      <div class="scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Category</th>
+              <th>Company / Quality Guideline</th>
+              <th>Regulator</th>
+              <th>Status</th>
+              <th>PDF / Official Source</th>
+            </tr>
+          </thead>
+          <tbody id="results"></tbody>
+        </table>
+      </div>
+      <div id="empty" class="empty" hidden>No records match these filters.</div>
+    </section>
+
+    <div class="two">
+      <section class="panel">
+        <h2 style="margin-bottom:10px">Official watchlists</h2>
+        <ul class="refs">
+          <li><a target="_blank" rel="noopener noreferrer" href="https://cdsco.gov.in/">CDSCO — India official portal</a></li>
+          <li><a target="_blank" rel="noopener noreferrer" href="https://egazette.gov.in/">e-Gazette of India</a> / <a target="_blank" rel="noopener noreferrer" href="https://pib.gov.in/ViewRss.aspx?reg=3&lang=1">PIB RSS</a></li>
+          <li><a target="_blank" rel="noopener noreferrer" href="https://www.fda.gov/about-fda/office-inspections-and-investigations/oii-foia-electronic-reading-room">USFDA OII FOIA Electronic Reading Room (483 PDFs)</a></li>
+          <li><a target="_blank" rel="noopener noreferrer" href="https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/compliance-actions-and-activities/warning-letters">USFDA Warning Letters</a> &amp; <a target="_blank" rel="noopener noreferrer" href="https://datadashboard.fda.gov/oii/api/index.htm">Data Dashboard API</a></li>
+          <li><a target="_blank" rel="noopener noreferrer" href="https://www.federalregister.gov/agencies/food-and-drug-administration">Federal Register — USFDA documents &amp; PDFs</a></li>
+          <li><a target="_blank" rel="noopener noreferrer" href="https://www.tga.gov.au/news/email-subscriptions/rss-feeds">TGA Australia — Official RSS feeds</a></li>
+          <li><a target="_blank" rel="noopener noreferrer" href="https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/feed.html">Health Canada — Drug Products RSS</a></li>
+          <li><a target="_blank" rel="noopener noreferrer" href="https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en">EU GMP — EudraLex Volume 4</a> &amp; <a target="_blank" rel="noopener noreferrer" href="https://www.ema.europa.eu/en/news-events/rss-feeds">EMA RSS feeds</a></li>
+        </ul>
+      </section>
+
+      <section class="panel">
+        <h2 style="margin-bottom:10px">Automated feed health &amp; audit trail</h2>
+        <div id="health-wrap">
+          <p id="health" class="muted">Refresh script has not yet reported multi-source feed health.</p>
+        </div>
+        <p class="muted" style="margin-top:10px">
+          GitHub Actions runs hourly, commits newly discovered quality guidelines, Form 483s, and Warning Letters to <code>data/records.json</code>, and redeploys GitHub Pages.
+          Optional: add free <code>FDA_DDAPI_USER</code> / <code>FDA_DDAPI_KEY</code> repository secrets for unblocked FDA Data Dashboard Warning Letter syncing.
+        </p>
+      </section>
+    </div>
+
+    <div class="footer">
+      Independent pharmaceutical quality regulatory research dashboard. Not affiliated with CDSCO, MoHFW, USFDA, TGA, Health Canada, EMA, or the European Commission. All source and PDF links retained for traceability.
+    </div>
+  </main>
+
+  <script>
+    const DATA = __DATA__;
+    const META = __STATUS__;
+    const $ = id => document.getElementById(id);
+    let tab = 'all';
+
+    const E = (tag, text, cls) => {
+      const x = document.createElement(tag);
+      if (text !== undefined && text !== null) x.textContent = String(text);
+      if (cls) x.className = cls;
+      return x;
+    };
+
+    const safeHref = u => {
+      if (!u || typeof u !== 'string') return '';
+      try {
+        const parsed = new URL(u);
+        return parsed.protocol === 'https:' ? parsed.href : '';
+      } catch {
+        return '';
+      }
+    };
+
+    const regGroup = r => {
+      const s = String(r || '').toLowerCase();
+      if (s.includes('fda')) return 'USFDA';
+      if (s.includes('eu gmp') || s.includes('european commission') || s.includes('ema')) return 'EU GMP';
+      if (s.includes('cdsco') || s.includes('ministry of health') || s.includes('mohfw')) return 'India';
+      if (s.includes('tga')) return 'TGA';
+      if (s.includes('health canada')) return 'Health Canada';
+      return r || 'Other';
+    };
+
+    // Populate Year filter dynamically
+    const years = [...new Set(DATA.map(x => (x.date || '').slice(0, 4)).filter(y => /^20\d{2}$/.test(y) && y >= '2024'))].sort((a, b) => b.localeCompare(a));
+    years.forEach(y => {
+      const opt = E('option', y);
+      opt.value = y;
+      $('year').append(opt);
+    });
+    const olderOpt = E('option', 'Older / undated');
+    olderOpt.value = 'older';
+    $('year').append(olderOpt);
+
+    function visible() {
+      const q = $('search').value.toLowerCase().trim();
+      const r = $('regulator').value;
+      const s = $('status').value;
+      const y = $('year').value;
+      const pf = $('pdffilter').value;
+      return DATA.filter(x => {
+        const grp = regGroup(x.regulator);
+        if (tab === 'IndiaGuideline') {
+          if (!(x.type === 'Guideline' && grp === 'India')) return false;
+        } else if (tab !== 'all' && x.type !== tab) {
+          return false;
+        }
+        if (r && grp !== r) return false;
+        if (pf === 'pdf' && !safeHref(x.pdf_url)) return false;
+        if (y) {
+          const yr = (x.date || '').slice(0, 4);
+          if (y === 'older') {
+            if (yr && yr >= '2024') return false;
+          } else if (yr !== y) {
+            return false;
+          }
+        }
+        if (s) {
+          const st = String(x.status || '');
+          if (s === 'draft' && !/draft|consult/i.test(st)) return false;
+          if (s === 'final' && !/final|effective|entered into force/i.test(st)) return false;
+          if (s === 'issued' && !/issued|published/i.test(st)) return false;
+          if (s === 'review' && !/review|verify|listed|unverified|disclosed/i.test(st)) return false;
+        }
+        if (q) {
+          const hay = [x.title, x.company, x.regulator, x.country, x.status, x.type, x.source, x.fei, x.location, x.notes].join(' ').toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+    }
+
+    function statusClass(status) {
+      if (/draft|consult/i.test(status)) return 'draft';
+      if (/final|effective|entered into force/i.test(status)) return 'effective';
+      if (/oai|warning|withdrawn/i.test(status)) return 'warn';
+      return '';
+    }
+
+    function render() {
+      const a = visible();
+      const tbody = $('results');
+      tbody.replaceChildren();
+      a.forEach(x => {
+        const tr = E('tr');
+        tr.append(E('td', x.date || 'Not dated'));
+        tr.append(E('td', x.type));
+
+        const title = E('td', x.company || x.title);
+        if (x.company) title.append(E('div', x.title, 'muted'));
+        if (x.fei || x.location) {
+          title.append(E('div', [x.fei ? 'FEI: ' + x.fei : '', x.location].filter(Boolean).join(' | '), 'muted'));
+        }
+        if (x.notes) title.append(E('div', x.notes, 'muted'));
+        tr.append(title);
+
+        const regTd = E('td', regGroup(x.regulator));
+        if (regGroup(x.regulator) !== x.regulator) regTd.append(E('div', x.regulator, 'muted'));
+        tr.append(regTd);
+
+        const st = E('td');
+        st.append(E('span', x.status || 'Verify', 'marker ' + statusClass(x.status || '')));
+        tr.append(st);
+
+        const src = E('td');
+        const pdfHref = safeHref(x.pdf_url);
+        const pageHref = safeHref(x.url);
+        if (pdfHref) {
+          const btn = E('a', 'Open PDF ↗', 'pdf-btn');
+          btn.href = pdfHref;
+          btn.target = '_blank';
+          btn.rel = 'noopener noreferrer';
+          src.append(btn);
+          if (pageHref && pageHref !== pdfHref) {
+            src.append(E('br'));
+            const sec = E('a', 'Source page ↗', 'link');
+            sec.href = pageHref;
+            sec.target = '_blank';
+            sec.rel = 'noopener noreferrer';
+            src.append(sec);
+          }
+        } else if (pageHref) {
+          const label = x.type === 'Warning Letter' ? 'Official letter ↗' : 'Open source ↗';
+          const lnk = E('a', label, 'link');
+          lnk.href = pageHref;
+          lnk.target = '_blank';
+          lnk.rel = 'noopener noreferrer';
+          src.append(lnk);
+        } else {
+          src.append(E('span', 'No valid HTTPS link', 'muted'));
+        }
+        if (x.source) src.append(E('div', x.source, 'muted'));
+        tr.append(src);
+
+        tbody.append(tr);
+      });
+      $('count').textContent = `Showing ${a.length} of ${DATA.length} loaded records`;
+      $('empty').hidden = a.length !== 0;
+    }
+
+    function setActiveTab(nextTab) {
+      tab = nextTab;
+      document.querySelectorAll('.tab').forEach(t => t.setAttribute('aria-pressed', String(t.dataset.tab === tab)));
+    }
+
+    function csvValue(v) {
+      let s = String(v ?? '');
+      if (/^[=+\-@\t\r]/.test(s)) s = "'" + s;
+      return '"' + s.replaceAll('"', '""') + '"';
+    }
+
+    $('csv').addEventListener('click', () => {
+      const keys = ['date', 'type', 'regulator', 'country', 'company', 'title', 'status', 'fei', 'location', 'notes', 'source', 'pdf_url', 'url'];
+      const text = [keys.join(','), ...visible().map(x => keys.map(k => csvValue(x[k])).join(','))].join('\r\n');
+      const blob = new Blob(['\ufeff' + text], { type: 'text/csv;charset=utf-8' });
+      const href = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = href;
+      a.download = 'pharma_quality_regulatory_records.csv';
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(href), 2000);
+    });
+
+    document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => {
+      setActiveTab(b.dataset.tab);
+      render();
+    }));
+
+    document.querySelectorAll('.card').forEach(c => c.addEventListener('click', () => {
+      setActiveTab(c.dataset.jumpTab || 'all');
+      $('regulator').value = c.dataset.jumpReg || '';
+      render();
+      $('search').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }));
+
+    ['search', 'regulator', 'status', 'year', 'pdffilter'].forEach(k =>
+      $(k).addEventListener(k === 'search' ? 'input' : 'change', render)
+    );
+
+    // KPI counts
+    $('n483').textContent = DATA.filter(x => x.type === 'Form 483').length;
+    $('nwarn').textContent = DATA.filter(x => x.type === 'Warning Letter').length;
+    $('nfda').textContent = DATA.filter(x => x.type === 'Guideline' && regGroup(x.regulator) === 'USFDA').length;
+    $('neu').textContent = DATA.filter(x => x.type === 'Guideline' && regGroup(x.regulator) === 'EU GMP').length;
+    $('nindia').textContent = DATA.filter(x => x.type === 'Guideline' && regGroup(x.regulator) === 'India').length;
+    $('ntga').textContent = DATA.filter(x => x.type === 'Guideline' && regGroup(x.regulator) === 'TGA').length;
+    $('nhc').textContent = DATA.filter(x => x.type === 'Guideline' && regGroup(x.regulator) === 'Health Canada').length;
+    $('pdfcount-pill').textContent = `${DATA.filter(x => safeHref(x.pdf_url)).length} direct PDFs linked`;
+
+    // Monitoring status panel
+    if (META && META.checked_utc) {
+      $('lastcheck').textContent = 'Last checked: ' + new Date(META.checked_utc).toLocaleString();
+    }
+    const sourcesObj = (META && META.sources) || {};
+    const entries = Object.entries(sourcesObj);
+    if (entries.length) {
+      const wrap = $('health-wrap');
+      wrap.replaceChildren();
+      const tblWrap = E('div', '', 'scroll');
+      const tbl = E('table', '', 'status-table');
+      const thead = E('thead');
+      const hrow = E('tr');
+      ['Source', 'Status', 'Matched', 'New'].forEach(h => hrow.append(E('th', h)));
+      thead.append(hrow);
+      const tb = E('tbody');
+      entries.forEach(([, v]) => {
+        const tr = E('tr');
+        const nameCell = E('td', v.name || 'Source');
+        if (v.error) nameCell.append(E('div', v.error, 'muted'));
+        tr.append(nameCell);
+        const stCell = E('td');
+        const st = String(v.status || 'unknown');
+        const cls = st === 'ok' ? 'badge-ok' : st === 'partial' ? 'badge-blocked' : st === 'blocked' ? 'badge-blocked' : st === 'skipped_no_credentials' ? 'badge-skip' : 'badge-err';
+        const lbl = st === 'skipped_no_credentials' ? 'needs API key' : st;
+        stCell.append(E('span', lbl, cls));
+        tr.append(stCell);
+        tr.append(E('td', String(v.qualified_items ?? 0)));
+        tr.append(E('td', String(v.new_records ?? 0)));
+        tb.append(tr);
+      });
+      tbl.append(thead, tb);
+      tblWrap.append(tbl);
+      wrap.append(tblWrap);
+    } else if (META && META.error) {
+      $('health').textContent = `Last single-source check status: ${META.status} — ${META.error}`;
+    }
+
+    render();
+  </script>
+</body>
+</html>
