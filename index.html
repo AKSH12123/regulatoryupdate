@@ -70,6 +70,17 @@
       cursor: pointer;
     }
     .tab[aria-pressed="true"] { background: #105d7e; color: #fff; border-color: #105d7e; }
+    .tab-count {
+      display: inline-block;
+      margin-left: 5px;
+      padding: 1px 6px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 800;
+      background: #e1edf6;
+      color: #154a66;
+    }
+    .tab[aria-pressed="true"] .tab-count { background: #ffffff2e; color: #fff; }
     .filters {
       display: grid;
       grid-template-columns: minmax(190px, 2fr) repeat(4, minmax(120px, 1fr)) auto;
@@ -195,27 +206,27 @@
         <div class="number" id="nwarn">0</div>
         <small>Official FDA actions</small>
       </button>
-      <button type="button" class="card" data-jump-tab="Guideline" data-jump-reg="USFDA">
+      <button type="button" class="card" data-jump-tab="Guideline:USFDA" data-jump-reg="">
         <div class="label">USFDA Quality Guidelines</div>
         <div class="number" id="nfda">0</div>
         <small>Federal Register &amp; FDA</small>
       </button>
-      <button type="button" class="card" data-jump-tab="Guideline" data-jump-reg="EU GMP">
+      <button type="button" class="card" data-jump-tab="Guideline:EU GMP" data-jump-reg="">
         <div class="label">EU GMP Quality Guidelines</div>
         <div class="number" id="neu">0</div>
         <small>EudraLex Vol 4 &amp; EMA</small>
       </button>
-      <button type="button" class="card" data-jump-tab="Guideline" data-jump-reg="India">
+      <button type="button" class="card" data-jump-tab="Guideline:India" data-jump-reg="">
         <div class="label">India Quality Guidelines</div>
         <div class="number" id="nindia">0</div>
         <small>CDSCO, MoHFW &amp; Gazette</small>
       </button>
-      <button type="button" class="card" data-jump-tab="Guideline" data-jump-reg="TGA">
+      <button type="button" class="card" data-jump-tab="Guideline:TGA" data-jump-reg="">
         <div class="label">TGA Quality Guidelines</div>
         <div class="number" id="ntga">0</div>
         <small>Australia guidance &amp; TGOs</small>
       </button>
-      <button type="button" class="card" data-jump-tab="Guideline" data-jump-reg="Health Canada">
+      <button type="button" class="card" data-jump-tab="Guideline:Health Canada" data-jump-reg="">
         <div class="label">Health Canada Guidelines</div>
         <div class="number" id="nhc">0</div>
         <small>GMP, DEL &amp; CMC guidance</small>
@@ -233,11 +244,15 @@
       </div>
 
       <div class="tabs" role="group" aria-label="Record category">
-        <button class="tab" data-tab="all" aria-pressed="true">All records</button>
-        <button class="tab" data-tab="Form 483" aria-pressed="false">Form 483 (India)</button>
-        <button class="tab" data-tab="Warning Letter" aria-pressed="false">Warning Letters (India)</button>
-        <button class="tab" data-tab="Guideline" aria-pressed="false">Quality Guidelines</button>
-        <button class="tab" data-tab="IndiaGuideline" aria-pressed="false">India Guidelines</button>
+        <button class="tab" data-tab="all" aria-pressed="true">All records<span class="tab-count" id="tall">0</span></button>
+        <button class="tab" data-tab="Form 483" aria-pressed="false">Form 483 (India)<span class="tab-count" id="t483">0</span></button>
+        <button class="tab" data-tab="Warning Letter" aria-pressed="false">Warning Letters (India)<span class="tab-count" id="twarn">0</span></button>
+        <button class="tab" data-tab="Guideline" aria-pressed="false">All Quality Guidelines<span class="tab-count" id="tguide">0</span></button>
+        <button class="tab" data-tab="Guideline:India" aria-pressed="false">India Guidelines<span class="tab-count" id="tindia">0</span></button>
+        <button class="tab" data-tab="Guideline:USFDA" aria-pressed="false">USFDA Guidelines<span class="tab-count" id="tfda">0</span></button>
+        <button class="tab" data-tab="Guideline:TGA" aria-pressed="false">TGA Guidelines<span class="tab-count" id="ttga">0</span></button>
+        <button class="tab" data-tab="Guideline:Health Canada" aria-pressed="false">Health Canada Guidelines<span class="tab-count" id="thc">0</span></button>
+        <button class="tab" data-tab="Guideline:EU GMP" aria-pressed="false">EU GMP Guidelines<span class="tab-count" id="teu">0</span></button>
       </div>
 
       <div class="filters">
@@ -370,8 +385,9 @@
       const pf = $('pdffilter').value;
       return DATA.filter(x => {
         const grp = regGroup(x.regulator);
-        if (tab === 'IndiaGuideline') {
-          if (!(x.type === 'Guideline' && grp === 'India')) return false;
+        if (tab.startsWith('Guideline:')) {
+          const target = tab.slice('Guideline:'.length);
+          if (!(x.type === 'Guideline' && grp === target)) return false;
         } else if (tab !== 'all' && x.type !== tab) {
           return false;
         }
@@ -493,6 +509,9 @@
 
     document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => {
       setActiveTab(b.dataset.tab);
+      if (b.dataset.tab.startsWith('Guideline:') || b.dataset.tab === 'Form 483' || b.dataset.tab === 'Warning Letter') {
+        $('regulator').value = '';
+      }
       render();
     }));
 
@@ -504,17 +523,42 @@
     }));
 
     ['search', 'regulator', 'status', 'year', 'pdffilter'].forEach(k =>
-      $(k).addEventListener(k === 'search' ? 'input' : 'change', render)
+      $(k).addEventListener(k === 'search' ? 'input' : 'change', () => {
+        if (k === 'regulator' && $('regulator').value && tab.startsWith('Guideline:')) {
+          setActiveTab('Guideline');
+        }
+        render();
+      })
     );
 
-    // KPI counts
-    $('n483').textContent = DATA.filter(x => x.type === 'Form 483').length;
-    $('nwarn').textContent = DATA.filter(x => x.type === 'Warning Letter').length;
-    $('nfda').textContent = DATA.filter(x => x.type === 'Guideline' && regGroup(x.regulator) === 'USFDA').length;
-    $('neu').textContent = DATA.filter(x => x.type === 'Guideline' && regGroup(x.regulator) === 'EU GMP').length;
-    $('nindia').textContent = DATA.filter(x => x.type === 'Guideline' && regGroup(x.regulator) === 'India').length;
-    $('ntga').textContent = DATA.filter(x => x.type === 'Guideline' && regGroup(x.regulator) === 'TGA').length;
-    $('nhc').textContent = DATA.filter(x => x.type === 'Guideline' && regGroup(x.regulator) === 'Health Canada').length;
+    // KPI & tab counts
+    const c483 = DATA.filter(x => x.type === 'Form 483').length;
+    const cWarn = DATA.filter(x => x.type === 'Warning Letter').length;
+    const cGuide = DATA.filter(x => x.type === 'Guideline').length;
+    const cFda = DATA.filter(x => x.type === 'Guideline' && regGroup(x.regulator) === 'USFDA').length;
+    const cEu = DATA.filter(x => x.type === 'Guideline' && regGroup(x.regulator) === 'EU GMP').length;
+    const cIndia = DATA.filter(x => x.type === 'Guideline' && regGroup(x.regulator) === 'India').length;
+    const cTga = DATA.filter(x => x.type === 'Guideline' && regGroup(x.regulator) === 'TGA').length;
+    const cHc = DATA.filter(x => x.type === 'Guideline' && regGroup(x.regulator) === 'Health Canada').length;
+
+    $('n483').textContent = c483;
+    $('nwarn').textContent = cWarn;
+    $('nfda').textContent = cFda;
+    $('neu').textContent = cEu;
+    $('nindia').textContent = cIndia;
+    $('ntga').textContent = cTga;
+    $('nhc').textContent = cHc;
+
+    $('tall').textContent = DATA.length;
+    $('t483').textContent = c483;
+    $('twarn').textContent = cWarn;
+    $('tguide').textContent = cGuide;
+    $('tindia').textContent = cIndia;
+    $('tfda').textContent = cFda;
+    $('ttga').textContent = cTga;
+    $('thc').textContent = cHc;
+    $('teu').textContent = cEu;
+
     $('pdfcount-pill').textContent = `${DATA.filter(x => safeHref(x.pdf_url)).length} direct PDFs linked`;
 
     // Monitoring status panel
