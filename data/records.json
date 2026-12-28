@@ -1,276 +1,6 @@
 [
   {
     "type": "Guideline",
-    "regulator": "EU GMP",
-    "company": "",
-    "title": "Use of Ionising Radiation in the Manufacture of Medicinal Products",
-    "date": "2026-12-28",
-    "status": "Listed in Volume 4 (newly detected PDF)",
-    "url": "https://health.ec.europa.eu/document/download/363e435b-23cf-4cb3-9c74-322addb81340_en?filename=anx12_en.pdf",
-    "pdf_url": "https://health.ec.europa.eu/document/download/363e435b-23cf-4cb3-9c74-322addb81340_en?filename=anx12_en.pdf",
-    "source": "European Commission EudraLex Volume 4",
-    "country": "European Union",
-    "fei": "",
-    "location": "",
-    "notes": "Newly detected PDF link on EudraLex Volume 4 page; date is detection date — confirm effective date inside PDF."
-  },
-  {
-    "type": "Guideline",
-    "regulator": "EU GMP",
-    "company": "",
-    "title": "Sampling of Starting and Packaging Materials",
-    "date": "2026-12-28",
-    "status": "Listed in Volume 4 (newly detected PDF)",
-    "url": "https://health.ec.europa.eu/document/download/22d03c04-8512-4336-89dd-556771fca388_en?filename=anx08_en.pdf",
-    "pdf_url": "https://health.ec.europa.eu/document/download/22d03c04-8512-4336-89dd-556771fca388_en?filename=anx08_en.pdf",
-    "source": "European Commission EudraLex Volume 4",
-    "country": "European Union",
-    "fei": "",
-    "location": "",
-    "notes": "Newly detected PDF link on EudraLex Volume 4 page; date is detection date — confirm effective date inside PDF."
-  },
-  {
-    "type": "Guideline",
-    "regulator": "EU GMP",
-    "company": "",
-    "title": "Reflection paper on Good Manufacturing Practice and Marketing Authorisation Holders",
-    "date": "2026-12-28",
-    "status": "Listed in Volume 4 (newly detected PDF)",
-    "url": "https://health.ec.europa.eu/document/download/c3bac13b-689e-4d01-8321-dbf088bb692a_en?filename=gmp_mah_rp_en.pdf",
-    "pdf_url": "https://health.ec.europa.eu/document/download/c3bac13b-689e-4d01-8321-dbf088bb692a_en?filename=gmp_mah_rp_en.pdf",
-    "source": "European Commission EudraLex Volume 4",
-    "country": "European Union",
-    "fei": "",
-    "location": "",
-    "notes": "Newly detected PDF link on EudraLex Volume 4 page; date is detection date — confirm effective date inside PDF."
-  },
-  {
-    "type": "Guideline",
-    "regulator": "EU GMP",
-    "company": "",
-    "title": "Reference and Retention Samples",
-    "date": "2026-12-28",
-    "status": "Listed in Volume 4 (newly detected PDF)",
-    "url": "https://health.ec.europa.eu/document/download/b9b0cf46-07a6-4243-b801-446ccfcd2d72_en?filename=2005_12_14_annex19_en.pdf",
-    "pdf_url": "https://health.ec.europa.eu/document/download/b9b0cf46-07a6-4243-b801-446ccfcd2d72_en?filename=2005_12_14_annex19_en.pdf",
-    "source": "European Commission EudraLex Volume 4",
-    "country": "European Union",
-    "fei": "",
-    "location": "",
-    "notes": "Newly detected PDF link on EudraLex Volume 4 page; date is detection date — confirm effective date inside PDF."
-  },
-  {
-    "type": "Guideline",
-    "regulator": "EU GMP",
-    "company": "",
-    "title": "Real Time Release Testing and Parametric release",
-    "date": "2026-12-28",
-    "status": "Listed in Volume 4 (newly detected PDF)",
-    "url": "https://health.ec.europa.eu/document/download/78d31fc9-760f-4fe9-9ccd-95595ef48a71_en?filename=2018_annex17_en.pdf",
-    "pdf_url": "https://health.ec.europa.eu/document/download/78d31fc9-760f-4fe9-9ccd-95595ef48a71_en?filename=2018_annex17_en.pdf",
-    "source": "European Commission EudraLex Volume 4",
-    "country": "European Union",
-    "fei": "",
-    "location": "",
-    "notes": "Newly detected PDF link on EudraLex Volume 4 page; date is detection date — confirm effective date inside PDF."
-  },
-  {
-    "type": "Guideline",
-    "regulator": "EU GMP",
-    "company": "",
-    "title": "Qualification and validation",
-    "date": "2026-12-28",
-    "status": "Listed in Volume 4 (newly detected PDF)",
-    "url": "https://health.ec.europa.eu/document/download/7c6c5b3c-4902-46ea-b7ab-7608682fb68d_en?filename=2015-10_annex15.pdf",
-    "pdf_url": "https://health.ec.europa.eu/document/download/7c6c5b3c-4902-46ea-b7ab-7608682fb68d_en?filename=2015-10_annex15.pdf",
-    "source": "European Commission EudraLex Volume 4",
-    "country": "European Union",
-    "fei": "",
-    "location": "",
-    "notes": "Newly detected PDF link on EudraLex Volume 4 page; date is detection date — confirm effective date inside PDF."
-  },
-  {
-    "type": "Guideline",
-    "regulator": "EU GMP",
-    "company": "",
-    "title": "Manufacture of Sterile Medicinal Products",
-    "date": "2026-12-28",
-    "status": "Listed in Volume 4 (newly detected PDF)",
-    "url": "https://health.ec.europa.eu/document/download/e05af55b-38e9-42bf-8495-194bbf0b9262_en?filename=20220825_gmp-an1_en_0.pdf",
-    "pdf_url": "https://health.ec.europa.eu/document/download/e05af55b-38e9-42bf-8495-194bbf0b9262_en?filename=20220825_gmp-an1_en_0.pdf",
-    "source": "European Commission EudraLex Volume 4",
-    "country": "European Union",
-    "fei": "",
-    "location": "",
-    "notes": "Newly detected PDF link on EudraLex Volume 4 page; date is detection date — confirm effective date inside PDF."
-  },
-  {
-    "type": "Guideline",
-    "regulator": "EU GMP",
-    "company": "",
-    "title": "Manufacture of Radiopharmaceuticals",
-    "date": "2026-12-28",
-    "status": "Listed in Volume 4 (newly detected PDF)",
-    "url": "https://health.ec.europa.eu/document/download/bf281e1f-4897-469a-ba60-18d867b14a94_en?filename=2008_09_annex3_en.pdf",
-    "pdf_url": "https://health.ec.europa.eu/document/download/bf281e1f-4897-469a-ba60-18d867b14a94_en?filename=2008_09_annex3_en.pdf",
-    "source": "European Commission EudraLex Volume 4",
-    "country": "European Union",
-    "fei": "",
-    "location": "",
-    "notes": "Newly detected PDF link on EudraLex Volume 4 page; date is detection date — confirm effective date inside PDF."
-  },
-  {
-    "type": "Guideline",
-    "regulator": "EU GMP",
-    "company": "",
-    "title": "Manufacture of Products derived from Human Blood or Human Plasma",
-    "date": "2026-12-28",
-    "status": "Listed in Volume 4 (newly detected PDF)",
-    "url": "https://health.ec.europa.eu/document/download/a28a88b2-d510-40c6-a40d-c1989819e13e_en?filename=annex14_rev30-03_2011_en.pdf",
-    "pdf_url": "https://health.ec.europa.eu/document/download/a28a88b2-d510-40c6-a40d-c1989819e13e_en?filename=annex14_rev30-03_2011_en.pdf",
-    "source": "European Commission EudraLex Volume 4",
-    "country": "European Union",
-    "fei": "",
-    "location": "",
-    "notes": "Newly detected PDF link on EudraLex Volume 4 page; date is detection date — confirm effective date inside PDF."
-  },
-  {
-    "type": "Guideline",
-    "regulator": "EU GMP",
-    "company": "",
-    "title": "Manufacture of Pressurised Metered Dose Aerosol Preparations for Inhalation",
-    "date": "2026-12-28",
-    "status": "Listed in Volume 4 (newly detected PDF)",
-    "url": "https://health.ec.europa.eu/document/download/2a19f8d5-cc25-44ea-9296-d38e3a6c278c_en?filename=anx10_en.pdf",
-    "pdf_url": "https://health.ec.europa.eu/document/download/2a19f8d5-cc25-44ea-9296-d38e3a6c278c_en?filename=anx10_en.pdf",
-    "source": "European Commission EudraLex Volume 4",
-    "country": "European Union",
-    "fei": "",
-    "location": "",
-    "notes": "Newly detected PDF link on EudraLex Volume 4 page; date is detection date — confirm effective date inside PDF."
-  },
-  {
-    "type": "Guideline",
-    "regulator": "EU GMP",
-    "company": "",
-    "title": "Manufacture of Medicinal Gases",
-    "date": "2026-12-28",
-    "status": "Listed in Volume 4 (newly detected PDF)",
-    "url": "https://health.ec.europa.eu/document/download/b9dfcd18-73d2-45f8-a3a7-e4558fdc2d58_en?filename=2009_07_annex6.pdf",
-    "pdf_url": "https://health.ec.europa.eu/document/download/b9dfcd18-73d2-45f8-a3a7-e4558fdc2d58_en?filename=2009_07_annex6.pdf",
-    "source": "European Commission EudraLex Volume 4",
-    "country": "European Union",
-    "fei": "",
-    "location": "",
-    "notes": "Newly detected PDF link on EudraLex Volume 4 page; date is detection date — confirm effective date inside PDF."
-  },
-  {
-    "type": "Guideline",
-    "regulator": "EU GMP",
-    "company": "",
-    "title": "Manufacture of Liquids, Creams and Ointments",
-    "date": "2026-12-28",
-    "status": "Listed in Volume 4 (newly detected PDF)",
-    "url": "https://health.ec.europa.eu/document/download/3db7d485-61e2-4f61-a16a-82a6dbf0e914_en?filename=anx09_en.pdf",
-    "pdf_url": "https://health.ec.europa.eu/document/download/3db7d485-61e2-4f61-a16a-82a6dbf0e914_en?filename=anx09_en.pdf",
-    "source": "European Commission EudraLex Volume 4",
-    "country": "European Union",
-    "fei": "",
-    "location": "",
-    "notes": "Newly detected PDF link on EudraLex Volume 4 page; date is detection date — confirm effective date inside PDF."
-  },
-  {
-    "type": "Guideline",
-    "regulator": "EU GMP",
-    "company": "",
-    "title": "Manufacture of Herbal Medicinal Products",
-    "date": "2026-12-28",
-    "status": "Listed in Volume 4 (newly detected PDF)",
-    "url": "https://health.ec.europa.eu/document/download/fd318dd6-2404-4e67-82b0-2324825e4d90_en?filename=vol4_an7_2008_09_en.pdf",
-    "pdf_url": "https://health.ec.europa.eu/document/download/fd318dd6-2404-4e67-82b0-2324825e4d90_en?filename=vol4_an7_2008_09_en.pdf",
-    "source": "European Commission EudraLex Volume 4",
-    "country": "European Union",
-    "fei": "",
-    "location": "",
-    "notes": "Newly detected PDF link on EudraLex Volume 4 page; date is detection date — confirm effective date inside PDF."
-  },
-  {
-    "type": "Guideline",
-    "regulator": "EU GMP",
-    "company": "",
-    "title": "MRA Batch Certificate",
-    "date": "2026-12-28",
-    "status": "Listed in Volume 4 (newly detected PDF)",
-    "url": "https://health.ec.europa.eu/document/download/19052fee-a596-47a1-b564-052128360d82_en?filename=mra_batch-certificate_05-2011.pdf",
-    "pdf_url": "https://health.ec.europa.eu/document/download/19052fee-a596-47a1-b564-052128360d82_en?filename=mra_batch-certificate_05-2011.pdf",
-    "source": "European Commission EudraLex Volume 4",
-    "country": "European Union",
-    "fei": "",
-    "location": "",
-    "notes": "Newly detected PDF link on EudraLex Volume 4 page; date is detection date — confirm effective date inside PDF."
-  },
-  {
-    "type": "Guideline",
-    "regulator": "EU GMP",
-    "company": "",
-    "title": "Introduction",
-    "date": "2026-12-28",
-    "status": "Listed in Volume 4 (newly detected PDF)",
-    "url": "https://health.ec.europa.eu/document/download/4c7b03e0-4e60-49d0-ba10-cb3108893ddf_en?filename=2011_intro_en.pdf",
-    "pdf_url": "https://health.ec.europa.eu/document/download/4c7b03e0-4e60-49d0-ba10-cb3108893ddf_en?filename=2011_intro_en.pdf",
-    "source": "European Commission EudraLex Volume 4",
-    "country": "European Union",
-    "fei": "",
-    "location": "",
-    "notes": "Newly detected PDF link on EudraLex Volume 4 page; date is detection date — confirm effective date inside PDF."
-  },
-  {
-    "type": "Guideline",
-    "regulator": "EU GMP",
-    "company": "",
-    "title": "Glossary",
-    "date": "2026-12-28",
-    "status": "Listed in Volume 4 (newly detected PDF)",
-    "url": "https://health.ec.europa.eu/document/download/e99884fd-2b52-470b-9453-10346ddb6cbd_en?filename=glos4en200408_en.pdf",
-    "pdf_url": "https://health.ec.europa.eu/document/download/e99884fd-2b52-470b-9453-10346ddb6cbd_en?filename=glos4en200408_en.pdf",
-    "source": "European Commission EudraLex Volume 4",
-    "country": "European Union",
-    "fei": "",
-    "location": "",
-    "notes": "Newly detected PDF link on EudraLex Volume 4 page; date is detection date — confirm effective date inside PDF."
-  },
-  {
-    "type": "Guideline",
-    "regulator": "EU GMP",
-    "company": "",
-    "title": "Computerised Systems",
-    "date": "2026-12-28",
-    "status": "Listed in Volume 4 (newly detected PDF)",
-    "url": "https://health.ec.europa.eu/document/download/8d305550-dd22-4dad-8463-2ddb4a1345f1_en?filename=annex11_01-2011_en.pdf",
-    "pdf_url": "https://health.ec.europa.eu/document/download/8d305550-dd22-4dad-8463-2ddb4a1345f1_en?filename=annex11_01-2011_en.pdf",
-    "source": "European Commission EudraLex Volume 4",
-    "country": "European Union",
-    "fei": "",
-    "location": "",
-    "notes": "Newly detected PDF link on EudraLex Volume 4 page; date is detection date — confirm effective date inside PDF."
-  },
-  {
-    "type": "Guideline",
-    "regulator": "EU GMP",
-    "company": "",
-    "title": "Certification by a Qualified Person and Batch Release",
-    "date": "2026-12-28",
-    "status": "Listed in Volume 4 (newly detected PDF)",
-    "url": "https://health.ec.europa.eu/document/download/20c41532-33d5-4635-ae80-8735d3d09fe0_en?filename=v4_an16_201510_en.pdf",
-    "pdf_url": "https://health.ec.europa.eu/document/download/20c41532-33d5-4635-ae80-8735d3d09fe0_en?filename=v4_an16_201510_en.pdf",
-    "source": "European Commission EudraLex Volume 4",
-    "country": "European Union",
-    "fei": "",
-    "location": "",
-    "notes": "Newly detected PDF link on EudraLex Volume 4 page; date is detection date — confirm effective date inside PDF."
-  },
-  {
-    "type": "Guideline",
     "regulator": "EU GMP / EMA",
     "company": "",
     "title": "EU GMP Annex 14 - Human blood and plasma-derived medicinal products (draft consultation)",
@@ -278,7 +8,7 @@
     "status": "Draft consultation open",
     "url": "https://www.ema.europa.eu/en/human-regulatory-overview/research-development/compliance-research-development/good-manufacturing-practice/good-manufacturing-practice-gmp-good-distribution-practice-gdp-inspectors-working-group",
     "source": "EMA GMP working group and concept papers; consultation status supplied in 26 December 2026 monitoring report",
-    "country": "",
+    "country": "European Union",
     "fei": "",
     "location": "",
     "notes": "Reported consultation deadline: 11 February 2027. Confirm the specific Annex 14 consultation page and deadline before regulatory reliance.",
@@ -292,12 +22,12 @@
     "date": "2026-12-17",
     "status": "Published (verify status)",
     "url": "https://www.ema.europa.eu/en/human-regulatory-overview/research-development/compliance-research-development/good-manufacturing-practice/guidance-good-manufacturing-practice-good-distribution-practice-questions-answers",
-    "pdf_url": "https://www.ema.europa.eu/en/documents/other/questions-and-answers-gmp-requirements-applicable-early-manufacturing-steps-comminuted-plants-and-herbal-extracts-used-active-substances_en.pdf",
+    "pdf_url": "",
     "source": "EMA / EC RSS (ema-inspections)",
     "country": "European Union",
     "fei": "",
     "location": "",
-    "notes": "Guidance on good manufacturing practice and good distribution practice: Questions and answers"
+    "notes": "Official EMA multi-topic living GMP/GDP Questions & Answers hub page (links to topic-specific Q&A PDFs rather than a single consolidated PDF)."
   },
   {
     "type": "Form 483",
@@ -309,25 +39,10 @@
     "url": "https://nsearchives.nseindia.com/corporate/SUVENPHARMROHIT_18122026164249_USFDA_Jaggiapet_OAI_18Dec26.pdf",
     "source": "NSE company exchange disclosure; not the FDA Form 483 PDF",
     "country": "India",
-    "fei": "Not stated in the cited disclosure",
-    "location": "Jaggaiahpet, Andhra Pradesh, India",
-    "notes": "Cohance disclosed receipt of USFDA communication on 17 Dec 2026 stating inspection classification as Official Action Indicated (OAI). The inspected API facility inspection ran 14–19 Sep 2026 and the company previously disclosed five Form FDA 483 observations. Facility continues manufacturing; company reported US sales from this site were less than 2% of FY2025-26 consolidated revenue. This is a company disclosure of FDA classification, not an FDA-hosted OAI notice or Form 483 PDF. Quality impact: assess response adequacy, CAPA implementation, product/customer impact, regulatory commitments and supply continuity.",
-    "pdf_url": "https://nsearchives.nseindia.com/corporate/SUVENPHARMROHIT_18122026164249_USFDA_Jaggiapet_OAI_18Dec26.pdf"
-  },
-  {
-    "type": "Guideline",
-    "regulator": "USFDA",
-    "company": "",
-    "title": "Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements; Draft Guidance for Industry; Availability",
-    "date": "2026-12-16",
-    "status": "Draft",
-    "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25598/stability-considerations-for-drug-substances-drug-products-and-associated-labeling-statements-draft",
-    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25598.pdf",
-    "source": "Federal Register API (USFDA)",
-    "country": "United States",
     "fei": "",
-    "location": "",
-    "notes": "Federal Register 91 FR 83029 (Notice). Docket: Docket No. FDA-2026-D-11617. Comments close: 2027-02-16. The Food and Drug Administration (FDA or Agency) is announcing the availability of a draft guidance for industry titled \"Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements.\" This draft guidance discusses stability c"
+    "location": "Jaggaiahpet, Andhra Pradesh, India",
+    "notes": "Cohance disclosed receipt of USFDA communication on 17 Dec 2026 stating inspection classification as Official Action Indicated (OAI). The inspected API facility inspection ran 14–19 Sep 2026 and the company previously disclosed five Form FDA 483 observations. Facility continues manufacturing; company reported US sales from this site were less than 2% of FY2025-26 consolidated revenue. This is a company disclosure of FDA classification, not an FDA-hosted OAI notice or Form 483 PDF. Quality impact: assess response adequacy, CAPA implementation, product/customer impact, regulatory commitments and supply continuity. FEI not stated in the cited disclosure.",
+    "pdf_url": "https://nsearchives.nseindia.com/corporate/SUVENPHARMROHIT_18122026164249_USFDA_Jaggiapet_OAI_18Dec26.pdf"
   },
   {
     "type": "Guideline",
@@ -338,11 +53,11 @@
     "status": "Draft",
     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements",
     "source": "Regulator primary guidance",
-    "country": "",
+    "country": "United States",
     "fei": "",
     "location": "",
-    "notes": "Draft, not for implementation. Docket FDA-2026-D-11617; comments reportedly due 16 February 2027. Date and docket supplied in 26 December 2026 monitoring report; verify against FDA register.",
-    "pdf_url": ""
+    "notes": "Draft, not for implementation. Docket FDA-2026-D-11617; comments reportedly due 16 February 2027. Date and docket supplied in 26 December 2026 monitoring report; verify against FDA register. Federal Register PDF: Federal Register 91 FR 83029 (Notice). Docket No.: FDA-2026-D-11617.",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25598.pdf"
   },
   {
     "type": "Guideline",
@@ -350,7 +65,7 @@
     "company": "",
     "title": "ICH Q3C(R10) Guideline on revised monographs for compounds specific PDEs of Dichloromethane, N,NDimethylformamide and Ethylene Glycol - Step 2b",
     "date": "2026-12-11",
-    "status": "Published (verify status)",
+    "status": "Draft / consultation",
     "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-q3cr10-guideline-revised-monographs-compounds-specific-pdes-dichloromethane-nndimethylformamide-ethylene-glycol-step-2b_en.pdf",
     "pdf_url": "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-q3cr10-guideline-revised-monographs-compounds-specific-pdes-dichloromethane-nndimethylformamide-ethylene-glycol-step-2b_en.pdf",
     "source": "EMA / EC RSS (ema-scientific)",
@@ -365,7 +80,7 @@
     "company": "",
     "title": "ICH Q1 Guideline on stability testing of drug substances and drug products - Step 5",
     "date": "2026-12-11",
-    "status": "Published (verify status)",
+    "status": "Final",
     "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-q1-guideline-stability-testing-drug-substances-drug-products-step-5_en.pdf",
     "pdf_url": "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-q1-guideline-stability-testing-drug-substances-drug-products-step-5_en.pdf",
     "source": "EMA / EC RSS (ema-scientific)",
@@ -391,51 +106,6 @@
   },
   {
     "type": "Guideline",
-    "regulator": "EU GMP",
-    "company": "",
-    "title": "Data quality framework for medicines regulation",
-    "date": "2026-12-10",
-    "status": "Published (verify status)",
-    "url": "https://www.ema.europa.eu/en/about-us/how-we-work/data-regulation-big-data-other-sources/data-quality-framework-medicines-regulation",
-    "pdf_url": "https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/draft-data-quality-framework-dqf-eu-medicines-regulation-application-collection-management-submission-adverse-drug-reaction-reports_en.pdf",
-    "source": "EMA / EC RSS (ema-whats-new)",
-    "country": "European Union",
-    "fei": "",
-    "location": "",
-    "notes": "Data quality framework for medicines regulation"
-  },
-  {
-    "type": "Guideline",
-    "regulator": "EU GMP",
-    "company": "",
-    "title": "Data Quality Framework for structured medicinal product data (PMS)",
-    "date": "2026-12-10",
-    "status": "Published (verify status)",
-    "url": "https://www.ema.europa.eu/system/files/documents/other/pms-data-quality-framework-en.pdf",
-    "pdf_url": "https://www.ema.europa.eu/system/files/documents/other/pms-data-quality-framework-en.pdf",
-    "source": "EMA / EC RSS (ema-whats-new)",
-    "country": "European Union",
-    "fei": "",
-    "location": "",
-    "notes": "Data Quality Framework for structured medicinal product data (PMS)"
-  },
-  {
-    "type": "Guideline",
-    "regulator": "USFDA",
-    "company": "",
-    "title": "Sunlamp Products; Amendment to Performance Standard",
-    "date": "2026-12-08",
-    "status": "Effective",
-    "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24834/sunlamp-products-amendment-to-performance-standard",
-    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/pdf/2026-24834.pdf",
-    "source": "Federal Register API (USFDA)",
-    "country": "United States",
-    "fei": "",
-    "location": "",
-    "notes": "Federal Register 91 FR 80080 (Rule). Docket: Docket No. FDA-1998-N-0880 (Formerly 1998-N-1170). Effective: 2027-12-08. The Food and Drug Administration (FDA, we, or the Agency) is issuing a final rule to amend the electronic product performance standard for sunlamp products and ultraviolet (UV) lamps intended for use in these products. The standard was last substantively amend"
-  },
-  {
-    "type": "Guideline",
     "regulator": "European Commission / EMA",
     "title": "Regulation (EU) 2026/2648 — new EU pharmaceutical legislation",
     "date": "2026-12-03",
@@ -444,7 +114,9 @@
     "source": "European Commission implementation page; Regulation (EU) 2026/2648",
     "country": "European Union",
     "notes": "Final Regulation published in the Official Journal 3 Dec 2026 and entered into force 23 Dec 2026. Certain provisions apply immediately; shortage monitoring/management provisions apply from 24 Jun 2027; general application is 24 Dec 2028, with specified exceptions. Replaces/updates major parts of the EU human medicines framework and includes quality/manufacturing and inspections implementation workstreams. QA impact: track delegated/implementing acts, shortage/security-of-supply obligations, lifecycle regulatory changes and quality/manufacturing guidance.",
-    "pdf_url": ""
+    "pdf_url": "",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Guideline",
@@ -456,52 +128,9 @@
     "source": "European Commission implementation page; Directive (EU) 2026/2649",
     "country": "European Union",
     "notes": "Final Directive published in the Official Journal 3 Dec 2026 and entered into force 23 Dec 2026. General application of the reformed framework is scheduled 24 Dec 2028, with certain provisions applying earlier and Member States required to update national law during the implementation period. QA impact: monitor national transposition, manufacturing/quality provisions, regulatory lifecycle obligations and forthcoming Commission/EMA implementation guidance.",
-    "pdf_url": ""
-  },
-  {
-    "type": "Guideline",
-    "regulator": "USFDA",
-    "company": "",
-    "title": "Agency Information Collection Activities; Proposed Collection; Current Good Manufacturing Practice and Related Regulations for Blood and Blood Components; Requirements for Donation Testing, Donor Notifications, and “Lookback”",
-    "date": "2026-11-30",
-    "status": "Published (verify status)",
-    "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24169/agency-information-collection-activities-proposed-collection-current-good-manufacturing-practice-and",
-    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24169.pdf",
-    "source": "Federal Register API (USFDA)",
-    "country": "United States",
+    "pdf_url": "",
     "fei": "",
-    "location": "",
-    "notes": "Federal Register 91 FR 77156 (Notice). Docket: Docket No. FDA-2026-N-13498. Comments close: 2027-01-29. The Food and Drug Administration (FDA, Agency, or we) is announcing an opportunity for public comment on the proposed collection of certain information by the Agency. Under the Paperwork Reduction Act of 1995 (PRA), Federal Agencies are required to publish not"
-  },
-  {
-    "type": "Guideline",
-    "regulator": "USFDA",
-    "company": "",
-    "title": "Over-the-Counter Monograph Order Requests: Format and Content; Guidance for Industry; Availability",
-    "date": "2026-11-25",
-    "status": "Draft",
-    "url": "https://www.federalregister.gov/documents/2026/11/25/2026-24015/over-the-counter-monograph-order-requests-format-and-content-guidance-for-industry-availability",
-    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-24015.pdf",
-    "source": "Federal Register API (USFDA)",
-    "country": "United States",
-    "fei": "",
-    "location": "",
-    "notes": "Federal Register 91 FR 76253 (Notice). Docket: Docket No. FDA-2023-D-1188. The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance for industry titled \"Over-the- Counter Monograph Order Requests: Format and Content.\" This guidance provides recommendations on the format and content of the in"
-  },
-  {
-    "type": "Guideline",
-    "regulator": "USFDA",
-    "company": "",
-    "title": "Compounding Animal Drugs From Bulk Drug Substances: Compounding Under CGMP in Federally-Registered Facilities; Draft Guidance for Industry; Extension of Comment Period",
-    "date": "2026-11-25",
-    "status": "Draft / consultation",
-    "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23995/compounding-animal-drugs-from-bulk-drug-substances-compounding-under-cgmp-in-federally-registered",
-    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-23995.pdf",
-    "source": "Federal Register API (USFDA)",
-    "country": "United States",
-    "fei": "",
-    "location": "",
-    "notes": "Federal Register 91 FR 76255 (Notice). Docket: Docket No. FDA-2018-D-4533. Comments close: 2027-02-25. The Food and Drug Administration (FDA or the Agency) is extending the comment period for the notice of availability that appeared in the Federal Register of August 28, 2026. In the notice, FDA requested comments on the draft guidance for industry (GFI) #256B t"
+    "location": ""
   },
   {
     "type": "Guideline",
@@ -513,7 +142,9 @@
     "source": "MoHFW / PIB official press release; Gazette draft linked",
     "country": "India",
     "notes": "Proposal to incorporate GSDP into Drugs Rules, covering procurement, storage, distribution, transport, documentation and traceability. Draft status; monitor final Gazette notification and effective date.",
-    "pdf_url": ""
+    "pdf_url": "",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Warning Letter",
@@ -540,7 +171,9 @@
     "source": "Official Gazette of India, G.S.R. 985(E)",
     "country": "India",
     "notes": "Draft proposes a note under Schedule M Part XIII allowing Licensing Authority / Central Licence Approving Authority discretion to modify premises/equipment requirements for medicinal gases, empty gelatin capsules and disinfectant fluids, with reasons recorded. Comments window stated as 30 days from public availability; draft, not effective law.",
-    "pdf_url": "https://egazette.gov.in/WriteReadData/2026/278031.pdf"
+    "pdf_url": "https://egazette.gov.in/WriteReadData/2026/278031.pdf",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Guideline",
@@ -558,21 +191,6 @@
     "notes": "Updated Health Canada guidance covering N-nitrosamine risk assessments, confirmatory testing, ICH Q3A/Q3B expectations, AI limits, and CAPA timelines for pharmaceuticals, biologics, and radiopharmaceuticals."
   },
   {
-    "type": "Guideline",
-    "regulator": "USFDA",
-    "company": "",
-    "title": "Potency Assurance for Cellular and Gene Therapy Products; Guidance for Industry; Availability",
-    "date": "2026-11-03",
-    "status": "Draft",
-    "url": "https://www.federalregister.gov/documents/2026/11/03/2026-22427/potency-assurance-for-cellular-and-gene-therapy-products-guidance-for-industry-availability",
-    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-03/pdf/2026-22427.pdf",
-    "source": "Federal Register API (USFDA)",
-    "country": "United States",
-    "fei": "",
-    "location": "",
-    "notes": "Federal Register 91 FR 69259 (Notice). Docket: Docket No. FDA-2023-D-4299. The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance titled \"Potency Assurance for Cellular and Gene Therapy Products.\" The guidance document provides recommendations to help assure the potency of human cellular t"
-  },
-  {
     "type": "Warning Letter",
     "regulator": "USFDA",
     "company": "USV Private Limited",
@@ -583,7 +201,9 @@
     "source": "FDA official Warning Letter",
     "country": "India",
     "notes": "FDA MARCS-CMS 735938; reference 320-27-17. Primary FDA source; see linked letter for inspection scope, FEI, site address and cited deficiencies.",
-    "pdf_url": ""
+    "pdf_url": "",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Guideline",
@@ -594,11 +214,11 @@
     "status": "Final",
     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/guidance-industry-potency-assurance-cellular-and-gene-therapy-products",
     "source": "Regulator primary guidance",
-    "country": "",
+    "country": "United States",
     "fei": "",
     "location": "",
-    "notes": "Biologics",
-    "pdf_url": ""
+    "notes": "Biologics Federal Register PDF: Federal Register 91 FR 69259 (Notice). Docket No.: FDA-2023-D-4299.",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-03/pdf/2026-22427.pdf"
   },
   {
     "type": "Guideline",
@@ -610,7 +230,9 @@
     "source": "MoHFW / PIB official communication",
     "country": "India",
     "notes": "Draft proposes immediate suspension where a Government Analyst reports NSQ against specified parameters including assay, dissolution, impurities and sterility; reinstatement linked to effective RCA/CAPA verification. Draft only; final Gazette publication required for applicability.",
-    "pdf_url": ""
+    "pdf_url": "",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Guideline",
@@ -622,7 +244,9 @@
     "source": "MoHFW / PIB official press release; G.S.R. 953(E)",
     "country": "India",
     "notes": "Proposed Schedule M changes to align Grade A microbial monitoring with WHO TRS 1044 Annex 2; any microbial growth in Grade A proposed as an investigation trigger. Draft only; confirm Gazette text and consultation deadline before implementation.",
-    "pdf_url": ""
+    "pdf_url": "",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Warning Letter",
@@ -635,22 +259,9 @@
     "source": "FDA official Warning Letter",
     "country": "India",
     "notes": "FDA MARCS-CMS 738079; reference 320-27-12. Primary FDA source; see linked letter for inspection scope, FEI, site address and cited deficiencies.",
-    "pdf_url": ""
-  },
-  {
-    "type": "Guideline",
-    "regulator": "USFDA",
-    "company": "",
-    "title": "Hazard Analysis and Risk-Based Preventive Controls for Human Food; Draft Guidance for Industry; Availability",
-    "date": "2026-10-23",
-    "status": "Draft",
-    "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21669/hazard-analysis-and-risk-based-preventive-controls-for-human-food-draft-guidance-for-industry",
-    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-23/pdf/2026-21669.pdf",
-    "source": "Federal Register API (USFDA)",
-    "country": "United States",
+    "pdf_url": "",
     "fei": "",
-    "location": "",
-    "notes": "Federal Register 91 FR 66798 (Proposed Rule). Docket: Docket No. FDA-2016-D-2343. Comments close: 2027-01-21. The Food and Drug Administration (FDA, the Agency, or we) is announcing the availability of one additional draft chapter of a multichapter draft guidance for industry titled \"Hazard Analysis and Risk-Based Preventive Controls for Human Food.\" This multichapter"
+    "location": ""
   },
   {
     "type": "Guideline",
@@ -658,14 +269,14 @@
     "company": "",
     "title": "Postapproval Manufacturing Changes to Biosimilar and Interchangeable Biosimilar Products: Questions and Answers; Guidance for Industry; Availability",
     "date": "2026-10-13",
-    "status": "Draft",
+    "status": "Final",
     "url": "https://www.federalregister.gov/documents/2026/10/13/2026-20817/postapproval-manufacturing-changes-to-biosimilar-and-interchangeable-biosimilar-products-questions",
     "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-13/pdf/2026-20817.pdf",
     "source": "Federal Register API (USFDA)",
     "country": "United States",
     "fei": "",
     "location": "",
-    "notes": "Federal Register 91 FR 64931 (Notice). Docket: Docket No. FDA-2024-D-2581. The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance for industry entitled \"Postapproval Manufacturing Changes to Biosimilar and Interchangeable Biosimilar Products: Questions and Answers.\" This guidance provides "
+    "notes": "Federal Register 91 FR 64931 (Notice). Docket No.: FDA-2024-D-2581. The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance for industry entitled \"Postapproval Manufacturing Changes to Biosimilar and Interchangeable Biosimilar Products: Questions and Answers.\" This guidance provides "
   },
   {
     "type": "Guideline",
@@ -691,8 +302,10 @@
     "status": "Effective",
     "url": "https://health.ec.europa.eu/latest-updates/eudralex-volume-4-reference-and-retention-samples-revised-applicable-24-september-2026-2026-06-24_en",
     "source": "European Commission update; date is applicability date",
-    "country": "",
-    "pdf_url": ""
+    "country": "European Union",
+    "pdf_url": "",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Guideline",
@@ -707,7 +320,7 @@
     "country": "United States",
     "fei": "",
     "location": "",
-    "notes": "Federal Register 91 FR 59783 (Notice). Docket: Docket No. FDA-2022-N-2396. The Food and Drug Administration (FDA or Agency) is announcing year five of the Chemistry, Manufacturing, and Controls (CMC) Development and Readiness Pilot (CDRP). This program facilitates the expedited CMC development of products under an investigational new"
+    "notes": "Federal Register 91 FR 59783 (Notice). Docket No.: FDA-2022-N-2396. The Food and Drug Administration (FDA or Agency) is announcing year five of the Chemistry, Manufacturing, and Controls (CMC) Development and Readiness Pilot (CDRP). This program facilitates the expedited CMC development of products under an investigational new"
   },
   {
     "type": "Guideline",
@@ -715,44 +328,14 @@
     "company": "",
     "title": "Recommendations for the Development of Blood Collection, Processing, and Storage Systems for the Manufacture of Blood Components Using the Buffy Coat Method; Guidance for Industry; Availability",
     "date": "2026-09-17",
-    "status": "Draft",
+    "status": "Final",
     "url": "https://www.federalregister.gov/documents/2026/09/17/2026-19080/recommendations-for-the-development-of-blood-collection-processing-and-storage-systems-for-the",
     "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-09-17/pdf/2026-19080.pdf",
     "source": "Federal Register API (USFDA)",
     "country": "United States",
     "fei": "",
     "location": "",
-    "notes": "Federal Register 91 FR 58906 (Notice). Docket: Docket No. FDA-2024-D-2732. The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance titled \"Recommendations for the Development of Blood Collection, Processing, and Storage Systems for the Manufacture of Blood Components Using the Buffy Coat Me"
-  },
-  {
-    "type": "Guideline",
-    "regulator": "USFDA",
-    "company": "",
-    "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Biological Products: Reporting of Biological Product Deviations and Human Cells, Tissues, and Cellular and Tissue-Based Produc",
-    "date": "2026-09-16",
-    "status": "Published (verify status)",
-    "url": "https://www.federalregister.gov/documents/2026/09/16/2026-18946/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
-    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-09-16/pdf/2026-18946.pdf",
-    "source": "Federal Register API (USFDA)",
-    "country": "United States",
-    "fei": "",
-    "location": "",
-    "notes": "Federal Register 91 FR 58682 (Notice). Docket: Docket No. FDA-2026-N-0027. Comments close: 2026-10-16. The Food and Drug Administration (FDA, Agency, or we) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995."
-  },
-  {
-    "type": "Guideline",
-    "regulator": "USFDA",
-    "company": "",
-    "title": "Compounding Animal Drugs From Bulk Drug Substances: Compounding Under CGMP in Federally-Registered Facilities; Draft Guidance for Industry; Availability; Agency Information Collection Activities; Proposed Collection; Comment Request",
-    "date": "2026-08-28",
-    "status": "Draft / consultation",
-    "url": "https://www.federalregister.gov/documents/2026/08/28/2026-17580/compounding-animal-drugs-from-bulk-drug-substances-compounding-under-cgmp-in-federally-registered",
-    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-08-28/pdf/2026-17580.pdf",
-    "source": "Federal Register API (USFDA)",
-    "country": "United States",
-    "fei": "",
-    "location": "",
-    "notes": "Federal Register 91 FR 55602 (Notice). Docket: Docket No. FDA-2018-D-4533. Comments close: 2026-11-27. The Food and Drug Administration (FDA, Agency, or we) is announcing the availability of a draft guidance for industry (GFI) #256B entitled \"Compounding Animal Drugs from Bulk Drug Substances: Compounding under CGMP in Federally-Registered Facilities.\" This dra"
+    "notes": "Federal Register 91 FR 58906 (Notice). Docket No.: FDA-2024-D-2732. The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance titled \"Recommendations for the Development of Blood Collection, Processing, and Storage Systems for the Manufacture of Blood Components Using the Buffy Coat Me"
   },
   {
     "type": "Guideline",
@@ -767,7 +350,7 @@
     "country": "United States",
     "fei": "",
     "location": "",
-    "notes": "Federal Register 91 FR 53880 (Notice). Docket: Docket No. FDA-2026-D-8561. Comments close: 2026-11-18. The Food and Drug Administration (FDA or Agency) is announcing the availability of a draft document titled \"Potency Assessment of Active Immunotherapy Products.\" The draft guidance document provides recommendations for developing assays to assess potency as a "
+    "notes": "Federal Register 91 FR 53880 (Notice). Docket No.: FDA-2026-D-8561. Comments close: 2026-11-18. The Food and Drug Administration (FDA or Agency) is announcing the availability of a draft document titled \"Potency Assessment of Active Immunotherapy Products.\" The draft guidance document provides recommendations for developing assays to assess potency as a "
   },
   {
     "type": "Guideline",
@@ -775,14 +358,14 @@
     "company": "",
     "title": "Frequently Asked Questions-Developing Potential Cellular and Gene Therapy Products; Final Guidance for Industry; Availability",
     "date": "2026-08-20",
-    "status": "Draft",
+    "status": "Final",
     "url": "https://www.federalregister.gov/documents/2026/08/20/2026-16959/frequently-asked-questions-developing-potential-cellular-and-gene-therapy-products-final-guidance",
     "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-08-20/pdf/2026-16959.pdf",
     "source": "Federal Register API (USFDA)",
     "country": "United States",
     "fei": "",
     "location": "",
-    "notes": "Federal Register 91 FR 53879 (Notice). Docket: Docket No. FDA-2024-D-4311. The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance titled \"Frequently asked Questions--Developing Potential Cellular and Gene Therapy Products.\" The guidance document provides industry with answers to frequently"
+    "notes": "Federal Register 91 FR 53879 (Notice). Docket No.: FDA-2024-D-4311. The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance titled \"Frequently asked Questions--Developing Potential Cellular and Gene Therapy Products.\" The guidance document provides industry with answers to frequently"
   },
   {
     "type": "Warning Letter",
@@ -795,7 +378,9 @@
     "source": "FDA official Warning Letter",
     "country": "India",
     "notes": "FDA MARCS-CMS 734100; reference 320-26-116. Primary FDA source; see linked letter for inspection scope, FEI, site address and cited deficiencies.",
-    "pdf_url": ""
+    "pdf_url": "",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Warning Letter",
@@ -808,22 +393,9 @@
     "source": "FDA official Warning Letter",
     "country": "India",
     "notes": "FDA MARCS-CMS 730801; reference 320-26-117. Primary FDA source; see linked letter for inspection scope, FEI, site address and cited deficiencies.",
-    "pdf_url": ""
-  },
-  {
-    "type": "Guideline",
-    "regulator": "USFDA",
-    "company": "",
-    "title": "Container Closure Systems for Human Drugs and Biological Products; Draft Guidance for Industry; Availability",
-    "date": "2026-08-14",
-    "status": "Draft",
-    "url": "https://www.federalregister.gov/documents/2026/08/14/2026-16638/container-closure-systems-for-human-drugs-and-biological-products-draft-guidance-for-industry",
-    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-08-14/pdf/2026-16638.pdf",
-    "source": "Federal Register API (USFDA)",
-    "country": "United States",
+    "pdf_url": "",
     "fei": "",
-    "location": "",
-    "notes": "Federal Register 91 FR 52700 (Notice). Docket: Docket No. FDA-2026-D-7957. Comments close: 2026-10-13. The Food and Drug Administration (FDA, Agency, or we) is announcing the availability of a draft guidance for industry entitled \"Container Closure Systems for Human Drugs and Biological Products.\" This document provides guiding principles for evaluating the qua"
+    "location": ""
   },
   {
     "type": "Guideline",
@@ -834,8 +406,10 @@
     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/container-closure-systems-human-drugs-and-biological-products",
     "source": "FDA official guidance listing",
     "country": "United States",
-    "notes": "Draft CMC guidance relevant to container-closure system selection, suitability and supporting data for human drugs and biologics. Not for implementation; assess impact on packaging development, extractables/leachables and stability strategies.",
-    "pdf_url": ""
+    "notes": "Draft CMC guidance relevant to container-closure system selection, suitability and supporting data for human drugs and biologics. Not for implementation; assess impact on packaging development, extractables/leachables and stability strategies. Federal Register PDF: Federal Register 91 FR 52700 (Notice). Docket No.: FDA-2026-D-7957.",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-08-14/pdf/2026-16638.pdf",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Warning Letter",
@@ -845,7 +419,7 @@
     "date": "2026-08-13",
     "status": "Issued",
     "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/eugia-pharma-specialities-limited-730469-08132026",
-    "source": "FDA official warning letter",
+    "source": "FDA official Warning Letter",
     "country": "India",
     "fei": "3011960448",
     "location": "Telangana - Unit I",
@@ -863,22 +437,9 @@
     "source": "FDA official Warning Letter",
     "country": "India",
     "notes": "FDA MARCS-CMS 730694; reference 320-26-113. Primary FDA source; see linked letter for inspection scope, FEI, site address and cited deficiencies.",
-    "pdf_url": ""
-  },
-  {
-    "type": "Guideline",
-    "regulator": "USFDA",
-    "company": "",
-    "title": "Evaluating the Safety of Antimicrobial New Animal Drugs With Regard to their Microbiological Effects on Bacteria of Human Health Concern; Guidance for Industry; Availability",
-    "date": "2026-08-06",
-    "status": "Final",
-    "url": "https://www.federalregister.gov/documents/2026/08/06/2026-15951/evaluating-the-safety-of-antimicrobial-new-animal-drugs-with-regard-to-their-microbiological-effects",
-    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-08-06/pdf/2026-15951.pdf",
-    "source": "Federal Register API (USFDA)",
-    "country": "United States",
+    "pdf_url": "",
     "fei": "",
-    "location": "",
-    "notes": "Federal Register 91 FR 50860 (Notice). Docket: Docket No. FDA-1998-D-0038. The Food and Drug Administration (FDA, Agency, or we) is announcing the availability of a final guidance for industry (GFI) #152 entitled \"Evaluating the Safety of Antimicrobial New Animal Drugs with Regard to their Microbiological Effects on Bacteria of Human"
+    "location": ""
   },
   {
     "type": "Guideline",
@@ -893,7 +454,7 @@
     "country": "United States",
     "fei": "",
     "location": "",
-    "notes": "Federal Register 91 FR 48880 (Notice). Docket: Docket No. FDA-2026-D-4272. Comments close: 2026-10-02. The Food and Drug Administration (FDA, Agency, or we) is announcing the availability of a draft guidance for industry entitled \"Biosimilar and Interchangeable Biosimilar Products: Considerations for Container Closure Systems and Device Constituent Parts.\" This"
+    "notes": "Federal Register 91 FR 48880 (Notice). Docket No.: FDA-2026-D-4272. Comments close: 2026-10-02. The Food and Drug Administration (FDA, Agency, or we) is announcing the availability of a draft guidance for industry entitled \"Biosimilar and Interchangeable Biosimilar Products: Considerations for Container Closure Systems and Device Constituent Parts.\" This"
   },
   {
     "type": "Form 483",
@@ -918,9 +479,11 @@
     "date": "2026-07-24",
     "status": "Issued",
     "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/dabur-india-limited-728828-07242026",
-    "source": "FDA official warning letter",
+    "source": "FDA official Warning Letter",
     "country": "India",
-    "pdf_url": ""
+    "pdf_url": "",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Guideline",
@@ -935,7 +498,7 @@
     "country": "United States",
     "fei": "",
     "location": "",
-    "notes": "Federal Register 91 FR 46443 (Notice). Docket: Docket No. FDA-2026-N-7232. The Food and Drug Administration (FDA or Agency) is announcing the publication of FDA's Strategy Document on Facilitating Chemistry, Manufacturing, and Controls Readiness for Products With Accelerated Clinical Development (Strategy Document), which outlines ac"
+    "notes": "Federal Register 91 FR 46443 (Notice). Docket No.: FDA-2026-N-7232. The Food and Drug Administration (FDA or Agency) is announcing the publication of FDA's Strategy Document on Facilitating Chemistry, Manufacturing, and Controls Readiness for Products With Accelerated Clinical Development (Strategy Document), which outlines ac"
   },
   {
     "type": "Form 483",
@@ -953,21 +516,6 @@
     "pdf_url": "https://www.fda.gov/media/196412/download"
   },
   {
-    "type": "Guideline",
-    "regulator": "USFDA",
-    "company": "",
-    "title": "Formal Meetings Between FDA and Sponsors or Requestors of Over-the-Counter Monograph Drugs",
-    "date": "2026-07-14",
-    "status": "Draft",
-    "url": "https://www.federalregister.gov/documents/2026/07/14/2026-14120/formal-meetings-between-fda-and-sponsors-or-requestors-of-over-the-counter-monograph-drugs",
-    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-07-14/pdf/2026-14120.pdf",
-    "source": "Federal Register API (USFDA)",
-    "country": "United States",
-    "fei": "",
-    "location": "",
-    "notes": "Federal Register 91 FR 43098 (Notice). Docket: Docket No. FDA-2022-D-0080. The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance for industry titled \"Formal Meetings Between FDA and Sponsors or Requestors of Over-the-Counter Monograph Drugs.\" This guidance provides recommendations to indu"
-  },
-  {
     "type": "Warning Letter",
     "regulator": "USFDA",
     "company": "Shimoga Chemicals",
@@ -978,7 +526,9 @@
     "source": "FDA official Warning Letter",
     "country": "India",
     "notes": "FDA MARCS-CMS 727904; reference 320-26-101. Primary FDA source; see linked letter for inspection scope, FEI, site address and cited deficiencies.",
-    "pdf_url": ""
+    "pdf_url": "",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Warning Letter",
@@ -988,9 +538,11 @@
     "date": "2026-07-13",
     "status": "Issued",
     "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/biomylz-pvt-ltd-729483-07132026",
-    "source": "FDA official warning letter",
+    "source": "FDA official Warning Letter",
     "country": "India",
-    "pdf_url": ""
+    "pdf_url": "",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Warning Letter",
@@ -1060,7 +612,7 @@
     "date": "2026-06-24",
     "status": "Issued",
     "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/wizcure-pharmaa-private-limited-726378-06242026",
-    "source": "FDA official warning letter",
+    "source": "FDA official Warning Letter",
     "country": "India",
     "fei": "3030304532",
     "location": "Rajasthan",
@@ -1098,21 +650,6 @@
     "pdf_url": "https://www.fda.gov/media/195362/download"
   },
   {
-    "type": "Guideline",
-    "regulator": "USFDA",
-    "company": "",
-    "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Current Good Manufacturing Practice in Manufacturing, Packaging, Labeling, or Holding Operations for Dietary Supplements",
-    "date": "2026-06-18",
-    "status": "Published (verify status)",
-    "url": "https://www.federalregister.gov/documents/2026/06/18/2026-12238/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
-    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-06-18/pdf/2026-12238.pdf",
-    "source": "Federal Register API (USFDA)",
-    "country": "United States",
-    "fei": "",
-    "location": "",
-    "notes": "Federal Register 91 FR 36861 (Notice). Docket: Docket No. FDA-2026-N-0686. Comments close: 2026-07-20. The Food and Drug Administration (FDA) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995."
-  },
-  {
     "type": "Warning Letter",
     "regulator": "USFDA",
     "company": "Zydus Lifesciences Limited",
@@ -1123,7 +660,9 @@
     "source": "FDA official Warning Letter",
     "country": "India",
     "notes": "FDA MARCS-CMS 722576; reference 320-26-92. Primary FDA source; see linked letter for inspection scope, FEI, site address and cited deficiencies.",
-    "pdf_url": ""
+    "pdf_url": "",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Warning Letter",
@@ -1133,7 +672,7 @@
     "date": "2026-06-02",
     "status": "Issued",
     "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/umendra-life-sciences-private-limited-721752-06022026",
-    "source": "FDA official warning letter",
+    "source": "FDA official Warning Letter",
     "country": "India",
     "fei": "3035187076",
     "location": "Gujarat",
@@ -1148,7 +687,7 @@
     "date": "2026-06-02",
     "status": "Issued",
     "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/gopaldas-visram-co-ltd-721755-06022026",
-    "source": "FDA official warning letter",
+    "source": "FDA official Warning Letter",
     "country": "India",
     "fei": "3009565091",
     "location": "Maharashtra",
@@ -1179,7 +718,7 @@
     "status": "Final",
     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/q8-q9-and-q10-questions-and-answers-r5",
     "source": "Regulator primary guidance",
-    "country": "",
+    "country": "United States",
     "fei": "",
     "location": "",
     "notes": "ICH Quality",
@@ -1196,22 +735,9 @@
     "source": "FDA official Warning Letter",
     "country": "India",
     "notes": "FDA MARCS-CMS 724429; reference 320-26-77. Primary FDA source; see linked letter for inspection scope, FEI, site address and cited deficiencies.",
-    "pdf_url": ""
-  },
-  {
-    "type": "Guideline",
-    "regulator": "USFDA",
-    "company": "",
-    "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Current Good Manufacturing Practice (CGMP): Manufacturing, Processing, Packing, and Holding of Drugs; GMP for Finished Pharmac",
-    "date": "2026-05-21",
-    "status": "Published (verify status)",
-    "url": "https://www.federalregister.gov/documents/2026/05/21/2026-10188/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
-    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-05-21/pdf/2026-10188.pdf",
-    "source": "Federal Register API (USFDA)",
-    "country": "United States",
+    "pdf_url": "",
     "fei": "",
-    "location": "",
-    "notes": "Federal Register 91 FR 29968 (Notice). Docket: Docket No. FDA-2026-N-0746. Comments close: 2026-06-22. The Food and Drug Administration (FDA) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995."
+    "location": ""
   },
   {
     "type": "Form 483",
@@ -1261,29 +787,16 @@
   {
     "type": "Guideline",
     "regulator": "USFDA",
-    "company": "",
-    "title": "Establishing Impurity Specifications for Antibiotics; Draft Guidance for Industry; Availability",
-    "date": "2026-04-20",
-    "status": "Draft",
-    "url": "https://www.federalregister.gov/documents/2026/04/20/2026-07629/establishing-impurity-specifications-for-antibiotics-draft-guidance-for-industry-availability",
-    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-04-20/pdf/2026-07629.pdf",
-    "source": "Federal Register API (USFDA)",
-    "country": "United States",
-    "fei": "",
-    "location": "",
-    "notes": "Federal Register 91 FR 21000 (Notice). Docket: Docket No. FDA-2025-D-6130. Comments close: 2026-06-22. The Food and Drug Administration (FDA, Agency, or we) is announcing the availability of a draft guidance for industry entitled \"Establishing Impurity Specifications for Antibiotics.\" The draft guidance provides recommendations regarding the establishment of sp"
-  },
-  {
-    "type": "Guideline",
-    "regulator": "USFDA",
     "title": "Establishing Impurity Specifications for Antibiotics",
     "date": "2026-04-20",
     "status": "Draft Guidance",
     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/establishing-impurity-specifications-antibiotics",
     "source": "FDA official guidance listing",
     "country": "United States",
-    "notes": "Draft CMC guidance relevant to impurity identification, qualification and specification setting for antibiotic drug substances/products. Not for implementation; assess analytical control strategy and specification justification.",
-    "pdf_url": ""
+    "notes": "Draft CMC guidance relevant to impurity identification, qualification and specification setting for antibiotic drug substances/products. Not for implementation; assess analytical control strategy and specification justification. Federal Register PDF: Federal Register 91 FR 21000 (Notice). Docket No.: FDA-2025-D-6130.",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-04-20/pdf/2026-07629.pdf",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Form 483",
@@ -1308,9 +821,11 @@
     "date": "2026-03-30",
     "status": "Issued",
     "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/intas-pharmaceuticals-limited-721151-03302026",
-    "source": "FDA official warning letter",
+    "source": "FDA official Warning Letter",
     "country": "India",
-    "pdf_url": ""
+    "pdf_url": "",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Warning Letter",
@@ -1320,24 +835,11 @@
     "date": "2026-03-11",
     "status": "Issued",
     "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/flowchem-pharma-private-limited-720719-03112026",
-    "source": "FDA official warning letter",
+    "source": "FDA official Warning Letter",
     "country": "India",
-    "pdf_url": ""
-  },
-  {
-    "type": "Guideline",
-    "regulator": "USFDA",
-    "company": "",
-    "title": "Responding to FDA Form 483 Observations at the Conclusion of a Drug CGMP Inspection: Draft Guidance for Industry; Availability",
-    "date": "2026-03-09",
-    "status": "Draft",
-    "url": "https://www.federalregister.gov/documents/2026/03/09/2026-04578/responding-to-fda-form-483-observations-at-the-conclusion-of-a-drug-cgmp-inspection-draft-guidance",
-    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-09/pdf/2026-04578.pdf",
-    "source": "Federal Register API (USFDA)",
-    "country": "United States",
+    "pdf_url": "",
     "fei": "",
-    "location": "",
-    "notes": "Federal Register 91 FR 11325 (Notice). Docket: Docket No. FDA-2025-D-1504. Comments close: 2026-05-08. The Food and Drug Administration (FDA, Agency, or we) is announcing the availability of a draft guidance for industry entitled \"Responding to FDA Form 483 Observations at the Conclusion of a Drug CGMP Inspection.\" This guidance is intended for foreign and dome"
+    "location": ""
   },
   {
     "type": "Guideline",
@@ -1348,11 +850,11 @@
     "status": "Draft",
     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/responding-fda-form-483-observations-conclusion-drug-cgmp-inspection",
     "source": "Regulator primary guidance",
-    "country": "",
+    "country": "United States",
     "fei": "",
     "location": "",
-    "notes": "Draft, not for implementation",
-    "pdf_url": ""
+    "notes": "Draft, not for implementation Federal Register PDF: Federal Register 91 FR 11325 (Notice). Docket No.: FDA-2025-D-1504.",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-09/pdf/2026-04578.pdf"
   },
   {
     "type": "Warning Letter",
@@ -1362,9 +864,11 @@
     "date": "2026-03-03",
     "status": "Issued",
     "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/tentamus-india-private-limited-720463-03032026",
-    "source": "FDA official warning letter",
+    "source": "FDA official Warning Letter",
     "country": "India",
-    "pdf_url": ""
+    "pdf_url": "",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Guideline",
@@ -1379,7 +883,7 @@
     "country": "United States",
     "fei": "",
     "location": "",
-    "notes": "Federal Register 91 FR 10397 (Notice). Docket: Docket No. FDA-2026-N-0809. Comments close: 2026-06-01. The Food and Drug Administration (FDA, the Agency, or we) is announcing the opening of a public docket to solicit information and comments on the Agency's series of guidances for industry on scale-up and postapproval changes (SUPAC) for specific dosage forms. "
+    "notes": "Federal Register 91 FR 10397 (Notice). Docket No.: FDA-2026-N-0809. Comments close: 2026-06-01. The Food and Drug Administration (FDA, the Agency, or we) is announcing the opening of a public docket to solicit information and comments on the Agency's series of guidances for industry on scale-up and postapproval changes (SUPAC) for specific dosage forms. "
   },
   {
     "type": "Guideline",
@@ -1391,67 +895,9 @@
     "source": "CDSCO primary document",
     "country": "India",
     "notes": "CDSCO communication to State/UT Licensing Authorities reiterating adoption of the dossier-based licensing checklist for uniform product licensing and use in ONDLS. Quality/regulatory impact: ensure dossier completeness and consistency between administrative and technical product information.",
-    "pdf_url": "https://www.cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadPublic_NoticesFiles/Guidance%20document%20on%20dossier%20based%20licensing%20of%20Drugs%20for%20uniform%20product%20licensing%20in%20the%20country.pdf"
-  },
-  {
-    "type": "Guideline",
-    "regulator": "USFDA",
-    "company": "",
-    "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Current Good Manufacturing Practice Regulations for Medicated Feeds",
-    "date": "2026-02-25",
-    "status": "Published (verify status)",
-    "url": "https://www.federalregister.gov/documents/2026/02/25/2026-03772/agency-information-collection-activities-proposed-collection-comment-request-current-good",
-    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-02-25/pdf/2026-03772.pdf",
-    "source": "Federal Register API (USFDA)",
-    "country": "United States",
+    "pdf_url": "https://www.cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadPublic_NoticesFiles/Guidance%20document%20on%20dossier%20based%20licensing%20of%20Drugs%20for%20uniform%20product%20licensing%20in%20the%20country.pdf",
     "fei": "",
-    "location": "",
-    "notes": "Federal Register 91 FR 9285 (Notice). Docket: Docket No. FDA-2026-N-0496. Comments close: 2026-04-27. The Food and Drug Administration (FDA or Agency) is announcing an opportunity for public comment on the proposed collection of certain information by the Agency. Under the Paperwork Reduction Act of 1995 (PRA), Federal Agencies are required to publish notice i"
-  },
-  {
-    "type": "Guideline",
-    "regulator": "USFDA",
-    "company": "",
-    "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Biological Products: Reporting of Biological Product Deviations and Human Cells, Tissues, and Cellular and Tissue-Based Product Deviations in Manufacturing.",
-    "date": "2026-02-25",
-    "status": "Published (verify status)",
-    "url": "https://www.federalregister.gov/documents/2026/02/25/2026-03773/agency-information-collection-activities-proposed-collection-comment-request-biological-products",
-    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-02-25/pdf/2026-03773.pdf",
-    "source": "Federal Register API (USFDA)",
-    "country": "United States",
-    "fei": "",
-    "location": "",
-    "notes": "Federal Register 91 FR 9287 (Notice). Docket: Docket No. FDA-2026-N-0027. Comments close: 2026-04-27. The Food and Drug Administration (FDA or Agency) is announcing an opportunity for public comment on the proposed collection of certain information by the Agency. Under the Paperwork Reduction Act of 1995 (the PRA), Federal Agencies are required to publish noti"
-  },
-  {
-    "type": "Guideline",
-    "regulator": "USFDA",
-    "company": "",
-    "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Current Good Manufacturing Practice in Manufacturing, Packaging, Labeling, or Holding Operations for Dietary Supplements",
-    "date": "2026-02-24",
-    "status": "Published (verify status)",
-    "url": "https://www.federalregister.gov/documents/2026/02/24/2026-03589/agency-information-collection-activities-proposed-collection-comment-request-current-good",
-    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-02-24/pdf/2026-03589.pdf",
-    "source": "Federal Register API (USFDA)",
-    "country": "United States",
-    "fei": "",
-    "location": "",
-    "notes": "Federal Register 91 FR 8886 (Notice). Docket: Docket No. FDA-2026-N-0686. Comments close: 2026-04-27. The Food and Drug Administration (FDA or Agency) is announcing an opportunity for public comment on the proposed collection of certain information by the Agency. Under the Paperwork Reduction Act of 1995 (PRA), Federal Agencies are required to publish notice i"
-  },
-  {
-    "type": "Guideline",
-    "regulator": "USFDA",
-    "company": "",
-    "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Current Good Manufacturing Practice (CGMP): Manufacturing, Processing, Packing, and Holding of Drugs; GMP for Finished Pharmaceuticals (Including Active Pharmac",
-    "date": "2026-02-20",
-    "status": "Published (verify status)",
-    "url": "https://www.federalregister.gov/documents/2026/02/20/2026-03326/agency-information-collection-activities-proposed-collection-comment-request-current-good",
-    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-02-20/pdf/2026-03326.pdf",
-    "source": "Federal Register API (USFDA)",
-    "country": "United States",
-    "fei": "",
-    "location": "",
-    "notes": "Federal Register 91 FR 8249 (Notice). Docket: Docket No. FDA-2026-N-0746. Comments close: 2026-04-21. The Food and Drug Administration (FDA or Agency) is announcing an opportunity for public comment on the proposed collection of certain information by the Agency. Under the Paperwork Reduction Act of 1995 (PRA), Federal Agencies are required to publish notice i"
+    "location": ""
   },
   {
     "type": "Guideline",
@@ -1466,7 +912,7 @@
     "country": "United States",
     "fei": "",
     "location": "",
-    "notes": "Federal Register 91 FR 6229 (Notice). Docket: Docket No. FDA-2023-N-5706. The Food and Drug Administration (FDA) is announcing an opportunity for a limited number of drug manufacturing establishments to participate in the third year of the voluntary Quality Management Maturity (QMM) Prototype Assessment Protocol Evaluation Program. "
+    "notes": "Federal Register 91 FR 6229 (Notice). Docket No.: FDA-2023-N-5706. The Food and Drug Administration (FDA) is announcing an opportunity for a limited number of drug manufacturing establishments to participate in the third year of the voluntary Quality Management Maturity (QMM) Prototype Assessment Protocol Evaluation Program. "
   },
   {
     "type": "Warning Letter",
@@ -1479,7 +925,9 @@
     "source": "FDA official Warning Letter",
     "country": "India",
     "notes": "FDA MARCS-CMS 718812; reference 320-26-40. Primary FDA source; see linked letter for inspection scope, FEI, site address and cited deficiencies.",
-    "pdf_url": ""
+    "pdf_url": "",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Guideline",
@@ -1509,22 +957,7 @@
     "country": "United States",
     "fei": "",
     "location": "",
-    "notes": "Federal Register 91 FR 2539 (Notice). Docket: Docket No. FDA-2025-D-2275. Comments close: 2026-03-23. The Food and Drug Administration (FDA, Agency, or we) is announcing the availability of a draft guidance for industry entitled \"M4Q(R2) The Common Technical Document for the Registration of Pharmaceuticals for Human Use: Quality.\" The draft guidance was prepar"
-  },
-  {
-    "type": "Guideline",
-    "regulator": "USFDA",
-    "company": "",
-    "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Current Good Manufacturing Practices for Positron Emission Tomography Drugs",
-    "date": "2025-12-29",
-    "status": "Published (verify status)",
-    "url": "https://www.federalregister.gov/documents/2025/12/29/2025-23859/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
-    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2025-12-29/pdf/2025-23859.pdf",
-    "source": "Federal Register API (USFDA)",
-    "country": "United States",
-    "fei": "",
-    "location": "",
-    "notes": "Federal Register 90 FR 60726 (Notice). Docket: Docket No. FDA-2025-N-3656. Comments close: 2026-01-28. The Food and Drug Administration (FDA) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995."
+    "notes": "Federal Register 91 FR 2539 (Notice). Docket No.: FDA-2025-D-2275. Comments close: 2026-03-23. The Food and Drug Administration (FDA, Agency, or we) is announcing the availability of a draft guidance for industry entitled \"M4Q(R2) The Common Technical Document for the Registration of Pharmaceuticals for Human Use: Quality.\" The draft guidance was prepar"
   },
   {
     "type": "Guideline",
@@ -1535,7 +968,7 @@
     "status": "Draft",
     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/medical-gases-current-good-manufacturing-practice",
     "source": "Regulator primary guidance",
-    "country": "",
+    "country": "United States",
     "fei": "",
     "location": "",
     "notes": "Draft; not for implementation",
@@ -1549,9 +982,11 @@
     "date": "2025-11-13",
     "status": "Issued",
     "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/cdymax-india-pharma-private-limited-715022-11132025",
-    "source": "FDA official warning letter",
+    "source": "FDA official Warning Letter",
     "country": "India",
-    "pdf_url": ""
+    "pdf_url": "",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Form 483",
@@ -1622,8 +1057,10 @@
     "status": "Draft / consultation closed",
     "url": "https://health.ec.europa.eu/consultations/stakeholders-consultation-eudralex-volume-4-good-manufacturing-practice-guidelines-chapter-1_en",
     "source": "European Commission consultation",
-    "country": "",
-    "pdf_url": ""
+    "country": "European Union",
+    "pdf_url": "",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Guideline",
@@ -1648,7 +1085,7 @@
     "date": "2025-08-27",
     "status": "Issued",
     "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/amneal-pharmaceuticals-llc-709894-08272025",
-    "source": "FDA official warning letter",
+    "source": "FDA official Warning Letter",
     "country": "India",
     "fei": "3018907202",
     "location": "Gujarat",
@@ -1678,7 +1115,7 @@
     "date": "2025-07-23",
     "status": "Issued",
     "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/shiva-analyticals-private-limited-707857-07232025",
-    "source": "FDA official warning letter",
+    "source": "FDA official Warning Letter",
     "country": "India",
     "fei": "3006192929",
     "location": "Karnataka",
@@ -1693,7 +1130,7 @@
     "date": "2025-07-11",
     "status": "Issued",
     "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/glenmark-pharmaceuticals-limited-708270-07112025",
-    "source": "FDA official warning letter",
+    "source": "FDA official Warning Letter",
     "country": "India",
     "fei": "3008565058",
     "location": "Madhya Pradesh",
@@ -1709,8 +1146,10 @@
     "status": "Draft / consultation closed",
     "url": "https://health.ec.europa.eu/consultations/stakeholders-consultation-eudralex-volume-4-good-manufacturing-practice-guidelines-chapter-4-annex_en",
     "source": "European Commission consultation",
-    "country": "",
-    "pdf_url": ""
+    "country": "European Union",
+    "pdf_url": "",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Guideline",
@@ -1750,7 +1189,7 @@
     "date": "2025-06-12",
     "status": "Issued",
     "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/kenil-healthcare-private-limited-704786-06122025",
-    "source": "FDA official warning letter",
+    "source": "FDA official Warning Letter",
     "country": "India",
     "fei": "3022380309",
     "location": "Gujarat",
@@ -1765,7 +1204,7 @@
     "date": "2025-06-12",
     "status": "Issued",
     "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/healwell-homeo-private-limited-706206-06122025",
-    "source": "FDA official warning letter",
+    "source": "FDA official Warning Letter",
     "country": "India",
     "fei": "3028192440",
     "location": "Gujarat",
@@ -1810,7 +1249,7 @@
     "date": "2025-03-05",
     "status": "Issued",
     "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/aspen-biopharma-labs-private-limited-698665-03052025",
-    "source": "FDA official warning letter",
+    "source": "FDA official Warning Letter",
     "country": "India",
     "fei": "3012796281",
     "location": "Telangana",
@@ -1858,7 +1297,9 @@
     "source": "FDA official Warning Letter",
     "country": "India",
     "notes": "FDA MARCS-CMS 690897; reference 320-25-28. Primary FDA source; see linked letter for inspection scope, FEI, site address and cited deficiencies.",
-    "pdf_url": ""
+    "pdf_url": "",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Warning Letter",
@@ -1868,7 +1309,7 @@
     "date": "2024-12-16",
     "status": "Issued",
     "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/indoco-remedies-limited-691594-12162024",
-    "source": "FDA official warning letter",
+    "source": "FDA official Warning Letter",
     "country": "India",
     "fei": "3005124189",
     "location": "Goa",
@@ -1883,7 +1324,7 @@
     "date": "2024-11-06",
     "status": "Issued",
     "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/unexo-lifesciences-private-limited-688163-11062024",
-    "source": "FDA official warning letter",
+    "source": "FDA official Warning Letter",
     "country": "India",
     "fei": "3013514280",
     "location": "Delhi",
@@ -1929,7 +1370,7 @@
     "status": "Final",
     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/control-nitrosamine-impurities-human-drugs",
     "source": "Regulator primary guidance",
-    "country": "",
+    "country": "United States",
     "fei": "",
     "location": "",
     "notes": "Revised final guidance",
@@ -1943,7 +1384,7 @@
     "date": "2024-08-29",
     "status": "Issued",
     "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/zydus-lifesciences-limited-685224-08292024",
-    "source": "FDA official warning letter",
+    "source": "FDA official Warning Letter",
     "country": "India",
     "fei": "3013712903",
     "location": "Gujarat",
@@ -1958,7 +1399,7 @@
     "date": "2024-08-15",
     "status": "Issued",
     "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/eugia-pharma-specialities-limited-681905-08152024",
-    "source": "FDA official warning letter",
+    "source": "FDA official Warning Letter",
     "country": "India",
     "fei": "3008461619",
     "location": "Telangana - Unit III",
@@ -1973,7 +1414,7 @@
     "date": "2024-07-11",
     "status": "Issued",
     "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/brassica-pharma-pvt-ltd-679005-07112024",
-    "source": "FDA official warning letter",
+    "source": "FDA official Warning Letter",
     "country": "India",
     "fei": "3014129013",
     "location": "Maharashtra",
@@ -2033,7 +1474,7 @@
     "date": "2024-04-08",
     "status": "Issued",
     "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/natco-pharma-limited-672564-04082024",
-    "source": "FDA official warning letter",
+    "source": "FDA official Warning Letter",
     "country": "India",
     "fei": "3004540906",
     "location": "Telangana",
@@ -2129,6 +1570,21 @@
     "location": "",
     "notes": "Historical record surfaced by third-party tracker. Facility city, FEI, observation count and PDF contents not independently established.",
     "pdf_url": "https://www.fda.gov/media/196665/download"
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "EU GMP Annex 1 - Manufacture of Sterile Medicinal Products",
+    "date": "2022-08-25",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/e05af55b-38e9-42bf-8495-194bbf0b9262_en?filename=20220825_gmp-an1_en_0.pdf",
+    "pdf_url": "https://health.ec.europa.eu/document/download/e05af55b-38e9-42bf-8495-194bbf0b9262_en?filename=20220825_gmp-an1_en_0.pdf",
+    "source": "European Commission EudraLex Volume 4",
+    "country": "European Union",
+    "fei": "",
+    "location": "",
+    "notes": "Listed on EudraLex Volume 4 page; date (2022-08-25) derived from official PDF filename — verify effective date inside PDF."
   },
   {
     "type": "Guideline",
@@ -2239,13 +1695,195 @@
     "type": "Guideline",
     "regulator": "EU GMP",
     "company": "",
+    "title": "EU GMP Annex 17 - Real Time Release Testing and Parametric release",
+    "date": "2018",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/78d31fc9-760f-4fe9-9ccd-95595ef48a71_en?filename=2018_annex17_en.pdf",
+    "pdf_url": "https://health.ec.europa.eu/document/download/78d31fc9-760f-4fe9-9ccd-95595ef48a71_en?filename=2018_annex17_en.pdf",
+    "source": "European Commission EudraLex Volume 4",
+    "country": "European Union",
+    "fei": "",
+    "location": "",
+    "notes": "Listed on EudraLex Volume 4 page; date (2018) derived from official PDF filename — verify effective date inside PDF."
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "EU GMP Annex 16 - Certification by a Qualified Person and Batch Release",
+    "date": "2015-10",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/20c41532-33d5-4635-ae80-8735d3d09fe0_en?filename=v4_an16_201510_en.pdf",
+    "pdf_url": "https://health.ec.europa.eu/document/download/20c41532-33d5-4635-ae80-8735d3d09fe0_en?filename=v4_an16_201510_en.pdf",
+    "source": "European Commission EudraLex Volume 4",
+    "country": "European Union",
+    "fei": "",
+    "location": "",
+    "notes": "Listed on EudraLex Volume 4 page; date (2015-10) derived from official PDF filename — verify effective date inside PDF."
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "EU GMP Annex 15 - Qualification and validation",
+    "date": "2015-10",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/7c6c5b3c-4902-46ea-b7ab-7608682fb68d_en?filename=2015-10_annex15.pdf",
+    "pdf_url": "https://health.ec.europa.eu/document/download/7c6c5b3c-4902-46ea-b7ab-7608682fb68d_en?filename=2015-10_annex15.pdf",
+    "source": "European Commission EudraLex Volume 4",
+    "country": "European Union",
+    "fei": "",
+    "location": "",
+    "notes": "Listed on EudraLex Volume 4 page; date (2015-10) derived from official PDF filename — verify effective date inside PDF."
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "MRA Batch Certificate",
+    "date": "2011-05",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/19052fee-a596-47a1-b564-052128360d82_en?filename=mra_batch-certificate_05-2011.pdf",
+    "pdf_url": "https://health.ec.europa.eu/document/download/19052fee-a596-47a1-b564-052128360d82_en?filename=mra_batch-certificate_05-2011.pdf",
+    "source": "European Commission EudraLex Volume 4",
+    "country": "European Union",
+    "fei": "",
+    "location": "",
+    "notes": "Listed on EudraLex Volume 4 page; date (2011-05) derived from official PDF filename — verify effective date inside PDF."
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "EU GMP Annex 14 - Manufacture of Products derived from Human Blood or Human Plasma",
+    "date": "2011-03-30",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/a28a88b2-d510-40c6-a40d-c1989819e13e_en?filename=annex14_rev30-03_2011_en.pdf",
+    "pdf_url": "https://health.ec.europa.eu/document/download/a28a88b2-d510-40c6-a40d-c1989819e13e_en?filename=annex14_rev30-03_2011_en.pdf",
+    "source": "European Commission EudraLex Volume 4",
+    "country": "European Union",
+    "fei": "",
+    "location": "",
+    "notes": "Listed on EudraLex Volume 4 page; date (2011-03-30) derived from official PDF filename — verify effective date inside PDF."
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "EU GMP Annex 11 - Computerised Systems",
+    "date": "2011-01",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/8d305550-dd22-4dad-8463-2ddb4a1345f1_en?filename=annex11_01-2011_en.pdf",
+    "pdf_url": "https://health.ec.europa.eu/document/download/8d305550-dd22-4dad-8463-2ddb4a1345f1_en?filename=annex11_01-2011_en.pdf",
+    "source": "European Commission EudraLex Volume 4",
+    "country": "European Union",
+    "fei": "",
+    "location": "",
+    "notes": "Listed on EudraLex Volume 4 page; date (2011-01) derived from official PDF filename — verify effective date inside PDF."
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "EU GMP Vol 4 - Introduction",
+    "date": "2011",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/4c7b03e0-4e60-49d0-ba10-cb3108893ddf_en?filename=2011_intro_en.pdf",
+    "pdf_url": "https://health.ec.europa.eu/document/download/4c7b03e0-4e60-49d0-ba10-cb3108893ddf_en?filename=2011_intro_en.pdf",
+    "source": "European Commission EudraLex Volume 4",
+    "country": "European Union",
+    "fei": "",
+    "location": "",
+    "notes": "Listed on EudraLex Volume 4 page; date (2011) derived from official PDF filename — verify effective date inside PDF."
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "EU GMP Annex 6 - Manufacture of Medicinal Gases",
+    "date": "2009-07",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/b9dfcd18-73d2-45f8-a3a7-e4558fdc2d58_en?filename=2009_07_annex6.pdf",
+    "pdf_url": "https://health.ec.europa.eu/document/download/b9dfcd18-73d2-45f8-a3a7-e4558fdc2d58_en?filename=2009_07_annex6.pdf",
+    "source": "European Commission EudraLex Volume 4",
+    "country": "European Union",
+    "fei": "",
+    "location": "",
+    "notes": "Listed on EudraLex Volume 4 page; date (2009-07) derived from official PDF filename — verify effective date inside PDF."
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "EU GMP Annex 7 - Manufacture of Herbal Medicinal Products",
+    "date": "2008-09",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/fd318dd6-2404-4e67-82b0-2324825e4d90_en?filename=vol4_an7_2008_09_en.pdf",
+    "pdf_url": "https://health.ec.europa.eu/document/download/fd318dd6-2404-4e67-82b0-2324825e4d90_en?filename=vol4_an7_2008_09_en.pdf",
+    "source": "European Commission EudraLex Volume 4",
+    "country": "European Union",
+    "fei": "",
+    "location": "",
+    "notes": "Listed on EudraLex Volume 4 page; date (2008-09) derived from official PDF filename — verify effective date inside PDF."
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "EU GMP Annex 3 - Manufacture of Radiopharmaceuticals",
+    "date": "2008-09",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/bf281e1f-4897-469a-ba60-18d867b14a94_en?filename=2008_09_annex3_en.pdf",
+    "pdf_url": "https://health.ec.europa.eu/document/download/bf281e1f-4897-469a-ba60-18d867b14a94_en?filename=2008_09_annex3_en.pdf",
+    "source": "European Commission EudraLex Volume 4",
+    "country": "European Union",
+    "fei": "",
+    "location": "",
+    "notes": "Listed on EudraLex Volume 4 page; date (2008-09) derived from official PDF filename — verify effective date inside PDF."
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "EU GMP Annex 19 - Reference and Retention Samples",
+    "date": "2005-12-14",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/b9b0cf46-07a6-4243-b801-446ccfcd2d72_en?filename=2005_12_14_annex19_en.pdf",
+    "pdf_url": "https://health.ec.europa.eu/document/download/b9b0cf46-07a6-4243-b801-446ccfcd2d72_en?filename=2005_12_14_annex19_en.pdf",
+    "source": "European Commission EudraLex Volume 4",
+    "country": "European Union",
+    "fei": "",
+    "location": "",
+    "notes": "Listed on EudraLex Volume 4 page; date (2005-12-14) derived from official PDF filename — verify effective date inside PDF."
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "EU GMP Vol 4 - Glossary",
+    "date": "2004-08",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/e99884fd-2b52-470b-9453-10346ddb6cbd_en?filename=glos4en200408_en.pdf",
+    "pdf_url": "https://health.ec.europa.eu/document/download/e99884fd-2b52-470b-9453-10346ddb6cbd_en?filename=glos4en200408_en.pdf",
+    "source": "European Commission EudraLex Volume 4",
+    "country": "European Union",
+    "fei": "",
+    "location": "",
+    "notes": "Listed on EudraLex Volume 4 page; date (2004-08) derived from official PDF filename — verify effective date inside PDF."
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
     "title": "ToC for Commission Implementing Regulation (EU) 2025/2154 laying down good manufacturing practice for active substances used as starting materials in veterinary medicinal products",
     "date": "",
     "status": "Listed in Volume 4 (verify effective date)",
     "url": "https://health.ec.europa.eu/document/download/2b77b613-456b-43e7-a63c-123720cf75a5_en?filename=mp_gmp_active-substances_vetmedproducts_correspondence_en.pdf",
     "source": "European Commission Volume 4",
-    "country": "",
-    "pdf_url": "https://health.ec.europa.eu/document/download/2b77b613-456b-43e7-a63c-123720cf75a5_en?filename=mp_gmp_active-substances_vetmedproducts_correspondence_en.pdf"
+    "country": "European Union",
+    "pdf_url": "https://health.ec.europa.eu/document/download/2b77b613-456b-43e7-a63c-123720cf75a5_en?filename=mp_gmp_active-substances_vetmedproducts_correspondence_en.pdf",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Guideline",
@@ -2256,8 +1894,10 @@
     "status": "Listed in Volume 4 (verify effective date)",
     "url": "https://health.ec.europa.eu/document/download/ab1d8ff2-fdc9-49ab-a3aa-73f80471f92b_en?filename=2013_01_28_template.pdf",
     "source": "European Commission Volume 4",
-    "country": "",
-    "pdf_url": "https://health.ec.europa.eu/document/download/ab1d8ff2-fdc9-49ab-a3aa-73f80471f92b_en?filename=2013_01_28_template.pdf"
+    "country": "European Union",
+    "pdf_url": "https://health.ec.europa.eu/document/download/ab1d8ff2-fdc9-49ab-a3aa-73f80471f92b_en?filename=2013_01_28_template.pdf",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Guideline",
@@ -2268,8 +1908,25 @@
     "status": "Listed in Volume 4 (verify effective date)",
     "url": "https://health.ec.europa.eu/document/download/95af86f8-c82d-4ad0-85cb-27c7f56531b4_en?filename=2011_site_master_file_en.pdf",
     "source": "European Commission Volume 4",
-    "country": "",
-    "pdf_url": "https://health.ec.europa.eu/document/download/95af86f8-c82d-4ad0-85cb-27c7f56531b4_en?filename=2011_site_master_file_en.pdf"
+    "country": "European Union",
+    "pdf_url": "https://health.ec.europa.eu/document/download/95af86f8-c82d-4ad0-85cb-27c7f56531b4_en?filename=2011_site_master_file_en.pdf",
+    "fei": "",
+    "location": ""
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "Reflection paper on Good Manufacturing Practice and Marketing Authorisation Holders",
+    "date": "",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/c3bac13b-689e-4d01-8321-dbf088bb692a_en?filename=gmp_mah_rp_en.pdf",
+    "pdf_url": "https://health.ec.europa.eu/document/download/c3bac13b-689e-4d01-8321-dbf088bb692a_en?filename=gmp_mah_rp_en.pdf",
+    "source": "European Commission EudraLex Volume 4",
+    "country": "European Union",
+    "fei": "",
+    "location": "",
+    "notes": "Listed on EudraLex Volume 4 page; no publication date embedded in filename — verify effective date inside PDF."
   },
   {
     "type": "Guideline",
@@ -2280,8 +1937,10 @@
     "status": "Listed in Volume 4 (verify effective date)",
     "url": "https://health.ec.europa.eu/document/download/d77ad692-97ae-4a5f-acfa-e853193ef6aa_en?filename=mp_ich_q9guideline-ra_en.pdf",
     "source": "European Commission Volume 4",
-    "country": "",
-    "pdf_url": "https://health.ec.europa.eu/document/download/d77ad692-97ae-4a5f-acfa-e853193ef6aa_en?filename=mp_ich_q9guideline-ra_en.pdf"
+    "country": "European Union",
+    "pdf_url": "https://health.ec.europa.eu/document/download/d77ad692-97ae-4a5f-acfa-e853193ef6aa_en?filename=mp_ich_q9guideline-ra_en.pdf",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Guideline",
@@ -2292,8 +1951,10 @@
     "status": "Listed in Volume 4 (verify effective date)",
     "url": "https://health.ec.europa.eu/document/download/380fdf24-8a1e-4f65-809b-e08d990d5f9e_en?filename=2018_annex2_en.pdf",
     "source": "European Commission Volume 4",
-    "country": "",
-    "pdf_url": "https://health.ec.europa.eu/document/download/380fdf24-8a1e-4f65-809b-e08d990d5f9e_en?filename=2018_annex2_en.pdf"
+    "country": "European Union",
+    "pdf_url": "https://health.ec.europa.eu/document/download/380fdf24-8a1e-4f65-809b-e08d990d5f9e_en?filename=2018_annex2_en.pdf",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Guideline",
@@ -2304,8 +1965,10 @@
     "status": "Listed in Volume 4 (verify effective date)",
     "url": "https://health.ec.europa.eu/document/download/ad33d9dd-03f0-4bef-af53-21308ce2187d_en?filename=2017_11_22_guidelines_gmp_for_atmps.pdf",
     "source": "European Commission Volume 4",
-    "country": "",
-    "pdf_url": "https://health.ec.europa.eu/document/download/ad33d9dd-03f0-4bef-af53-21308ce2187d_en?filename=2017_11_22_guidelines_gmp_for_atmps.pdf"
+    "country": "European Union",
+    "pdf_url": "https://health.ec.europa.eu/document/download/ad33d9dd-03f0-4bef-af53-21308ce2187d_en?filename=2017_11_22_guidelines_gmp_for_atmps.pdf",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Guideline",
@@ -2316,8 +1979,70 @@
     "status": "Listed in Volume 4 (verify effective date)",
     "url": "https://health.ec.europa.eu/document/download/6e8ae778-73d0-4a1e-a374-a06e791152a7_en?filename=guideline_handling-shipping_investigational-mp_en.pdf",
     "source": "European Commission Volume 4",
-    "country": "",
-    "pdf_url": "https://health.ec.europa.eu/document/download/6e8ae778-73d0-4a1e-a374-a06e791152a7_en?filename=guideline_handling-shipping_investigational-mp_en.pdf"
+    "country": "European Union",
+    "pdf_url": "https://health.ec.europa.eu/document/download/6e8ae778-73d0-4a1e-a374-a06e791152a7_en?filename=guideline_handling-shipping_investigational-mp_en.pdf",
+    "fei": "",
+    "location": ""
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "EU GMP Annex 9 - Manufacture of Liquids, Creams and Ointments",
+    "date": "",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/3db7d485-61e2-4f61-a16a-82a6dbf0e914_en?filename=anx09_en.pdf",
+    "pdf_url": "https://health.ec.europa.eu/document/download/3db7d485-61e2-4f61-a16a-82a6dbf0e914_en?filename=anx09_en.pdf",
+    "source": "European Commission EudraLex Volume 4",
+    "country": "European Union",
+    "fei": "",
+    "location": "",
+    "notes": "Listed on EudraLex Volume 4 page; no publication date embedded in filename — verify effective date inside PDF."
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "EU GMP Annex 8 - Sampling of Starting and Packaging Materials",
+    "date": "",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/22d03c04-8512-4336-89dd-556771fca388_en?filename=anx08_en.pdf",
+    "pdf_url": "https://health.ec.europa.eu/document/download/22d03c04-8512-4336-89dd-556771fca388_en?filename=anx08_en.pdf",
+    "source": "European Commission EudraLex Volume 4",
+    "country": "European Union",
+    "fei": "",
+    "location": "",
+    "notes": "Listed on EudraLex Volume 4 page; no publication date embedded in filename — verify effective date inside PDF."
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "EU GMP Annex 12 - Use of Ionising Radiation in the Manufacture of Medicinal Products",
+    "date": "",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/363e435b-23cf-4cb3-9c74-322addb81340_en?filename=anx12_en.pdf",
+    "pdf_url": "https://health.ec.europa.eu/document/download/363e435b-23cf-4cb3-9c74-322addb81340_en?filename=anx12_en.pdf",
+    "source": "European Commission EudraLex Volume 4",
+    "country": "European Union",
+    "fei": "",
+    "location": "",
+    "notes": "Listed on EudraLex Volume 4 page; no publication date embedded in filename — verify effective date inside PDF."
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EU GMP",
+    "company": "",
+    "title": "EU GMP Annex 10 - Manufacture of Pressurised Metered Dose Aerosol Preparations for Inhalation",
+    "date": "",
+    "status": "Listed in Volume 4 (verify effective date)",
+    "url": "https://health.ec.europa.eu/document/download/2a19f8d5-cc25-44ea-9296-d38e3a6c278c_en?filename=anx10_en.pdf",
+    "pdf_url": "https://health.ec.europa.eu/document/download/2a19f8d5-cc25-44ea-9296-d38e3a6c278c_en?filename=anx10_en.pdf",
+    "source": "European Commission EudraLex Volume 4",
+    "country": "European Union",
+    "fei": "",
+    "location": "",
+    "notes": "Listed on EudraLex Volume 4 page; no publication date embedded in filename — verify effective date inside PDF."
   },
   {
     "type": "Guideline",
@@ -2328,8 +2053,10 @@
     "status": "Listed in Volume 4 (verify effective date)",
     "url": "https://health.ec.europa.eu/document/download/a0b206a0-5788-406b-9e20-e0525b16e712_en?filename=guideline_adopted_1_en_act_part1_v3.pdf",
     "source": "European Commission Volume 4",
-    "country": "",
-    "pdf_url": "https://health.ec.europa.eu/document/download/a0b206a0-5788-406b-9e20-e0525b16e712_en?filename=guideline_adopted_1_en_act_part1_v3.pdf"
+    "country": "European Union",
+    "pdf_url": "https://health.ec.europa.eu/document/download/a0b206a0-5788-406b-9e20-e0525b16e712_en?filename=guideline_adopted_1_en_act_part1_v3.pdf",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Guideline",
@@ -2340,8 +2067,10 @@
     "status": "Listed in Volume 4 (verify effective date)",
     "url": "https://health.ec.europa.eu/document/download/07195808-d02e-4d7a-b8f4-f84a83278b62_en?filename=cap9_en.pdf",
     "source": "European Commission Volume 4",
-    "country": "",
-    "pdf_url": "https://health.ec.europa.eu/document/download/07195808-d02e-4d7a-b8f4-f84a83278b62_en?filename=cap9_en.pdf"
+    "country": "European Union",
+    "pdf_url": "https://health.ec.europa.eu/document/download/07195808-d02e-4d7a-b8f4-f84a83278b62_en?filename=cap9_en.pdf",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Guideline",
@@ -2352,8 +2081,10 @@
     "status": "Listed in Volume 4 (verify effective date)",
     "url": "https://health.ec.europa.eu/document/download/b1eb2292-cb0d-4e3f-aea9-e3fe79faf6e3_en?filename=2014-08_gmp_chap8.pdf",
     "source": "European Commission Volume 4",
-    "country": "",
-    "pdf_url": "https://health.ec.europa.eu/document/download/b1eb2292-cb0d-4e3f-aea9-e3fe79faf6e3_en?filename=2014-08_gmp_chap8.pdf"
+    "country": "European Union",
+    "pdf_url": "https://health.ec.europa.eu/document/download/b1eb2292-cb0d-4e3f-aea9-e3fe79faf6e3_en?filename=2014-08_gmp_chap8.pdf",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Guideline",
@@ -2364,8 +2095,10 @@
     "status": "Listed in Volume 4 (verify effective date)",
     "url": "https://health.ec.europa.eu/document/download/58b5106a-cf6f-4352-9dca-1caf5d27d97e_en?filename=vol4-chap7_2012-06_en.pdf",
     "source": "European Commission Volume 4",
-    "country": "",
-    "pdf_url": "https://health.ec.europa.eu/document/download/58b5106a-cf6f-4352-9dca-1caf5d27d97e_en?filename=vol4-chap7_2012-06_en.pdf"
+    "country": "European Union",
+    "pdf_url": "https://health.ec.europa.eu/document/download/58b5106a-cf6f-4352-9dca-1caf5d27d97e_en?filename=vol4-chap7_2012-06_en.pdf",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Guideline",
@@ -2376,8 +2109,10 @@
     "status": "Listed in Volume 4 (verify effective date)",
     "url": "https://health.ec.europa.eu/document/download/c74c8720-27bf-4252-808f-d65a206a90bb_en?filename=2014-11_vol4_chapter_6.pdf",
     "source": "European Commission Volume 4",
-    "country": "",
-    "pdf_url": "https://health.ec.europa.eu/document/download/c74c8720-27bf-4252-808f-d65a206a90bb_en?filename=2014-11_vol4_chapter_6.pdf"
+    "country": "European Union",
+    "pdf_url": "https://health.ec.europa.eu/document/download/c74c8720-27bf-4252-808f-d65a206a90bb_en?filename=2014-11_vol4_chapter_6.pdf",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Guideline",
@@ -2388,8 +2123,10 @@
     "status": "Listed in Volume 4 (verify effective date)",
     "url": "https://health.ec.europa.eu/document/download/4a1fdb4f-6f6f-49c4-b264-8056e5bbe078_en?filename=chapter_5.pdf",
     "source": "European Commission Volume 4",
-    "country": "",
-    "pdf_url": "https://health.ec.europa.eu/document/download/4a1fdb4f-6f6f-49c4-b264-8056e5bbe078_en?filename=chapter_5.pdf"
+    "country": "European Union",
+    "pdf_url": "https://health.ec.europa.eu/document/download/4a1fdb4f-6f6f-49c4-b264-8056e5bbe078_en?filename=chapter_5.pdf",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Guideline",
@@ -2400,8 +2137,10 @@
     "status": "Listed in Volume 4 (verify effective date)",
     "url": "https://health.ec.europa.eu/document/download/104b3eb8-81a7-4858-9419-cb06562adb66_en?filename=chapter4_01-2011_en.pdf",
     "source": "European Commission Volume 4",
-    "country": "",
-    "pdf_url": "https://health.ec.europa.eu/document/download/104b3eb8-81a7-4858-9419-cb06562adb66_en?filename=chapter4_01-2011_en.pdf"
+    "country": "European Union",
+    "pdf_url": "https://health.ec.europa.eu/document/download/104b3eb8-81a7-4858-9419-cb06562adb66_en?filename=chapter4_01-2011_en.pdf",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Guideline",
@@ -2412,8 +2151,10 @@
     "status": "Listed in Volume 4 (verify effective date)",
     "url": "https://health.ec.europa.eu/document/download/18d76565-137b-41d2-a602-794527f708c1_en?filename=chapter_3.pdf",
     "source": "European Commission Volume 4",
-    "country": "",
-    "pdf_url": "https://health.ec.europa.eu/document/download/18d76565-137b-41d2-a602-794527f708c1_en?filename=chapter_3.pdf"
+    "country": "European Union",
+    "pdf_url": "https://health.ec.europa.eu/document/download/18d76565-137b-41d2-a602-794527f708c1_en?filename=chapter_3.pdf",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Guideline",
@@ -2424,8 +2165,10 @@
     "status": "Listed in Volume 4 (verify effective date)",
     "url": "https://health.ec.europa.eu/document/download/11f4f8e6-a6e9-4897-afe3-f21e1dc56cb8_en?filename=2014-03_chapter_2.pdf",
     "source": "European Commission Volume 4",
-    "country": "",
-    "pdf_url": "https://health.ec.europa.eu/document/download/11f4f8e6-a6e9-4897-afe3-f21e1dc56cb8_en?filename=2014-03_chapter_2.pdf"
+    "country": "European Union",
+    "pdf_url": "https://health.ec.europa.eu/document/download/11f4f8e6-a6e9-4897-afe3-f21e1dc56cb8_en?filename=2014-03_chapter_2.pdf",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Guideline",
@@ -2436,8 +2179,10 @@
     "status": "Listed in Volume 4 (verify effective date)",
     "url": "https://health.ec.europa.eu/document/download/e458c423-f564-4171-b344-030a461c567f_en?filename=vol4-chap1_2013-01_en.pdf",
     "source": "European Commission Volume 4",
-    "country": "",
-    "pdf_url": "https://health.ec.europa.eu/document/download/e458c423-f564-4171-b344-030a461c567f_en?filename=vol4-chap1_2013-01_en.pdf"
+    "country": "European Union",
+    "pdf_url": "https://health.ec.europa.eu/document/download/e458c423-f564-4171-b344-030a461c567f_en?filename=vol4-chap1_2013-01_en.pdf",
+    "fei": "",
+    "location": ""
   },
   {
     "type": "Guideline",
@@ -2448,7 +2193,9 @@
     "status": "Listed in Volume 4 (verify effective date)",
     "url": "https://health.ec.europa.eu/document/download/bd537ccf-9271-4230-bca1-2d8cb655fd83_en?filename=2014-08_gmp_part1.pdf",
     "source": "European Commission Volume 4",
-    "country": "",
-    "pdf_url": "https://health.ec.europa.eu/document/download/bd537ccf-9271-4230-bca1-2d8cb655fd83_en?filename=2014-08_gmp_part1.pdf"
+    "country": "European Union",
+    "pdf_url": "https://health.ec.europa.eu/document/download/bd537ccf-9271-4230-bca1-2d8cb655fd83_en?filename=2014-08_gmp_part1.pdf",
+    "fei": "",
+    "location": ""
   }
 ]

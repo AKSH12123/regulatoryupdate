@@ -13,7 +13,7 @@ Automated tracker for:
 Non-quality items (clinical/GCP, pharmacovigilance-only, bioequivalence-only, advertising, user fees, food, tobacco, medical-device-only notices, meetings/webinars, drug approvals, shortages, recalls, and funding announcements) are excluded automatically.
 
 ## How auto-update works
-[`.github/workflows/update.yml`](.github/workflows/update.yml) runs **every hour** (at `:17` UTC) and supports manual **Run workflow** triggers:
+[`.github/workflows/update.yml`](.github/workflows/update.yml) is scheduled **every hour** (at `:17` UTC) — note that GitHub Actions cron queues on public repos can throttle/delay scheduled runs by several hours — and supports manual **Run workflow** triggers:
 1. Runs `python refresh.py` to check all configured official feeds/APIs and resolve direct PDF links (`pdf_url`) whenever published.
 2. Persists newly discovered records into `data/records.json` and per-source health diagnostics into `data/refresh_status.json`.
 3. Rebuilds the self-contained dashboard `index.html` via `python build.py`.
@@ -39,7 +39,8 @@ To enable official, unblocked USFDA Warning Letter monitoring for Indian pharma 
 ## Source limitations & compliance notes
 - **No guaranteed complete 483 feed**: FDA publishes only a subset of issued Form 483s in the OII FOIA Electronic Reading Room.
 - **USFDA Guidance PDFs**: The Federal Register Open Data API supplies official GovInfo PDF links directly without anti-bot blocks.
-- **CDSCO reachability**: `cdsco.gov.in` frequently times out from non-Indian GitHub Actions runner IPs; India MoHFW/PIB RSS is polled alongside it, and any CDSCO timeouts are recorded cleanly without failing the rest of the run.
-- **TGA holiday window**: TGA occasionally disconnects systems during year-end closures; temporary errors are isolated per source.
+- **India PIB RSS & CDSCO reachability**: `pib.gov.in` currently returns HTTP 403 to GitHub Actions runners (reported honestly as `blocked`), and `cdsco.gov.in` frequently times out from non-Indian runner IPs; any blocks or timeouts are isolated per source without overwriting existing records.
+- **TGA holiday window**: TGA occasionally disconnects systems during year-end closures; temporary errors are retried politely and isolated per source.
+- **GitHub Actions cron latency**: GitHub's shared scheduler may run hourly `cron: '17 * * * *'` triggers every 6–9 hours during high load. Use **Actions → Run workflow** for an immediate refresh.
 - **PDF availability**: `pdf_url` is populated only when a verified official HTTPS PDF link is found. Warning Letters are typically published as official FDA HTML pages (labeled **Official letter ↗** when no standalone PDF exists).
 - Not a validated GxP application. Always verify source PDFs directly with the issuing regulator before regulatory reliance.

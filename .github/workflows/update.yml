@@ -19,11 +19,11 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: main
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.12'
 
@@ -31,8 +31,6 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Run multi-regulator quality & enforcement monitor
-        id: check
-        continue-on-error: true
         env:
           FDA_DDAPI_USER: ${{ secrets.FDA_DDAPI_USER }}
           FDA_DDAPI_KEY: ${{ secrets.FDA_DDAPI_KEY }}
@@ -45,31 +43,53 @@ jobs:
         if: always()
         run: |
           python3 - <<'PY'
-          import json, os, pathlib
+          import json, os, pathlib, re
+          from urllib.parse import urlparse
+
+          def md_escape(value) -> str:
+              s = str(value if value is not None else '')
+              s = re.sub(r'[\r\n]+', ' ', s)
+              return re.sub(r'([\\`*_{}\[\]()#+\-.!|<>])', r'\\\1', s)
+
+          def safe_md_url(url) -> str:
+              s = str(url or '').strip()
+              try:
+                  p = urlparse(s)
+              except ValueError:
+                  return ''
+              if p.scheme != 'https' or not p.hostname:
+                  return ''
+              return s.replace('(', '%28').replace(')', '%29').replace(' ', '%20')
+
           status_path = pathlib.Path('data/refresh_status.json')
           summary_path = os.environ.get('GITHUB_STEP_SUMMARY')
           if status_path.exists() and summary_path:
               s = json.loads(status_path.read_text(encoding='utf-8'))
               lines = [
                   '## Regulatory Refresh Summary',
-                  f'- **Overall status:** `{s.get("status")}`',
-                  f'- **Total records:** {s.get("total_records", "n/a")}',
-                  f'- **New records added:** {s.get("new_records", 0)}',
+                  f'- **Overall status:** `{md_escape(s.get("status"))}`',
+                  f'- **Total records:** {int(s.get("total_records") or 0)}',
+                  f'- **New records added:** {int(s.get("new_records") or 0)}',
                   '',
                   '| Source | Status | Scanned | Qualified | New |',
                   '| --- | --- | ---: | ---: | ---: |',
               ]
               for src in (s.get('sources') or {}).values():
                   lines.append(
-                      f'| {src.get("name")} | `{src.get("status")}` | '
-                      f'{src.get("items_in_feed", 0)} | {src.get("qualified_items", 0)} | '
-                      f'{src.get("new_records", 0)} |'
+                      f'| {md_escape(src.get("name"))} | `{md_escape(src.get("status"))}` | '
+                      f'{int(src.get("items_in_feed") or 0)} | {int(src.get("qualified_items") or 0)} | '
+                      f'{int(src.get("new_records") or 0)} |'
                   )
               if s.get('added'):
                   lines.extend(['', '### Newly added records'])
                   for item in s['added']:
-                      link = item.get('pdf_url') or item.get('url')
-                      lines.append(f'- [{item["type"]}] **{item["regulator"]}** ({item["date"]}): [{item["title"]}]({link})')
+                      link = safe_md_url(item.get('pdf_url') or item.get('url'))
+                      label = md_escape(item.get('title'))
+                      meta = f'[{md_escape(item.get("type"))}] **{md_escape(item.get("regulator"))}** ({md_escape(item.get("date"))})'
+                      if link:
+                          lines.append(f'- {meta}: [{label}]({link})')
+                      else:
+                          lines.append(f'- {meta}: {label}')
               with open(summary_path, 'a', encoding='utf-8') as f:
                   f.write('\n'.join(lines) + '\n')
           PY
@@ -81,7 +101,16 @@ jobs:
           git add data/records.json data/refresh_status.json index.html
           if ! git diff --cached --quiet; then
             git commit -m "chore: auto-update regulatory quality records and dashboard"
-            git pull --rebase origin main
+            if ! git pull --rebase --autostash origin main; then
+              git rebase --abort || true
+              echo "ERROR: Rebase onto origin/main failed; refusing to force-push." >&2
+              exit 1
+            fi
+            python build.py
+            git add index.html
+            if ! git diff --cached --quiet; then
+              git commit --amend --no-edit
+            fi
             git push origin main
           else
             echo "No changes to commit."
@@ -94,11 +123,13 @@ jobs:
           cp data/records.json public/data/records.json
           cp data/refresh_status.json public/data/refresh_status.json
           test -s public/index.html
+          test -s public/data/records.json
+          test -s public/data/refresh_status.json
 
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: public
 
-      - uses: actions/deploy-pages@v4
+      - uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
