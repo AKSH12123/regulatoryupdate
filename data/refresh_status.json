@@ -1,12 +1,12 @@
 {
-  "checked_utc": "2026-12-29T03:48:32.145944+00:00",
+  "checked_utc": "2026-12-29T12:36:01.860302+00:00",
   "status": "partial",
   "scope": "India Form 483, India Warning Letters, Quality-only Guidelines (India, USFDA, TGA, Health Canada, EU GMP)",
   "ok_sources": 7,
   "partial_sources": 0,
   "blocked_sources": 1,
   "failed_sources": 2,
-  "total_records": 158,
+  "total_records": 167,
   "new_records": 0,
   "added": [],
   "sources": {
@@ -238,12 +238,12 @@
         "gazette": {
           "ok": false,
           "status": "error",
-          "error": "HTTPSConnectionPool(host='cdsco.gov.in', port=443): Max retries exceeded with url: /opencms/opencms/en/Notifications/Gazette-Notifications/ (Caused by NewConnectionError(\"HTTPSConn"
+          "error": "HTTPSConnectionPool(host='cdsco.gov.in', port=443): Max retries exceeded with url: /opencms/opencms/en/Notifications/Gazette-Notifications/ (Caused by ConnectTimeoutError(<HTTPSCon"
         },
         "public-notices": {
           "ok": false,
           "status": "error",
-          "error": "HTTPSConnectionPool(host='cdsco.gov.in', port=443): Max retries exceeded with url: /opencms/opencms/en/Notifications/Public-Notices/ (Caused by NewConnectionError(\"HTTPSConnection("
+          "error": "HTTPSConnectionPool(host='cdsco.gov.in', port=443): Max retries exceeded with url: /opencms/opencms/en/Notifications/Public-Notices/ (Caused by ConnectTimeoutError(<HTTPSConnection"
         },
         "circulars": {
           "ok": false,
