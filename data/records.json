@@ -637,6 +637,21 @@
   {
     "type": "Form 483",
     "regulator": "USFDA",
+    "company": "Glenmark Pharmaceuticals Limited",
+    "title": "Glenmark Pharmaceuticals Limited, Goa | FDA Form 483",
+    "date": "2026-06-30",
+    "status": "Published PDF",
+    "url": "https://www.fda.gov/media/196312/download",
+    "source": "FDA primary Form 483 PDF",
+    "country": "India",
+    "fei": "3004672766",
+    "location": "Colvale, Bardez, Goa",
+    "notes": "FDA inspection conducted 22–30 June 2026; Form 483 issued 30 June 2026; six observations (11-page PDF). Key themes: (1) inadequate cleaning controls, insufficient documented cleaning times, and deficient disinfectant efficacy/contact-time validation; (2) inadequate controls over production equipment computerized systems, audit trails, parameter changes, non-critical alarms and parameter-deviation trending; (3) inadequate individual-container testing/identity testing for high-risk components; (4) inadequate differential-pressure monitoring/alarms and cross-contamination risk assessment between manufacturing units; (5) APQRs omitted market complaints; (6) Empower HPLC privileges allowed previewing numerical results while processing methods were changed without chromatograms being saved, with inadequate data-integrity risk assessment. Company disclosure stated no data-integrity observation; however, FDA Observation 6 specifically describes a data-integrity risk associated with Empower user privileges. FDA Form 483 observations are inspectional observations, not a final Agency determination. Company later disclosed receipt of an EIR with VAI classification on 23 September 2026.",
+    "pdf_url": "https://www.fda.gov/media/196312/download"
+  },
+  {
+    "type": "Form 483",
+    "regulator": "USFDA",
     "company": "Auroactive Pharma Private Limited",
     "title": "Auroactive Pharma Private Limited - Srikakulam | FDA Form 483",
     "date": "2026-06-26",
@@ -2465,20 +2480,5 @@
     "pdf_url": "https://health.ec.europa.eu/document/download/bd537ccf-9271-4230-bca1-2d8cb655fd83_en?filename=2014-08_gmp_part1.pdf",
     "fei": "",
     "location": ""
-  },
-  {
-    "type": "Form 483",
-    "regulator": "USFDA",
-    "company": "Glenmark Pharmaceuticals Limited",
-    "title": "Glenmark Pharmaceuticals Limited, Goa | FDA Form 483",
-    "date": "2026-06-30",
-    "status": "Published PDF",
-    "url": "https://www.fda.gov/media/196312/download",
-    "source": "FDA primary Form 483 PDF",
-    "country": "India",
-    "fei": "3004672766",
-    "location": "Colvale, Bardez, Goa",
-    "notes": "FDA inspection conducted 22–30 June 2026; Form 483 issued 30 June 2026; six observations (11-page PDF). Key themes: (1) inadequate cleaning controls, insufficient documented cleaning times, and deficient disinfectant efficacy/contact-time validation; (2) inadequate controls over production equipment computerized systems, audit trails, parameter changes, non-critical alarms and parameter-deviation trending; (3) inadequate individual-container testing/identity testing for high-risk components; (4) inadequate differential-pressure monitoring/alarms and cross-contamination risk assessment between manufacturing units; (5) APQRs omitted market complaints; (6) Empower HPLC privileges allowed previewing numerical results while processing methods were changed without chromatograms being saved, with inadequate data-integrity risk assessment. Company disclosure stated no data-integrity observation; however, FDA Observation 6 specifically describes a data-integrity risk associated with Empower user privileges. FDA Form 483 observations are inspectional observations, not a final Agency determination. Company later disclosed receipt of an EIR with VAI classification on 23 September 2026.",
-    "pdf_url": "https://www.fda.gov/media/196312/download"
   }
 ]
