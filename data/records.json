@@ -2423,5 +2423,47 @@
     "fei": "3007373532",
     "location": "Unit VII, Green Industrial Park, Polepally, Jadcherla Mandal, Mahabubnagar, Telangana, India",
     "notes": "Inspection 28 Jan-10 Feb 2026; Form 483 issued 10 Feb 2026; 9 numbered observations in a 27-page FDA PDF. Topics include inadequate cleaning of non-dedicated equipment/HEPA/ducts and cross-contamination controls, stability/impurity and complaint investigations, incomplete batch records and document issuance controls, weak quality-unit oversight, questionable microbiology sampling/records, overdue GMP training, incomplete laboratory raw-data records/backdating, unreviewed electronic dissolution data, and failure to follow laboratory procedures. Quality-system impact: cleaning validation and HBEL/cross-contamination risk, data integrity/ALCOA+, electronic data review, microbiology controls, complaint/OOS/stability governance and QA oversight."
+  },
+  {
+    "type": "Warning Letter",
+    "regulator": "USFDA",
+    "company": "Intas Pharmaceuticals Limited - Matoda, Sanand",
+    "title": "Intas Pharmaceuticals Limited - 652067 | Warning Letter 320-23-20",
+    "date": "2023-07-28",
+    "status": "Issued",
+    "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/intas-pharmaceuticals-limited-652067-07282023",
+    "source": "FDA official Warning Letter",
+    "country": "India",
+    "fei": "3004011473",
+    "location": "Pharmez, Matoda, Sanand, Gujarat",
+    "notes": "FDA letter cites quality-unit oversight, data integrity, OOS/laboratory investigations, environmental monitoring data, chromatographic sequence/integration controls, method validation and process validation. FDA stated Import Alert 66-40 was applied on 1 June 2023. Facility-specific letter; do not generalise findings to other Intas sites."
+  },
+  {
+    "type": "Warning Letter",
+    "regulator": "USFDA",
+    "company": "Intas Pharmaceuticals Limited - Matoda, Sanand",
+    "title": "Intas Pharmaceuticals Limited - 662868 | Warning Letter 320-24-12",
+    "date": "2023-11-21",
+    "status": "Issued",
+    "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/intas-pharmaceuticals-limited-662868-11212023",
+    "source": "FDA official Warning Letter",
+    "country": "India",
+    "fei": "3003157498",
+    "location": "Plot No. 457-458 & 191/218P, Matoda-Sanand, Ahmedabad, Gujarat",
+    "notes": "FDA cites quality-unit oversight, manipulation of manual visual-inspection defect counts, particulate investigations, non-viable particle excursions, aseptic processing controls, process validation and data integrity. FDA stated Import Alert 66-40 was applied on 14 November 2023. Facility-specific letter."
+  },
+  {
+    "type": "Form 483",
+    "regulator": "USFDA",
+    "company": "Serum Institute of India Private Limited - Manjari Site, Pune",
+    "title": "Serum Institute of India - Manjari Site | Form FDA 483",
+    "date": "2024-07-02",
+    "status": "Published PDF - verify observation count",
+    "url": "https://www.fda.gov/media/196456/download",
+    "source": "FDA-hosted Form 483 PDF",
+    "country": "India",
+    "fei": "3020223359",
+    "location": "105-110, Manjari Bk, Pune Zone 3, Maharashtra",
+    "notes": "Inspection dates 24-29 June and 1-2 July 2024; vaccine manufacturer. FDA PDF identifies the Manjari Site and includes observations relating to laboratory/reference-standard qualification and CAPA for a critical defect. Observation count not independently confirmed from the available extracted text. Keep distinct from Serum Institute Hadapsar Form 483 dated 30 January 2026."
   }
 ]
