@@ -1,5 +1,19 @@
 [
   {
+    "type": "Form 483",
+    "regulator": "USFDA",
+    "company": "IOL Chemicals and Pharmaceuticals Limited",
+    "title": "IOL Chemicals and Pharmaceuticals Limited - Barnala facility | Form FDA 483 with one observation",
+    "date": "2026-12-25",
+    "status": "Company disclosed Form FDA 483; response pending",
+    "url": "https://bazaarwatch.com/announcement/407120/iol-chemicals-and-pharmaceuticals-limited-general-updates",
+    "source": "NSE/BSE exchange disclosure dated 25 December 2026; reproduced with attachment by BazaarWatch. Company disclosure, not FDA-hosted Form 483.",
+    "country": "India",
+    "fei": "",
+    "location": "Village Fatehgarh Channa, Mansa Road, Barnala, Punjab, India",
+    "notes": "Company disclosed USFDA cGMP inspection from 21–25 December 2026 and one Form FDA 483 inspectional observation. Company described it as procedural and unrelated to data integrity. Individual observation text, FEI and FDA-hosted Form 483 PDF were not available in the disclosure reviewed. Quality impact: obtain the actual observation, assess potential product/process impact, prepare scientifically supported response and CAPA, and verify effectiveness. Do not infer low risk from the company's procedural characterisation."
+  },
+  {
     "type": "Guideline",
     "regulator": "EU GMP / EMA",
     "company": "",
