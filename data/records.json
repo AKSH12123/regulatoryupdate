@@ -495,7 +495,7 @@
     "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/auriga-research-pvt-ltd-730694-08122026",
     "source": "FDA official Warning Letter",
     "country": "India",
-    "notes": "FDA MARCS-CMS 730694; reference 320-26-113. Primary FDA source; see linked letter for inspection scope, FEI, site address and cited deficiencies.",
+    "notes": "FDA MARCS-CMS 730694; reference 320-26-113. Primary FDA source; see linked letter for inspection scope, FEI, site address and cited deficiencies. FDA Warning Letter confirms FDA reviewed the firm's response to a Form FDA 483; a separate FDA-hosted Form 483 PDF was not located in this targeted search. This is a publication-search limitation and must not be interpreted as evidence that no Form 483 exists.",
     "pdf_url": "",
     "fei": "",
     "location": ""
@@ -601,7 +601,8 @@
     "country": "India",
     "pdf_url": "",
     "fei": "",
-    "location": ""
+    "location": "",
+    "notes": " FDA Warning Letter confirms FDA reviewed the firm's response to a Form FDA 483; a separate FDA-hosted Form 483 PDF was not located in this targeted search. This is a publication-search limitation and must not be interpreted as evidence that no Form 483 exists."
   },
   {
     "type": "Warning Letter",
@@ -987,7 +988,8 @@
     "country": "India",
     "pdf_url": "",
     "fei": "",
-    "location": ""
+    "location": "",
+    "notes": " FDA Warning Letter confirms FDA reviewed the firm's response to a Form FDA 483; a separate FDA-hosted Form 483 PDF was not located in this targeted search. This is a publication-search limitation and must not be interpreted as evidence that no Form 483 exists."
   },
   {
     "type": "Guideline",
@@ -2336,7 +2338,7 @@
     "type": "Form 483",
     "regulator": "USFDA",
     "company": "Intas Pharmaceuticals Limited",
-    "title": "Intas Pharmaceuticals Limited - Selaqui, Dehradun | Form FDA 483 (3 observations; DI and record-control findings)",
+    "title": "Intas Pharmaceuticals Limited - Selaqui, Dehradun | Form FDA 483 (3 observations)",
     "date": "2025-09-17",
     "status": "FDA Form 483 issued; inspectional observations",
     "url": "https://www.fda.gov/media/192689/download",
@@ -2345,13 +2347,13 @@
     "fei": "3005890633",
     "location": "Camp Road, Selaqui, Dehradun, Uttarakhand, India",
     "pdf_url": "https://www.fda.gov/media/192689/download",
-    "notes": "Inspection 8-17 Sep 2025; Form 483 issued 17 Sep 2025; 3 numbered observations in 5-page PDF. DI/control issues include signed electronic batch records changed through vendor communications without QMS events or audit-trail evidence, shared group email IDs/passwords, deleted/incomplete communications, and incomplete/missing batch records. Observation 1 also addresses repeated stability OOS and inadequate investigations/impact assessment. Quality impact: audit-trail review, privileged access, vendor access governance, e-record change control, contemporaneous BMR controls, stability/OOS CAPA."
+    "notes": "FDA Form 483 issued 17 Sep 2025 after inspection 8-17 Sep 2025; FEI 3005890633; 3 numbered observations in a 5-page FDA PDF. Observation 1: inadequate investigation/impact assessment of recurring stability OOS and unsupported shelf life. Observation 2: signed electronic batch records changed via vendor communications without QMS events/audit-trail documentation; shared group email IDs/passwords and incomplete/deleted communications. Observation 3: missing batch production/control record and no deviation. Quality-system impact: data governance, unique user access, vendor access/change control, audit-trail review, contemporaneous records, OOS/CAPA effectiveness and retrospective batch impact. FDA explicitly states Form 483 observations are not a final Agency determination."
   },
   {
     "type": "Form 483",
     "regulator": "USFDA",
     "company": "Serum Institute of India Private Limited",
-    "title": "Serum Institute of India - Hadapsar, Pune | Form FDA 483 (3 observations; laboratory and contemporaneous-record controls)",
+    "title": "Serum Institute of India - Hadapsar, Pune | Form FDA 483 (3 observations)",
     "date": "2026-01-30",
     "status": "FDA Form 483 issued; inspectional observations",
     "url": "https://www.fda.gov/media/195470/download",
@@ -2360,13 +2362,13 @@
     "fei": "3020223359",
     "location": "Hadapsar, Pune, Maharashtra, India",
     "pdf_url": "https://www.fda.gov/media/195470/download",
-    "notes": "Inspection 22-30 Jan 2026; Form 483 issued 30 Jan 2026; 3 numbered observations in 5-page PDF. DI-relevant issues include OOS investigation and result invalidation practices, active-air sample traceability/reconciliation and incomplete sample records, and production documentation not recorded contemporaneously / inadequate attribution and independent verification. Quality impact: strengthen OOS governance, EM raw-data/sample traceability, contemporaneous recording, audit-trail/reconciliation and independent QA review."
+    "notes": "FDA Form 483 issued 30 Jan 2026 after inspection 22-30 Jan 2026; FEI 3020223359; 3 numbered observations in a 5-page FDA PDF. Observation topics: inadequate drug-substance OOS investigation; deficiencies in production/process records and contemporaneous recording/attributability including active-air sample traceability and backdated entries; equipment cleaning/maintenance deficiencies. Quality-system impact: OOS scientific justification, EM sample reconciliation, ALCOA+ contemporaneous records, independent verification and equipment lifecycle/cleaning controls. FDA inspectional observations are not a final Agency determination."
   },
   {
     "type": "Form 483",
     "regulator": "USFDA",
     "company": "Almon Healthcare Private Limited",
-    "title": "Almon Healthcare - Bavala, Ahmedabad | Form FDA 483 (11 observations; shared credentials and GMP record-control findings)",
+    "title": "Almon Healthcare - Bavala, Ahmedabad | Form FDA 483 (11 observations)",
     "date": "2026-02-13",
     "status": "FDA Form 483 issued; inspectional observations",
     "url": "https://www.fda.gov/media/195252/download",
@@ -2375,13 +2377,13 @@
     "fei": "3030509366",
     "location": "Plot No. 4, Sankalp Industrial Estate, Bavala, Ahmedabad, Gujarat, India",
     "pdf_url": "https://www.fda.gov/media/195252/download",
-    "notes": "Inspection 9-13 Feb 2026; Form 483 issued 13 Feb 2026; 11 numbered observations in 10-page PDF. DI-relevant findings include QA document destruction without required log/oversight, analyst using another analyst's HPLC username/password, and inadequate GMP document controls. Other observations include method validation, raw-material identity/supplier qualification, water system, cleaning validation, reserve samples and stability containers. Quality impact: individual user access, audit trails, record retention/destruction controls, laboratory governance and data review."
+    "notes": "FDA Form 483 issued 13 Feb 2026 after inspection 9-13 Feb 2026; FEI 3030509366; 11 numbered observations in a 10-page FDA PDF. DI/record-control topics include QA destruction of GMP records without the required log/oversight and analyst use of another analyst's HPLC username/password. Other topics include incoming-material identity testing/supplier qualification, analytical method validation, water-system controls, cleaning validation, reserve samples and stability container suitability. Quality-system impact: unique accounts/access controls, audit-trail review, document retention/destruction governance, supplier quality, laboratory controls and QA release oversight."
   },
   {
     "type": "Form 483",
     "regulator": "USFDA",
     "company": "Dabur India Limited",
-    "title": "Dabur India - Saily, Silvassa | Form FDA 483 (7 observations; data-integrity and record-maintenance findings)",
+    "title": "Dabur India Limited - Saily, Silvassa | Form FDA 483 (7 observations)",
     "date": "2026-01-16",
     "status": "FDA Form 483 issued; inspectional observations",
     "url": "https://www.fda.gov/media/192690/download",
@@ -2390,6 +2392,36 @@
     "fei": "3001413302",
     "location": "Survey No. 225/4/1, Saily Village, Silvassa, Dadra and Nagar Haveli, India",
     "pdf_url": "https://www.fda.gov/media/192690/download",
-    "notes": "Inspection 12-16 Jan 2026; Form 483 issued 16 Jan 2026; 7 numbered observations in 9-page PDF. DI-related findings include microbiology records with repetitive/unreliable reported counts, missing original plate evidence, discrepancies between source analytical data and COAs/batch records, unavailable supporting analytical records and incomplete equipment logbooks. Further findings cover cleaning validation, batch record review, APQRs, facility conditions and process controls. Quality impact: raw-data governance, microbiology data integrity, original-record retention, COA reconciliation, independent QA review and retrospective batch impact."
+    "notes": "FDA Form 483 issued 16 Jan 2026 after inspection 12-16 Jan 2026; FEI 3001413302; 7 numbered observations in a 9-page FDA PDF. DI topics include unreliable/repetitive microbiology results, plate evidence not supporting recorded results, discrepancies between source analytical data and COA/batch records, unavailable supporting records and incomplete equipment logbooks. Other topics include cleaning validation, process validation, APQR and process controls. Quality-system impact: original data retention, microbiology raw-data integrity, source-to-report reconciliation, equipment logbook controls, QA oversight and retrospective batch impact."
+  },
+  {
+    "type": "Form 483",
+    "regulator": "USFDA",
+    "company": "Unilab Chemicals and Pharmaceuticals Private Limited",
+    "title": "Unilab Chemicals and Pharmaceuticals - Dombivli, Mumbai | Form FDA 483 (5 observations)",
+    "date": "2026-02-27",
+    "status": "FDA Form 483 issued; inspectional observations",
+    "url": "https://www.fda.gov/media/195295/download",
+    "pdf_url": "https://www.fda.gov/media/195295/download",
+    "source": "FDA-hosted Form FDA 483 PDF; primary regulator document",
+    "country": "India",
+    "fei": "3004985767",
+    "location": "Plot W 32, MIDC, Phase II, Dombivli (East), Mumbai, Maharashtra, India",
+    "notes": "Inspection 23-27 Feb 2026; Form 483 issued 27 Feb 2026; 5 numbered observations in a 7-page FDA PDF. Findings include inadequate supplier qualification/quality agreements and verification of supplier COAs for non-USP solvents, unvalidated in-house GC method, insufficient investigations of equipment breakdowns, incomplete/incorrect GMP records and training gaps, and repeat cleaning-control deficiencies with visible residue. Quality-system impact: supplier qualification, analytical method validation, deviation/RCA/product impact assessment, GDP, training effectiveness and cleaning verification."
+  },
+  {
+    "type": "Form 483",
+    "regulator": "USFDA",
+    "company": "Aurobindo Pharma Limited - Unit VII",
+    "title": "Aurobindo Pharma Limited - Unit VII, Polepally/Jadcherla, Telangana | Form FDA 483 (9 observations)",
+    "date": "2026-02-10",
+    "status": "FDA Form 483 issued; inspectional observations",
+    "url": "https://www.fda.gov/media/191198/download",
+    "pdf_url": "https://www.fda.gov/media/191198/download",
+    "source": "FDA-hosted Form FDA 483 PDF; primary regulator document",
+    "country": "India",
+    "fei": "3007373532",
+    "location": "Unit VII, Green Industrial Park, Polepally, Jadcherla Mandal, Mahabubnagar, Telangana, India",
+    "notes": "Inspection 28 Jan-10 Feb 2026; Form 483 issued 10 Feb 2026; 9 numbered observations in a 27-page FDA PDF. Topics include inadequate cleaning of non-dedicated equipment/HEPA/ducts and cross-contamination controls, stability/impurity and complaint investigations, incomplete batch records and document issuance controls, weak quality-unit oversight, questionable microbiology sampling/records, overdue GMP training, incomplete laboratory raw-data records/backdating, unreviewed electronic dissolution data, and failure to follow laboratory procedures. Quality-system impact: cleaning validation and HBEL/cross-contamination risk, data integrity/ALCOA+, electronic data review, microbiology controls, complaint/OOS/stability governance and QA oversight."
   }
 ]
