@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-29T20:53:57.347884+00:00",
+  "checked_utc": "2026-12-30T01:59:13.261700+00:00",
   "status": "partial",
   "scope": "India Form 483, India Warning Letters, Quality-only Guidelines (India, USFDA, TGA, Health Canada, EU GMP)",
   "ok_sources": 7,
@@ -27,7 +27,7 @@
       "endpoint": "https://www.federalregister.gov/api/v1/documents.json",
       "ok": true,
       "status": "ok",
-      "items_in_feed": 505,
+      "items_in_feed": 501,
       "qualified_items": 17,
       "new_records": 0,
       "added": [],
