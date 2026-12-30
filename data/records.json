@@ -53,7 +53,7 @@
     "url": "https://nsearchives.nseindia.com/corporate/SUVENPHARMROHIT_18122026164249_USFDA_Jaggiapet_OAI_18Dec26.pdf",
     "source": "NSE company exchange disclosure; not the FDA Form 483 PDF",
     "country": "India",
-    "fei": "",
+    "fei": "3005554260",
     "location": "Jaggaiahpet, Andhra Pradesh, India",
     "notes": "Cohance disclosed receipt of USFDA communication on 17 Dec 2026 stating inspection classification as Official Action Indicated (OAI). The inspected API facility inspection ran 14–19 Sep 2026 and the company previously disclosed five Form FDA 483 observations. Facility continues manufacturing; company reported US sales from this site were less than 2% of FY2025-26 consolidated revenue. This is a company disclosure of FDA classification, not an FDA-hosted OAI notice or Form 483 PDF. Quality impact: assess response adequacy, CAPA implementation, product/customer impact, regulatory commitments and supply continuity. FEI not stated in the cited disclosure.",
     "pdf_url": "https://nsearchives.nseindia.com/corporate/SUVENPHARMROHIT_18122026164249_USFDA_Jaggiapet_OAI_18Dec26.pdf"
@@ -2480,5 +2480,20 @@
     "pdf_url": "https://health.ec.europa.eu/document/download/bd537ccf-9271-4230-bca1-2d8cb655fd83_en?filename=2014-08_gmp_part1.pdf",
     "fei": "",
     "location": ""
+  },
+  {
+    "type": "Form 483",
+    "regulator": "USFDA",
+    "company": "Panacea Biotec Pharma Limited (PBPL)",
+    "title": "Panacea Biotec Pharma Limited - Baddi formulations facility | Company-disclosed FDA Form 483",
+    "date": "2026-12-18",
+    "status": "Company disclosed Form FDA 483; response pending",
+    "url": "https://bazaarwatch.com/announcement/389560/panacea-biotec-ltd-we-hereby-inform-that-usfda-conducted-inspection-of-the-company-s-wholly-owned-su",
+    "source": "Company exchange disclosure dated 18 December 2026, reproduced by BazaarWatch; company disclosure, not FDA-hosted Form 483",
+    "country": "India",
+    "fei": "",
+    "location": "Baddi, Himachal Pradesh, India",
+    "notes": "Panacea Biotec Limited disclosed that its material wholly owned subsidiary, Panacea Biotec Pharma Limited, received an FDA Form 483 after a formulations-facility inspection from 7–18 December 2026. The company reported seven observations and characterised them as procedural and not related to data integrity. Observation count is company-reported and has not been independently verified against the FDA Form 483 PDF; individual observation text, FEI and FDA-hosted PDF were not located in this check. The company stated that a comprehensive response would be submitted within the stipulated time. No FDA inspection classification or closeout status was disclosed in the filing reviewed. Quality-system follow-up: obtain the full 483, map each observation to product/process and systemic causes, and verify response commitments and CAPA effectiveness.",
+    "pdf_url": ""
   }
 ]
