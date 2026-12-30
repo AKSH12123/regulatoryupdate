@@ -1,6 +1,21 @@
 [
   {
     "type": "Guideline",
+    "regulator": "USFDA",
+    "company": "",
+    "title": "Chemistry, Manufacturing, and Controls Requirements for Investigational Allergenic Products Used To Diagnose or Treat Food Allergy; Draft Guidance for Industry; Availability",
+    "date": "2026-12-29",
+    "status": "Draft",
+    "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26383/chemistry-manufacturing-and-controls-requirements-for-investigational-allergenic-products-used-to",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-29/pdf/2026-26383.pdf",
+    "source": "Federal Register API (USFDA)",
+    "country": "United States",
+    "fei": "",
+    "location": "",
+    "notes": "Federal Register 91 FR 87001 (Notice). Docket No.: FDA-2026-D-15184. Comments close: 2027-03-01. The Food and Drug Administration (FDA or Agency) is announcing the availability of a draft guidance document titled \"Chemistry, Manufacturing, and Controls Requirements for Investigational Allergenic Products Used to Diagnose or Treat Food Allergy.\" The draft "
+  },
+  {
+    "type": "Guideline",
     "regulator": "EU GMP / EMA",
     "company": "",
     "title": "EU GMP Annex 14 - Human blood and plasma-derived medicinal products (draft consultation)",
@@ -27,6 +42,21 @@
     "fei": "",
     "location": "Village Fatehgarh Channa, Mansa Road, Barnala, Punjab, India",
     "notes": "Company disclosed USFDA cGMP inspection from 21–25 December 2026 and one Form FDA 483 inspectional observation. Company described it as procedural and unrelated to data integrity. Individual observation text, FEI and FDA-hosted Form 483 PDF were not available in the disclosure reviewed. Quality impact: obtain the actual observation, assess potential product/process impact, prepare scientifically supported response and CAPA, and verify effectiveness. Do not infer low risk from the company's procedural characterisation."
+  },
+  {
+    "type": "Form 483",
+    "regulator": "USFDA",
+    "company": "Panacea Biotec Pharma Limited (PBPL)",
+    "title": "Panacea Biotec Pharma Limited - Baddi formulations facility | Company-disclosed FDA Form 483",
+    "date": "2026-12-18",
+    "status": "Company disclosed Form FDA 483; response pending",
+    "url": "https://bazaarwatch.com/announcement/389560/panacea-biotec-ltd-we-hereby-inform-that-usfda-conducted-inspection-of-the-company-s-wholly-owned-su",
+    "source": "Company exchange disclosure dated 18 December 2026, reproduced by BazaarWatch; company disclosure, not FDA-hosted Form 483",
+    "country": "India",
+    "fei": "",
+    "location": "Baddi, Himachal Pradesh, India",
+    "notes": "Panacea Biotec Limited disclosed that its material wholly owned subsidiary, Panacea Biotec Pharma Limited, received an FDA Form 483 after a formulations-facility inspection from 7–18 December 2026. The company reported seven observations and characterised them as procedural and not related to data integrity. Observation count is company-reported and has not been independently verified against the FDA Form 483 PDF; individual observation text, FEI and FDA-hosted PDF were not located in this check. The company stated that a comprehensive response would be submitted within the stipulated time. No FDA inspection classification or closeout status was disclosed in the filing reviewed. Quality-system follow-up: obtain the full 483, map each observation to product/process and systemic causes, and verify response commitments and CAPA effectiveness.",
+    "pdf_url": ""
   },
   {
     "type": "Guideline",
@@ -57,6 +87,21 @@
     "location": "Jaggaiahpet, Andhra Pradesh, India",
     "notes": "Cohance disclosed receipt of USFDA communication on 17 Dec 2026 stating inspection classification as Official Action Indicated (OAI). The inspected API facility inspection ran 14–19 Sep 2026 and the company previously disclosed five Form FDA 483 observations. Facility continues manufacturing; company reported US sales from this site were less than 2% of FY2025-26 consolidated revenue. This is a company disclosure of FDA classification, not an FDA-hosted OAI notice or Form 483 PDF. Quality impact: assess response adequacy, CAPA implementation, product/customer impact, regulatory commitments and supply continuity. FEI not stated in the cited disclosure.",
     "pdf_url": "https://nsearchives.nseindia.com/corporate/SUVENPHARMROHIT_18122026164249_USFDA_Jaggiapet_OAI_18Dec26.pdf"
+  },
+  {
+    "type": "Guideline",
+    "regulator": "USFDA",
+    "company": "US FDA",
+    "title": "Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance)",
+    "date": "2026-12-16",
+    "status": "Draft guidance",
+    "url": "https://www.fda.gov/drugs/guidances-drugs/newly-added-guidance-documents-drugs",
+    "source": "FDA official newly added drug guidance listing",
+    "country": "United States",
+    "location": "",
+    "fei": "",
+    "notes": "FDA listing identifies this pharmaceutical quality/CMC draft guidance as issued 16 December 2026. The exact guidance PDF and any comment deadline should be confirmed from the linked guidance entry before operational implementation. QA impact: assess stability protocol design, data packages and proposed labeling statements; do not treat draft recommendations as binding final requirements.",
+    "pdf_url": ""
   },
   {
     "type": "Guideline",
@@ -117,6 +162,21 @@
     "fei": "",
     "location": "",
     "notes": "Concept paper on revision of the guidelines on good manufacturing Practice for medicinal products – Annex 14 Manufacture of medicinal products derived from human blood or plasma"
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EMA/European Commission",
+    "company": "European Medicines Agency",
+    "title": "Concept paper on revision of EU GMP Annex 6 - Manufacture of Medicinal Gases",
+    "date": "2026-12-11",
+    "status": "Draft concept paper; consultation open",
+    "url": "https://www.ema.europa.eu/en/human-regulatory-overview/research-development/compliance-research-development/good-manufacturing-practice/good-manufacturing-practice-gmp-good-distribution-practice-gdp-inspectors-working-group",
+    "source": "EMA official GMP/GDP Inspectors Working Group consultation listing",
+    "country": "European Union",
+    "location": "",
+    "fei": "",
+    "notes": "Reference EMA/INS/GMP/279836/2026; first published 11 December 2026; consultation period 11 December 2026 to 11 February 2027. Proposes targeted revision of Annex 6 for medicinal gases to reflect current practices, new technologies and computerized systems. QA impact: medicinal-gas manufacturers should monitor proposed changes to process controls, qualification, computerized systems and lifecycle documentation; no new final requirement yet.",
+    "pdf_url": ""
   },
   {
     "type": "Guideline",
@@ -2480,50 +2540,5 @@
     "pdf_url": "https://health.ec.europa.eu/document/download/bd537ccf-9271-4230-bca1-2d8cb655fd83_en?filename=2014-08_gmp_part1.pdf",
     "fei": "",
     "location": ""
-  },
-  {
-    "type": "Form 483",
-    "regulator": "USFDA",
-    "company": "Panacea Biotec Pharma Limited (PBPL)",
-    "title": "Panacea Biotec Pharma Limited - Baddi formulations facility | Company-disclosed FDA Form 483",
-    "date": "2026-12-18",
-    "status": "Company disclosed Form FDA 483; response pending",
-    "url": "https://bazaarwatch.com/announcement/389560/panacea-biotec-ltd-we-hereby-inform-that-usfda-conducted-inspection-of-the-company-s-wholly-owned-su",
-    "source": "Company exchange disclosure dated 18 December 2026, reproduced by BazaarWatch; company disclosure, not FDA-hosted Form 483",
-    "country": "India",
-    "fei": "",
-    "location": "Baddi, Himachal Pradesh, India",
-    "notes": "Panacea Biotec Limited disclosed that its material wholly owned subsidiary, Panacea Biotec Pharma Limited, received an FDA Form 483 after a formulations-facility inspection from 7–18 December 2026. The company reported seven observations and characterised them as procedural and not related to data integrity. Observation count is company-reported and has not been independently verified against the FDA Form 483 PDF; individual observation text, FEI and FDA-hosted PDF were not located in this check. The company stated that a comprehensive response would be submitted within the stipulated time. No FDA inspection classification or closeout status was disclosed in the filing reviewed. Quality-system follow-up: obtain the full 483, map each observation to product/process and systemic causes, and verify response commitments and CAPA effectiveness.",
-    "pdf_url": ""
-  },
-  {
-    "type": "Guideline",
-    "regulator": "USFDA",
-    "company": "US FDA",
-    "title": "Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance)",
-    "date": "2026-12-16",
-    "status": "Draft guidance",
-    "url": "https://www.fda.gov/drugs/guidances-drugs/newly-added-guidance-documents-drugs",
-    "source": "FDA official newly added drug guidance listing",
-    "country": "United States",
-    "location": "",
-    "fei": "",
-    "notes": "FDA listing identifies this pharmaceutical quality/CMC draft guidance as issued 16 December 2026. The exact guidance PDF and any comment deadline should be confirmed from the linked guidance entry before operational implementation. QA impact: assess stability protocol design, data packages and proposed labeling statements; do not treat draft recommendations as binding final requirements.",
-    "pdf_url": ""
-  },
-  {
-    "type": "Guideline",
-    "regulator": "EMA/European Commission",
-    "company": "European Medicines Agency",
-    "title": "Concept paper on revision of EU GMP Annex 6 - Manufacture of Medicinal Gases",
-    "date": "2026-12-11",
-    "status": "Draft concept paper; consultation open",
-    "url": "https://www.ema.europa.eu/en/human-regulatory-overview/research-development/compliance-research-development/good-manufacturing-practice/good-manufacturing-practice-gmp-good-distribution-practice-gdp-inspectors-working-group",
-    "source": "EMA official GMP/GDP Inspectors Working Group consultation listing",
-    "country": "European Union",
-    "location": "",
-    "fei": "",
-    "notes": "Reference EMA/INS/GMP/279836/2026; first published 11 December 2026; consultation period 11 December 2026 to 11 February 2027. Proposes targeted revision of Annex 6 for medicinal gases to reflect current practices, new technologies and computerized systems. QA impact: medicinal-gas manufacturers should monitor proposed changes to process controls, qualification, computerized systems and lifecycle documentation; no new final requirement yet.",
-    "pdf_url": ""
   }
 ]

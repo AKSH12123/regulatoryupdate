@@ -1,14 +1,23 @@
 {
-  "checked_utc": "2026-12-30T01:59:13.261700+00:00",
+  "checked_utc": "2026-12-30T09:24:45.462652+00:00",
   "status": "partial",
   "scope": "India Form 483, India Warning Letters, Quality-only Guidelines (India, USFDA, TGA, Health Canada, EU GMP)",
   "ok_sources": 7,
   "partial_sources": 0,
   "blocked_sources": 1,
   "failed_sources": 2,
-  "total_records": 168,
-  "new_records": 0,
-  "added": [],
+  "total_records": 172,
+  "new_records": 1,
+  "added": [
+    {
+      "type": "Guideline",
+      "regulator": "USFDA",
+      "title": "Chemistry, Manufacturing, and Controls Requirements for Investigational Allergenic Products Used To Diagnose or Treat Food Allergy; Draft Guidance for Industry; Availability",
+      "date": "2026-12-29",
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26383/chemistry-manufacturing-and-controls-requirements-for-investigational-allergenic-products-used-to",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-29/pdf/2026-26383.pdf"
+    }
+  ],
   "sources": {
     "usfda_483_rss": {
       "name": "USFDA Form 483 (OII FOIA RSS)",
@@ -27,10 +36,19 @@
       "endpoint": "https://www.federalregister.gov/api/v1/documents.json",
       "ok": true,
       "status": "ok",
-      "items_in_feed": 501,
-      "qualified_items": 17,
-      "new_records": 0,
-      "added": [],
+      "items_in_feed": 504,
+      "qualified_items": 18,
+      "new_records": 1,
+      "added": [
+        {
+          "type": "Guideline",
+          "regulator": "USFDA",
+          "title": "Chemistry, Manufacturing, and Controls Requirements for Investigational Allergenic Products Used To Diagnose or Treat Food Allergy; Draft Guidance for Industry; Availability",
+          "date": "2026-12-29",
+          "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26383/chemistry-manufacturing-and-controls-requirements-for-investigational-allergenic-products-used-to",
+          "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-29/pdf/2026-26383.pdf"
+        }
+      ],
       "review_needed": [],
       "error": ""
     },
