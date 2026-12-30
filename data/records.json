@@ -2495,5 +2495,35 @@
     "location": "Baddi, Himachal Pradesh, India",
     "notes": "Panacea Biotec Limited disclosed that its material wholly owned subsidiary, Panacea Biotec Pharma Limited, received an FDA Form 483 after a formulations-facility inspection from 7–18 December 2026. The company reported seven observations and characterised them as procedural and not related to data integrity. Observation count is company-reported and has not been independently verified against the FDA Form 483 PDF; individual observation text, FEI and FDA-hosted PDF were not located in this check. The company stated that a comprehensive response would be submitted within the stipulated time. No FDA inspection classification or closeout status was disclosed in the filing reviewed. Quality-system follow-up: obtain the full 483, map each observation to product/process and systemic causes, and verify response commitments and CAPA effectiveness.",
     "pdf_url": ""
+  },
+  {
+    "type": "Guideline",
+    "regulator": "USFDA",
+    "company": "US FDA",
+    "title": "Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance)",
+    "date": "2026-12-16",
+    "status": "Draft guidance",
+    "url": "https://www.fda.gov/drugs/guidances-drugs/newly-added-guidance-documents-drugs",
+    "source": "FDA official newly added drug guidance listing",
+    "country": "United States",
+    "location": "",
+    "fei": "",
+    "notes": "FDA listing identifies this pharmaceutical quality/CMC draft guidance as issued 16 December 2026. The exact guidance PDF and any comment deadline should be confirmed from the linked guidance entry before operational implementation. QA impact: assess stability protocol design, data packages and proposed labeling statements; do not treat draft recommendations as binding final requirements.",
+    "pdf_url": ""
+  },
+  {
+    "type": "Guideline",
+    "regulator": "EMA/European Commission",
+    "company": "European Medicines Agency",
+    "title": "Concept paper on revision of EU GMP Annex 6 - Manufacture of Medicinal Gases",
+    "date": "2026-12-11",
+    "status": "Draft concept paper; consultation open",
+    "url": "https://www.ema.europa.eu/en/human-regulatory-overview/research-development/compliance-research-development/good-manufacturing-practice/good-manufacturing-practice-gmp-good-distribution-practice-gdp-inspectors-working-group",
+    "source": "EMA official GMP/GDP Inspectors Working Group consultation listing",
+    "country": "European Union",
+    "location": "",
+    "fei": "",
+    "notes": "Reference EMA/INS/GMP/279836/2026; first published 11 December 2026; consultation period 11 December 2026 to 11 February 2027. Proposes targeted revision of Annex 6 for medicinal gases to reflect current practices, new technologies and computerized systems. QA impact: medicinal-gas manufacturers should monitor proposed changes to process controls, qualification, computerized systems and lifecycle documentation; no new final requirement yet.",
+    "pdf_url": ""
   }
 ]
