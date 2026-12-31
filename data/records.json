@@ -353,6 +353,21 @@
     "notes": "Health Canada has changed the Drug Establishment Licence application review process to reduce red tape and improve efficiencies. No direct PDF link detected on official page."
   },
   {
+    "type": "Form 483",
+    "regulator": "USFDA",
+    "company": "Zydus Lifesciences Limited - Moraiya",
+    "title": "Zydus Lifesciences Limited, Moraiya | FDA Form 483",
+    "date": "2026-10-13",
+    "status": "VAI; EIR received; inspection closed (company disclosure)",
+    "url": "https://www.fdaweb.com/content/files/2026/12/Zydus_Lifesciences_Moraiya_Form483_2026-10-13-2.pdf",
+    "source": "Copy of FDA Form 483 published by FDA Webview; inspection details and five-observation count corroborated by Zydus exchange disclosure. FDA-hosted PDF URL and FEI not independently located.",
+    "country": "India",
+    "fei": "",
+    "location": "Moraiya manufacturing plant, Ahmedabad, Gujarat, India",
+    "notes": "Inspection conducted 5–13 October 2026. Zydus disclosed five observations on 13 October 2026. The four-page Form 483 copy is linked from FDA Webview; observation count is retained as company/secondary-source reported and is not marked PDF-verified in this record. Reported topics include underreported microbial growth on microbiology test plates for a stability sample and incoming raw-material release test (with second-person review), inadequate complaint investigation of a metal fragment found in a marketed tablet and related Class II recall, inadequate root-cause/CAPA for OOT assay results, DSCSA verification procedure gaps, missing documented performance verification for raw-material identity laboratory instruments, and continued reduced incoming-material testing despite specification failures. On 17 December 2026 Zydus disclosed receipt of an EIR, VAI classification and FDA confirmation that the inspection was closed. This is a site-specific outcome; it does not apply to other Zydus facilities.",
+    "pdf_url": "https://www.fdaweb.com/content/files/2026/12/Zydus_Lifesciences_Moraiya_Form483_2026-10-13-2.pdf"
+  },
+  {
     "type": "Guideline",
     "regulator": "USFDA",
     "company": "",
@@ -2555,20 +2570,5 @@
     "pdf_url": "https://health.ec.europa.eu/document/download/bd537ccf-9271-4230-bca1-2d8cb655fd83_en?filename=2014-08_gmp_part1.pdf",
     "fei": "",
     "location": ""
-  },
-  {
-    "type": "Form 483",
-    "regulator": "USFDA",
-    "company": "Zydus Lifesciences Limited - Moraiya",
-    "title": "Zydus Lifesciences Limited, Moraiya | FDA Form 483",
-    "date": "2026-10-13",
-    "status": "VAI; EIR received; inspection closed (company disclosure)",
-    "url": "https://www.fdaweb.com/content/files/2026/12/Zydus_Lifesciences_Moraiya_Form483_2026-10-13-2.pdf",
-    "source": "Copy of FDA Form 483 published by FDA Webview; inspection details and five-observation count corroborated by Zydus exchange disclosure. FDA-hosted PDF URL and FEI not independently located.",
-    "country": "India",
-    "fei": "",
-    "location": "Moraiya manufacturing plant, Ahmedabad, Gujarat, India",
-    "notes": "Inspection conducted 5–13 October 2026. Zydus disclosed five observations on 13 October 2026. The four-page Form 483 copy is linked from FDA Webview; observation count is retained as company/secondary-source reported and is not marked PDF-verified in this record. Reported topics include underreported microbial growth on microbiology test plates for a stability sample and incoming raw-material release test (with second-person review), inadequate complaint investigation of a metal fragment found in a marketed tablet and related Class II recall, inadequate root-cause/CAPA for OOT assay results, DSCSA verification procedure gaps, missing documented performance verification for raw-material identity laboratory instruments, and continued reduced incoming-material testing despite specification failures. On 17 December 2026 Zydus disclosed receipt of an EIR, VAI classification and FDA confirmation that the inspection was closed. This is a site-specific outcome; it does not apply to other Zydus facilities.",
-    "pdf_url": "https://www.fdaweb.com/content/files/2026/12/Zydus_Lifesciences_Moraiya_Form483_2026-10-13-2.pdf"
   }
 ]
