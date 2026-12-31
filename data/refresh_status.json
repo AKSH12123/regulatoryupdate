@@ -1,10 +1,10 @@
 {
-  "checked_utc": "2026-12-31T14:41:28.975236+00:00",
+  "checked_utc": "2026-12-31T21:29:53.224513+00:00",
   "status": "partial",
   "scope": "India Form 483, India Warning Letters, Quality-only Guidelines (India, USFDA, TGA, Health Canada, EU GMP)",
-  "ok_sources": 4,
+  "ok_sources": 7,
   "partial_sources": 0,
-  "blocked_sources": 4,
+  "blocked_sources": 1,
   "failed_sources": 2,
   "total_records": 174,
   "new_records": 0,
@@ -13,14 +13,14 @@
     "usfda_483_rss": {
       "name": "USFDA Form 483 (OII FOIA RSS)",
       "endpoint": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/ora-foia-electronic-reading-room/rss.xml",
-      "ok": false,
-      "status": "blocked",
-      "items_in_feed": 0,
+      "ok": true,
+      "status": "ok",
+      "items_in_feed": 20,
       "qualified_items": 0,
       "new_records": 0,
       "added": [],
       "review_needed": [],
-      "error": "Access refused (anti-bot page): https://www.fda.gov/apology_objects/abuse-detection-apology.html"
+      "error": ""
     },
     "usfda_guidance_fr": {
       "name": "USFDA Quality Guidelines (Federal Register API)",
@@ -37,14 +37,14 @@
     "usfda_drugs_rss": {
       "name": "USFDA Quality Guidelines (Drugs RSS)",
       "endpoint": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/drugs/rss.xml",
-      "ok": false,
-      "status": "blocked",
-      "items_in_feed": 0,
+      "ok": true,
+      "status": "ok",
+      "items_in_feed": 20,
       "qualified_items": 0,
       "new_records": 0,
       "added": [],
       "review_needed": [],
-      "error": "Access refused (anti-bot page): https://www.fda.gov/apology_objects/abuse-detection-apology.html"
+      "error": ""
     },
     "usfda_wl_ddapi": {
       "name": "USFDA Warning Letters - India (FDA Data Dashboard API)",
@@ -61,14 +61,14 @@
     "usfda_wl_page": {
       "name": "USFDA Warning Letters - India (FDA.gov page)",
       "endpoint": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/compliance-actions-and-activities/warning-letters",
-      "ok": false,
-      "status": "blocked",
-      "items_in_feed": 0,
+      "ok": true,
+      "status": "ok",
+      "items_in_feed": 10,
       "qualified_items": 0,
       "new_records": 0,
       "added": [],
       "review_needed": [],
-      "error": "Access refused (anti-bot page): https://www.fda.gov/apology_objects/abuse-detection-apology.html"
+      "error": ""
     },
     "tga_rss": {
       "name": "TGA Quality Guidelines (Australia RSS)",
