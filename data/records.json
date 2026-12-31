@@ -2540,5 +2540,20 @@
     "pdf_url": "https://health.ec.europa.eu/document/download/bd537ccf-9271-4230-bca1-2d8cb655fd83_en?filename=2014-08_gmp_part1.pdf",
     "fei": "",
     "location": ""
+  },
+  {
+    "type": "Form 483",
+    "regulator": "USFDA",
+    "company": "Dr. Reddy's Laboratories Ltd - FTO-SEZ Process Unit-02",
+    "title": "Dr. Reddy's Laboratories Ltd - FTO-SEZ Process Unit-02, Srikakulam | FDA Form 483 (3 observations)",
+    "date": "2026-07-29",
+    "status": "Published PDF",
+    "url": "https://www.fda.gov/media/196486/download",
+    "source": "FDA primary Form FDA 483 PDF",
+    "country": "India",
+    "fei": "3011171511",
+    "location": "FTO-SEZ Process Unit-02, Survey No. 70, 71 & 73, Devunipalavalasa, Ranasthalam Mandal, Srikakulam, Andhra Pradesh, India",
+    "notes": "FDA inspection 20–29 July 2026; Form 483 issued 29 July 2026; three observations verified from the two-page FDA PDF. Findings concern (1) inadequate specifications/testing for an in-process material used in equipment cleaning and manufacture, (2) inadequate identity testing of incoming component shipments, and (3) gaps in DSCSA trading-partner verification procedures. Company disclosed PAI/GMP inspection and three observations on 29 July 2026. A later company disclosure reported VAI classification and inspection closure in October 2026; this is a company disclosure, not a classification statement in the Form 483 itself.",
+    "pdf_url": "https://www.fda.gov/media/196486/download"
   }
 ]
