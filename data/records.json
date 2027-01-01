@@ -576,6 +576,21 @@
     "location": ""
   },
   {
+    "type": "Form 483",
+    "regulator": "USFDA",
+    "company": "Cohance Lifesciences Limited - Pashamylaram",
+    "title": "Cohance Lifesciences Limited - Pashamylaram | FDA Form 483",
+    "date": "2026-08-05",
+    "status": "Published FDA PDF; 5 observations verified",
+    "url": "https://www.fda.gov/media/196501/download",
+    "source": "FDA primary Form FDA 483 PDF",
+    "country": "India",
+    "fei": "1000623515",
+    "location": "Plot Nos. 262-271, IDA Pashamylaram, Sangareddy, Telangana 502307, India",
+    "notes": "Inspection 27 July-5 August 2026; API intermediate/API/finished drug manufacturer. Five observations verified: unvalidated in-house analytical methods, unverified compendial methods and inadequate system suitability; OOS investigation scope not extended to potentially associated products; deficient change-control impact assessment; inadequate GC carrier-gas controls; and material handling/storage controls. QA impact: analytical method lifecycle, retrospective product impact assessment, OOS scope, change governance, GC configuration verification and contamination prevention. Keep distinct from the Jaggaiahpet facility and its separate OAI disclosure.",
+    "pdf_url": "https://www.fda.gov/media/196501/download"
+  },
+  {
     "type": "Guideline",
     "regulator": "USFDA",
     "company": "",
@@ -712,6 +727,21 @@
   {
     "type": "Form 483",
     "regulator": "USFDA",
+    "company": "Rubicon Research Limited - Pithampur",
+    "title": "Rubicon Research Limited - Pithampur | FDA Form 483",
+    "date": "2026-07-03",
+    "status": "Published FDA PDF; 2 observations verified",
+    "url": "https://www.fda.gov/media/196411/download",
+    "source": "FDA primary Form FDA 483 PDF",
+    "country": "India",
+    "fei": "3016480976",
+    "location": "Plot A-17, Special Economic Zone, Phase II, Industrial Area, Pithampur, Dhar, Madhya Pradesh 454775, India",
+    "notes": "Inspection 29 June-3 July 2026; Form 483 issued 3 July 2026. Two observations verified in the two-page PDF: inadequate equipment qualification (including incomplete performance qualification after relocation and packaging equipment qualification) and inadequate cleaning/maintenance procedures and records. QA impact: lifecycle qualification, change-control-linked requalification, packaging sensor challenge studies, cleaning SOP execution and evidence of actual cleaning duration.",
+    "pdf_url": "https://www.fda.gov/media/196411/download"
+  },
+  {
+    "type": "Form 483",
+    "regulator": "USFDA",
     "company": "Micro Labs Limited - Bengaluru",
     "title": "Micro Labs Limited - Bengaluru | FDA Form 483",
     "date": "2026-06-30",
@@ -813,6 +843,21 @@
     "location": "Parawada Industrial Park, Phase III, Anakapalli, Andhra Pradesh",
     "notes": "Inspection 10–19 June 2026; 5 observations as reported in the 25 December 2026 monitoring report. First-publication date not established. Manual record; verify PDF contents.",
     "pdf_url": "https://www.fda.gov/media/195362/download"
+  },
+  {
+    "type": "Form 483",
+    "regulator": "USFDA",
+    "company": "APDM Pharmaceuticals Private Limited",
+    "title": "APDM Pharmaceuticals Private Limited - Ahmedabad | FDA Form 483",
+    "date": "2026-06-12",
+    "status": "Published FDA PDF; 1 observation verified",
+    "url": "https://www.fda.gov/media/196606/download",
+    "source": "FDA primary Form FDA 483 PDF",
+    "country": "India",
+    "fei": "3033035639",
+    "location": "Plot Nos. 775, 776 & 628, Village Sakodara, Taluka Bavla, Ahmedabad, Gujarat 382220, India",
+    "notes": "Inspection 8-12 June 2026; Form 483 issued 12 June 2026. One numbered observation verified in the two-page FDA PDF: inadequate qualification of equipment operating parameters and challenge of filling-line sensors. QA impact: protocol-based PQ across operating ranges and durations, sensor challenge testing for overfill/underfill and packaging defects, and qualification traceability.",
+    "pdf_url": "https://www.fda.gov/media/196606/download"
   },
   {
     "type": "Guideline",
@@ -1229,6 +1274,21 @@
     "fei": "",
     "location": "",
     "notes": "Official TGA list of established acceptable intake (AI) limits for nitrosamine impurities in medicines (last updated 29 January 2026)."
+  },
+  {
+    "type": "Form 483",
+    "regulator": "USFDA",
+    "company": "Centrient Pharmaceuticals India Private Limited - Toansa",
+    "title": "Centrient Pharmaceuticals India Private Limited - Toansa | FDA Form 483",
+    "date": "2026-01-27",
+    "status": "Published FDA PDF; 3 observations verified",
+    "url": "https://www.fda.gov/media/195251/download",
+    "source": "FDA primary Form FDA 483 PDF",
+    "country": "India",
+    "fei": "3004497364",
+    "location": "Bhai Mohan Singh Nagar, Toansa, Punjab 144533, India",
+    "notes": "Inspection 19-27 January 2026; API manufacturer. Three numbered observations verified in the seven-page FDA PDF: inadequate cleaning/carryover controls; failure to prevent contamination of intermediates/API; deficient procedures/processes to ensure API/intermediate quality and purity. QA impact: cleaning validation and batch-to-batch cleaning, swab recovery/method suitability, equipment condition/maintenance, cross-contamination risk assessment and environmental monitoring.",
+    "pdf_url": "https://www.fda.gov/media/195251/download"
   },
   {
     "type": "Guideline",
@@ -2570,65 +2630,5 @@
     "pdf_url": "https://health.ec.europa.eu/document/download/bd537ccf-9271-4230-bca1-2d8cb655fd83_en?filename=2014-08_gmp_part1.pdf",
     "fei": "",
     "location": ""
-  },
-  {
-    "type": "Form 483",
-    "regulator": "USFDA",
-    "company": "Centrient Pharmaceuticals India Private Limited - Toansa",
-    "title": "Centrient Pharmaceuticals India Private Limited - Toansa | FDA Form 483",
-    "date": "2026-01-27",
-    "status": "Published FDA PDF; 3 observations verified",
-    "url": "https://www.fda.gov/media/195251/download",
-    "source": "FDA primary Form FDA 483 PDF",
-    "country": "India",
-    "fei": "3004497364",
-    "location": "Bhai Mohan Singh Nagar, Toansa, Punjab 144533, India",
-    "notes": "Inspection 19-27 January 2026; API manufacturer. Three numbered observations verified in the seven-page FDA PDF: inadequate cleaning/carryover controls; failure to prevent contamination of intermediates/API; deficient procedures/processes to ensure API/intermediate quality and purity. QA impact: cleaning validation and batch-to-batch cleaning, swab recovery/method suitability, equipment condition/maintenance, cross-contamination risk assessment and environmental monitoring.",
-    "pdf_url": "https://www.fda.gov/media/195251/download"
-  },
-  {
-    "type": "Form 483",
-    "regulator": "USFDA",
-    "company": "Rubicon Research Limited - Pithampur",
-    "title": "Rubicon Research Limited - Pithampur | FDA Form 483",
-    "date": "2026-07-03",
-    "status": "Published FDA PDF; 2 observations verified",
-    "url": "https://www.fda.gov/media/196411/download",
-    "source": "FDA primary Form FDA 483 PDF",
-    "country": "India",
-    "fei": "3016480976",
-    "location": "Plot A-17, Special Economic Zone, Phase II, Industrial Area, Pithampur, Dhar, Madhya Pradesh 454775, India",
-    "notes": "Inspection 29 June-3 July 2026; Form 483 issued 3 July 2026. Two observations verified in the two-page PDF: inadequate equipment qualification (including incomplete performance qualification after relocation and packaging equipment qualification) and inadequate cleaning/maintenance procedures and records. QA impact: lifecycle qualification, change-control-linked requalification, packaging sensor challenge studies, cleaning SOP execution and evidence of actual cleaning duration.",
-    "pdf_url": "https://www.fda.gov/media/196411/download"
-  },
-  {
-    "type": "Form 483",
-    "regulator": "USFDA",
-    "company": "Cohance Lifesciences Limited - Pashamylaram",
-    "title": "Cohance Lifesciences Limited - Pashamylaram | FDA Form 483",
-    "date": "2026-08-05",
-    "status": "Published FDA PDF; 5 observations verified",
-    "url": "https://www.fda.gov/media/196501/download",
-    "source": "FDA primary Form FDA 483 PDF",
-    "country": "India",
-    "fei": "1000623515",
-    "location": "Plot Nos. 262-271, IDA Pashamylaram, Sangareddy, Telangana 502307, India",
-    "notes": "Inspection 27 July-5 August 2026; API intermediate/API/finished drug manufacturer. Five observations verified: unvalidated in-house analytical methods, unverified compendial methods and inadequate system suitability; OOS investigation scope not extended to potentially associated products; deficient change-control impact assessment; inadequate GC carrier-gas controls; and material handling/storage controls. QA impact: analytical method lifecycle, retrospective product impact assessment, OOS scope, change governance, GC configuration verification and contamination prevention. Keep distinct from the Jaggaiahpet facility and its separate OAI disclosure.",
-    "pdf_url": "https://www.fda.gov/media/196501/download"
-  },
-  {
-    "type": "Form 483",
-    "regulator": "USFDA",
-    "company": "APDM Pharmaceuticals Private Limited",
-    "title": "APDM Pharmaceuticals Private Limited - Ahmedabad | FDA Form 483",
-    "date": "2026-06-12",
-    "status": "Published FDA PDF; 1 observation verified",
-    "url": "https://www.fda.gov/media/196606/download",
-    "source": "FDA primary Form FDA 483 PDF",
-    "country": "India",
-    "fei": "3033035639",
-    "location": "Plot Nos. 775, 776 & 628, Village Sakodara, Taluka Bavla, Ahmedabad, Gujarat 382220, India",
-    "notes": "Inspection 8-12 June 2026; Form 483 issued 12 June 2026. One numbered observation verified in the two-page FDA PDF: inadequate qualification of equipment operating parameters and challenge of filling-line sensors. QA impact: protocol-based PQ across operating ranges and durations, sensor challenge testing for overfill/underfill and packaging defects, and qualification traceability.",
-    "pdf_url": "https://www.fda.gov/media/196606/download"
   }
 ]
