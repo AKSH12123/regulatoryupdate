@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2027-01-02T00:49:02.385274+00:00",
+  "checked_utc": "2027-01-02T07:49:45.840032+00:00",
   "status": "partial",
   "scope": "India Form 483, India Warning Letters, Quality-only Guidelines (India, USFDA, TGA, Health Canada, EU GMP)",
   "ok_sources": 7,
@@ -147,7 +147,7 @@
       "endpoint": "https://www.ema.europa.eu/en/regulatory-and-procedural-guideline.xml",
       "ok": true,
       "status": "ok",
-      "items_in_feed": 95,
+      "items_in_feed": 92,
       "qualified_items": 7,
       "new_records": 0,
       "added": [],
@@ -156,17 +156,17 @@
       "feeds": {
         "ema-reg-proc": {
           "ok": true,
-          "items": 9,
+          "items": 8,
           "url": "https://www.ema.europa.eu/en/regulatory-and-procedural-guideline.xml"
         },
         "ema-scientific": {
           "ok": true,
-          "items": 10,
+          "items": 9,
           "url": "https://www.ema.europa.eu/en/scientific-guidelines.xml"
         },
         "ema-consultations": {
           "ok": true,
-          "items": 9,
+          "items": 8,
           "url": "https://www.ema.europa.eu/en/public-consultations.xml"
         },
         "ema-inspections": {
